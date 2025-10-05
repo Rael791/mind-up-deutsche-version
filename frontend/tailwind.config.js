@@ -52,7 +52,15 @@ module.exports = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
-  			}
+  			},
+        // Mind'UP Brand Colors
+        'warm-sage': '#C4B5A0',
+        'soft-taupe': '#D4C4B0', 
+        'rich-chocolate': '#6B4E37',
+        'charcoal': '#2C2C2C',
+        'cream-white': '#FAF9F7',
+        'soft-gray': '#F5F3F0',
+        'warm-gray': '#8B7D6B'
   		},
   		keyframes: {
   			'accordion-down': {
@@ -75,7 +83,11 @@ module.exports = {
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
   			'accordion-up': 'accordion-up 0.2s ease-out'
-  		}
+  		},
+      fontFamily: {
+        'serif': ['The Seasons Light', 'serif'],
+        'sans': ['Montserrat Classic', 'sans-serif'],
+      }
   	}
   },
   plugins: [require("tailwindcss-animate")],
