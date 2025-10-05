@@ -1,0 +1,180 @@
+import React from 'react';
+import { Shield, Award, Heart, Users, CheckCircle, X } from 'lucide-react';
+import { Card } from './ui/card';
+
+const WhyChooseSection = () => {
+  const professionalCoaching = [
+    "Formation certifiée (ICF, EMCC, ISO 17024)",
+    "Supervision continue",
+    "Cadre éthique strict",
+    "Posture d'écoute, sans conseil automatique",
+    "Connaissance culturelle et psychologique profonde"
+  ];
+
+  const coachingEnVogue = [
+    "Auto-proclamé sans formation",
+    "Pas de supervision",
+    "Pas de cadre déontologique",
+    "Conseils directs et solutions rapides",
+    "Approche généraliste sans spécialisation"
+  ];
+
+  const transformationPoints = [
+    "Architecte de ta propre transformation",
+    "Maîtresse de tes choix conscients", 
+    "Pont vivant entre tes cultures",
+    "Leader authentique et inspirante",
+    "Femme alignée et épanouie"
+  ];
+
+  return (
+    <section className="py-24 bg-cream-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="text-center mb-20">
+          <h2 className="text-4xl md:text-5xl font-light text-charcoal mb-8 tracking-wide">
+            Pourquoi Choisir ce Cadre ?
+          </h2>
+          <p className="text-xl text-warm-gray max-w-3xl mx-auto mb-6">
+            L'Art de la Bonne Question
+          </p>
+          <div className="w-24 h-1 bg-warm-sage mx-auto rounded-full" />
+        </div>
+
+        {/* Introduction Quote */}
+        <div className="max-w-4xl mx-auto text-center mb-20">
+          <blockquote className="text-xl md:text-2xl text-charcoal leading-relaxed italic">
+            "Le coaching n'est pas une thérapie, et un coach n'est pas un gourou."
+          </blockquote>
+        </div>
+
+        {/* Methodology */}
+        <div className="grid md:grid-cols-2 gap-16 items-center mb-24">
+          <div>
+            <div className="flex items-center mb-6">
+              <Shield className="h-8 w-8 text-warm-sage mr-3" />
+              <h3 className="text-3xl font-light text-charcoal tracking-wide">
+                Méthode
+              </h3>
+            </div>
+            <p className="text-lg text-charcoal mb-8 leading-relaxed">
+              Une approche basée sur l'accompagnement systémique, le coaching interculturel 
+              et les neurosciences comportementales.
+            </p>
+            
+            <div className="space-y-4">
+              <div className="flex items-center">
+                <div className="bg-warm-sage text-cream-white w-16 h-8 rounded-full flex items-center justify-center text-sm font-medium mr-4">
+                  80%
+                </div>
+                <span className="text-charcoal">Coachée</span>
+              </div>
+              <div className="flex items-center">
+                <div className="bg-soft-taupe text-charcoal w-16 h-8 rounded-full flex items-center justify-center text-sm font-medium mr-4">
+                  20%
+                </div>
+                <span className="text-charcoal">Coach</span>
+              </div>
+            </div>
+
+            <div className="mt-8 space-y-3 text-charcoal">
+              <p>• Processus structuré mais humain</p>
+              <p>• 6 à 10 séances d'1h, espacées de 2 à 3 semaines</p>
+              <p>• Cadre de confidentialité et d'écoute active</p>
+              <p>• <strong>30 min d'entretien découverte gratuit</strong> pour clarifier tes besoins</p>
+            </div>
+          </div>
+
+          <div className="relative">
+            <img
+              src="https://images.unsplash.com/photo-4343780/pexels-photo-4343780.jpeg"
+              alt="Séance de coaching professionnelle"
+              className="w-full h-96 object-cover rounded-lg shadow-2xl"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-charcoal/30 to-transparent rounded-lg" />
+          </div>
+        </div>
+
+        {/* Professional vs Popular Coaching Comparison */}
+        <div className="mb-24">
+          <h3 className="text-3xl font-light text-charcoal text-center mb-4 tracking-wide">
+            Coaching Professionnel vs « Coaching en Vogue »
+          </h3>
+          <p className="text-lg text-warm-gray text-center mb-12 max-w-3xl mx-auto">
+            Dans un océan de "coachs" auto-proclamés, comment distinguer l'authentique du superficiel ? 
+            Dans un monde saturé de conseils non filtrés, le cadre professionnel est votre garantie.
+          </p>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* Professional Coaching */}
+            <Card className="p-8 bg-warm-sage/5 border-warm-sage/20">
+              <div className="text-center mb-6">
+                <div className="bg-warm-sage p-3 rounded-full w-fit mx-auto mb-4">
+                  <Award className="h-8 w-8 text-cream-white" />
+                </div>
+                <h4 className="text-2xl font-medium text-charcoal">
+                  Coaching Professionnel Accrédité
+                </h4>
+              </div>
+              <div className="space-y-4">
+                {professionalCoaching.map((item, index) => (
+                  <div key={index} className="flex items-start">
+                    <CheckCircle className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0" />
+                    <span className="text-charcoal">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </Card>
+
+            {/* Popular Coaching */}
+            <Card className="p-8 bg-warm-gray/5 border-warm-gray/20">
+              <div className="text-center mb-6">
+                <div className="bg-warm-gray p-3 rounded-full w-fit mx-auto mb-4">
+                  <X className="h-8 w-8 text-cream-white" />
+                </div>
+                <h4 className="text-2xl font-medium text-charcoal">
+                  "Coaching" Non Encadré
+                </h4>
+              </div>
+              <div className="space-y-4">
+                {coachingEnVogue.map((item, index) => (
+                  <div key={index} className="flex items-start">
+                    <X className="h-5 w-5 text-warm-gray mt-1 mr-3 flex-shrink-0" />
+                    <span className="text-charcoal">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </Card>
+          </div>
+        </div>
+
+        {/* What You Become */}
+        <div className="bg-soft-gray/50 p-12 rounded-lg">
+          <h3 className="text-3xl font-light text-charcoal text-center mb-12 tracking-wide">
+            Ce Que Tu Deviens
+          </h3>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            {transformationPoints.map((point, index) => (
+              <div key={index} className="flex items-center space-x-3">
+                <Heart className="h-5 w-5 text-warm-sage flex-shrink-0" />
+                <span className="text-charcoal font-medium">{point}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Quote */}
+        <div className="mt-16 text-center max-w-5xl mx-auto">
+          <blockquote className="text-lg text-charcoal leading-relaxed italic">
+            "Trouver le bon coach, c'est trouver un allié stratégique qui comprend les codes culturels 
+            et le langage du silence de votre histoire. Il doit posséder l'empathie pour entendre votre 
+            vulnérabilité et la rigueur pour la transformer en force. Il doit vous poser les questions 
+            systémiques qui réveillent votre propre sagesse."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default WhyChooseSection;
