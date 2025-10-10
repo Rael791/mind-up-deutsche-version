@@ -74,7 +74,7 @@ const DomainsSection = () => {
           </div>
           
           <h2 className="text-5xl md:text-6xl font-serif font-light text-charcoal mb-8 tracking-tight">
-            Les Domaines d'Intervention
+            Votre Jardin Secret
           </h2>
           <div className="max-w-3xl mx-auto">
             <p className="text-2xl text-warm-gray font-light mb-4">Votre Terre de Transformation</p>
