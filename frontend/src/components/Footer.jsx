@@ -141,6 +141,7 @@ const Footer = () => {
             </p>
             <Button 
               size="lg"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-8 py-4 rounded-md transition-all duration-300"
             >
               Réserver Ma Séance Découverte Gratuite
