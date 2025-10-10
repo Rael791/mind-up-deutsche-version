@@ -27,8 +27,8 @@ const JourneySection = () => {
       icon: Zap,
       number: "3",
       title: "Sessions de Transformation",
-      subtitle: "6-10 séances",
-      description: "90min par séance, espacées de 2-3 semaines. Le temps nécessaire pour intégrer, digérer, transformer.",
+      subtitle: "L'accompagnement au cœur",
+      description: "90min par séance, espacées de 2-3 semaines. Le temps nécessaire pour intégrer, digérer, transformer en profondeur avec un suivi personnalisé.",
       color: "rich-chocolate",
       duration: "6-10 x 90min"
     },
