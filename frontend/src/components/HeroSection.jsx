@@ -108,15 +108,27 @@ const HeroSection = () => {
                     Mind'UP by Sanaa Ait Balla
                   </span>
                 </div>
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-light text-cream-white mb-8 leading-[0.9] tracking-tight">
-                  <span className="block overflow-hidden">
-                    <span className={`block transform transition-all duration-1000 ${
-                      index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
-                    }`}>
-                      {slide.title}
+                {index === 0 ? (
+                  <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-light text-cream-white mb-8 leading-[0.9] tracking-tight">
+                    <span className="block overflow-hidden">
+                      <span className={`block transform transition-all duration-1000 ${
+                        index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
+                      }`}>
+                        {slide.title}
+                      </span>
                     </span>
-                  </span>
-                </h1>
+                  </h1>
+                ) : (
+                  <div className={`w-full text-center transform transition-all duration-1000 ${
+                    index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
+                  } mb-8`}>
+                    <div className="bg-cream-white/10 backdrop-blur-md p-12 rounded-3xl border border-cream-white/20 max-w-5xl mx-auto">
+                      <h1 className="text-2xl md:text-4xl lg:text-5xl font-sans font-bold text-cream-white leading-tight tracking-wide uppercase">
+                        {slide.title}
+                      </h1>
+                    </div>
+                  </div>
+                )}
               </div>
               
               <div className="relative mb-8">
