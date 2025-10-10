@@ -101,12 +101,6 @@ const WhyChooseSection = () => {
               className="w-full h-96 object-cover rounded-lg shadow-2xl"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-charcoal/30 to-transparent rounded-lg" />
-            
-            {/* Overlay explaining 80/20 approach */}
-            <div className="absolute bottom-8 left-8 right-8 bg-cream-white/90 backdrop-blur-sm p-6 rounded-xl">
-              <h5 className="font-medium text-charcoal mb-2">L'Approche 80/20</h5>
-              <p className="text-sm text-warm-gray">80% de la sagesse vient de vous. Je vous guide pour la révéler et l'organiser en actions concrètes.</p>
-            </div>
           </div>
         </div>
 
