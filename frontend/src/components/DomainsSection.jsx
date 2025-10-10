@@ -173,6 +173,7 @@ const DomainsSection = () => {
                         {/* Premium CTA */}
                         <div className="mt-12">
                           <Button 
+                            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                             className={`group/btn relative bg-${domain.color} hover:bg-${domain.color}/90 text-cream-white font-medium px-8 py-4 rounded-2xl transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105 overflow-hidden`}
                           >
                             <span className="relative z-10 flex items-center">
