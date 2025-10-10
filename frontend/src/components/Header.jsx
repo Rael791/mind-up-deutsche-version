@@ -86,7 +86,13 @@ const Header = () => {
                   <Globe size={16} />
                   <span className="text-sm">{currentLanguage}</span>
                 </div>
-                <Button className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white text-sm px-4 py-2 rounded-md">
+                <Button 
+                  onClick={() => {
+                    setIsMenuOpen(false);
+                    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                  }}
+                  className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white text-sm px-4 py-2 rounded-md"
+                >
                   Séance Découverte
                 </Button>
               </div>
