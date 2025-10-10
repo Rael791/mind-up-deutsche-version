@@ -14,11 +14,12 @@ const HeroSection = () => {
       overlay: "bg-gradient-to-r from-charcoal/70 via-warm-sage/50 to-transparent"
     },
     {
-      title: "Entre les mondes, entre les mots",
-      subtitle: "Parce que ça commence par la compréhension du code de ta langue… de ton âme. Mind'Up, c'est l'alliance entre science et sens. Un coaching professionnel, systémique et interculturel, ancré dans ta réalité, respectueux de tes codes.",
-      cta: "Découvrir l'approche",
-      image: "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda",
-      overlay: "bg-gradient-to-r from-rich-chocolate/60 via-soft-taupe/40 to-transparent"
+      title: "LE LUXE N'EST PLUS CE QUE VOUS PORTEZ, C'EST CE QUE VOUS INCARNEZ",
+      subtitle: "Comme une œuvre rare au cœur d'un musée, ta valeur ne se mesure pas à ton apparence, mais à l'art subtil et précieux de prendre soin de ton monde intérieur.",
+      subheadline: "Investir en toi, ce n'est pas une dépense. C'est la préservation vivante de ton âme. Mind'Up n'est pas un luxe extérieur, c'est le luxe intime qui te révèle.",
+      cta: "Découvrir ce luxe intime",
+      image: "https://images.unsplash.com/photo-1625987306773-8b9e554b25e2",
+      overlay: "bg-gradient-to-r from-rich-chocolate/60 via-warm-sage/40 to-transparent"
     }
   ];
 
