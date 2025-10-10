@@ -314,15 +314,6 @@ const AboutSection = () => {
             </p>
             
             <p className="text-charcoal">
-              Marocaine de naissance et de cœur, cette terre d'âme et de sens. 
-              Allemande de nationalité, d'éducation, de discipline et de vision. 
-              Affinée par l'élégance du verbe français. J'ai appris à naviguer les non-dits culturels 
-              comme on apprend une langue maternelle. Entre Casablanca et Stuttgart, 
-              entre les thés à la menthe et les réunions structurées, 
-              entre la chaleur méditerranéenne et la rigueur germanique.
-            </p>
-            
-            <p className="text-charcoal">
               Je suis devenue tisseuse en traversant moi-même les frontières invisibles. 
               J'ai navigué ma vie entre les mondes, mes pieds dans deux terres, 
               mon cœur parlant trois langues, mon âme conjuguant mille nuances. 
