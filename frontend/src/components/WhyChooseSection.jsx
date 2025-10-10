@@ -12,11 +12,11 @@ const WhyChooseSection = () => {
   ];
 
   const coachingEnVogue = [
-    "Auto-proclamé sans formation",
-    "Pas de supervision",
-    "Pas de cadre déontologique",
-    "Conseils directs et solutions rapides",
-    "Approche généraliste sans spécialisation"
+    "Vidéos 'il faut faire ceci ou cela' qui créent plus de confusion",
+    "Saturation de conseils génériques sur les réseaux sociaux",
+    "Comparaisons constantes qui font perdre confiance en soi",
+    "Effets inverses : plus on consomme, plus on se sent perdue",
+    "Surcharge d'informations sans accompagnement personnalisé"
   ];
 
   const transformationPoints = [
