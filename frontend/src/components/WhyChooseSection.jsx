@@ -12,11 +12,11 @@ const WhyChooseSection = () => {
   ];
 
   const coachingEnVogue = [
-    "Vidéos 'il faut faire ceci ou cela' qui créent plus de confusion",
-    "Saturation de conseils génériques sur les réseaux sociaux",
-    "Comparaisons constantes qui font perdre confiance en soi",
-    "Effets inverses : plus on consomme, plus on se sent perdue",
-    "Surcharge d'informations sans accompagnement personnalisé"
+    "Conseils universels qui ne tiennent pas compte de votre réalité culturelle",
+    "Injonctions rapides sans compréhension de votre système familial",
+    "Méthodes importées qui ignorent vos codes et valeurs profondes",
+    "Accompagnement de surface sans exploration systémique",
+    "Promesses de transformation sans respect de votre rythme naturel"
   ];
 
   const transformationPoints = [
