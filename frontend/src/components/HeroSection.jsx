@@ -119,14 +119,24 @@ const HeroSection = () => {
                 </h1>
               </div>
               
-              <div className="relative mb-12">
+              <div className="relative mb-8">
                 <div className="absolute -left-6 top-0 bottom-0 w-1 bg-gradient-to-b from-warm-sage to-soft-taupe rounded-full"></div>
-                <p className={`text-lg md:text-xl text-cream-white/90 leading-relaxed max-w-3xl pl-8 transform transition-all duration-1200 delay-300 ${
+                <h2 className={`text-xl md:text-2xl text-cream-white/95 leading-relaxed max-w-3xl pl-8 font-serif font-light transform transition-all duration-1200 delay-300 ${
                   index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
                 }`}>
                   {slide.subtitle}
-                </p>
+                </h2>
               </div>
+              
+              {slide.subheadline && (
+                <div className="relative mb-12">
+                  <p className={`text-lg text-cream-white/85 leading-relaxed max-w-3xl pl-8 font-light transform transition-all duration-1200 delay-500 ${
+                    index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
+                  }`}>
+                    {slide.subheadline}
+                  </p>
+                </div>
+              )}
               
               <div className={`flex flex-col sm:flex-row gap-6 transform transition-all duration-1000 delay-600 ${
                 index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
