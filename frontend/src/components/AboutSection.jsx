@@ -367,31 +367,7 @@ const AboutSection = () => {
                 </div>
               </div>
 
-              {/* Full Width Conclusion */}
-              <div className="border-t border-warm-sage/20 pt-16 mt-16">
-                <div className="max-w-5xl mx-auto">
-                  <h4 className="text-3xl font-serif font-light text-charcoal text-center mb-8 tracking-tight">
-                    Passeuse entre les Mondes
-                  </h4>
-                  <div className="grid md:grid-cols-2 gap-12 items-center">
-                    <div>
-                      <p className="text-lg text-charcoal leading-relaxed font-light mb-6">
-                        Je suis devenue passeuse en traversant moi-même les frontières. 
-                        J'ai navigué ma vie entre les mondes, apprenant à conjuguer 
-                        <span className="text-warm-sage font-medium"> la flexibilité de l'âme orientale</span> avec 
-                        <span className="text-rich-chocolate font-medium"> la structure du fonctionnement occidental.</span>
-                      </p>
-                    </div>
-                    <div className="bg-gradient-to-br from-warm-sage/10 to-soft-taupe/10 p-8 rounded-2xl relative overflow-hidden">
-                      <div className="absolute top-0 right-0 w-16 h-16 bg-warm-sage/10 rounded-full blur-xl"></div>
-                      <blockquote className="text-lg font-serif font-light text-charcoal italic relative z-10 leading-relaxed">
-                        "Je ne vous apporterai pas seulement des outils. Je vous offrirai la compréhension profonde 
-                        de celle qui a navigué ces eaux tumultueuses et en a ramené une carte pour vous guider."
-                      </blockquote>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              {/* Section supprimée - intégrée dans le contenu principal */}
             </div>
           </div>
         </div>
