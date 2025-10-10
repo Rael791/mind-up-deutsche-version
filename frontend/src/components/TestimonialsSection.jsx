@@ -236,7 +236,10 @@ const TestimonialsSection = () => {
                 Votre histoire commence par une conversation.
               </p>
               
-              <button className="group relative bg-gradient-to-r from-warm-sage to-soft-taupe text-cream-white font-medium px-12 py-5 rounded-2xl transition-all duration-500 shadow-2xl hover:shadow-3xl hover:scale-105 overflow-hidden">
+              <button 
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                className="group relative bg-gradient-to-r from-warm-sage to-soft-taupe text-cream-white font-medium px-12 py-5 rounded-2xl transition-all duration-500 shadow-2xl hover:shadow-3xl hover:scale-105 overflow-hidden"
+              >
                 <span className="relative z-10 flex items-center text-lg">
                   <Heart className="mr-3 h-6 w-6 group-hover:animate-pulse" />
                   Écrire ma propre histoire de transformation
