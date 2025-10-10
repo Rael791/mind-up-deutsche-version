@@ -99,9 +99,10 @@ const ApproachSection = () => {
           <div className="grid md:grid-cols-3 gap-8">
             {pillars.map((pillar, index) => {
               const IconComponent = pillar.icon;
+              const bgColorClass = index === 0 ? 'bg-warm-sage' : index === 1 ? 'bg-soft-taupe' : 'bg-rich-chocolate';
               return (
                 <Card key={index} className="p-8 bg-cream-white border-soft-gray hover:shadow-xl transition-all duration-300 group">
-                  <div className={`bg-${pillar.color} p-4 rounded-full w-fit mx-auto mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                  <div className={`${bgColorClass} p-4 rounded-full w-fit mx-auto mb-6 group-hover:scale-110 transition-transform duration-300`}>
                     <IconComponent className="h-8 w-8 text-cream-white" />
                   </div>
                   <h4 className="text-2xl font-medium text-charcoal text-center mb-2">
