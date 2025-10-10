@@ -165,7 +165,10 @@ const RecognitionSection = () => {
             
             {/* Premium CTA */}
             <div className="mt-16">
-              <button className="group relative bg-gradient-to-r from-warm-sage to-soft-taupe text-cream-white font-medium px-12 py-4 rounded-full hover:scale-105 transition-all duration-500 shadow-xl hover:shadow-2xl overflow-hidden">
+              <button 
+                onClick={() => document.getElementById('approche')?.scrollIntoView({ behavior: 'smooth' })}
+                className="group relative bg-gradient-to-r from-warm-sage to-soft-taupe text-cream-white font-medium px-12 py-4 rounded-full hover:scale-105 transition-all duration-500 shadow-xl hover:shadow-2xl overflow-hidden"
+              >
                 <span className="relative z-10 flex items-center">
                   Découvrir mon approche unique
                   <Compass className="ml-3 h-5 w-5 group-hover:rotate-180 transition-transform duration-700" />
