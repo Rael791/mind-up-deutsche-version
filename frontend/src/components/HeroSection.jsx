@@ -89,10 +89,11 @@ const HeroSection = () => {
           }`}
         >
           <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat transform transition-transform duration-[7000ms]"
+            className="absolute inset-0 bg-cover bg-no-repeat transform transition-transform duration-[7000ms]"
             style={{ 
               backgroundImage: `url(${slide.image})`,
-              transform: index === currentSlide ? 'scale(1.05)' : 'scale(1)'
+              backgroundPosition: index === 0 ? 'center 40%' : 'center 30%',
+              transform: index === currentSlide ? 'scale(1.1)' : 'scale(1)'
             }}
           />
           <div className={`absolute inset-0 ${slide.overlay}`} />
