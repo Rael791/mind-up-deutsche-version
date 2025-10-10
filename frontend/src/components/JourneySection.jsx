@@ -36,10 +36,10 @@ const JourneySection = () => {
       icon: Star,
       number: "4",
       title: "Intégration et Autonomie", 
-      subtitle: "Tu deviens autonome dans ta croissance",
-      description: "Équipée d'outils pour continuer ton chemin avec confiance.",
+      subtitle: "Tu deviens maîtresse de ta croissance",
+      description: "Équipée d'outils personnalisés et d'une nouvelle compréhension de toi-même, tu continues ton chemin avec une confiance ancrée et une boussole intérieure claire.",
       color: "warm-sage",
-      duration: "À vie"
+      duration: "Pour la vie"
     }
   ];
 
