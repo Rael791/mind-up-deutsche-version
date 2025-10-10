@@ -50,7 +50,10 @@ const Header = () => {
                 <span>{currentLanguage}</span>
               </button>
             </div>
-            <Button className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-6 py-2 rounded-md transition-all duration-300">
+            <Button 
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-6 py-2 rounded-md transition-all duration-300"
+            >
               Séance Découverte
             </Button>
           </div>
