@@ -138,16 +138,16 @@ const HeroSection = () => {
                 </div>
               )}
               
-              <div className={`flex flex-col sm:flex-row gap-6 transform transition-all duration-1000 delay-600 ${
+              <div className={`flex flex-col sm:flex-row gap-5 transform transition-all duration-1000 delay-600 ${
                 index === currentSlide ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
               }`}>
                 <Button 
                   size="lg" 
-                  className="group relative bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-10 py-5 rounded-lg transition-all duration-500 overflow-hidden shadow-2xl hover:shadow-warm-sage/30 hover:scale-105"
+                  className="group relative bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-normal px-8 py-4 rounded-md transition-all duration-500 overflow-hidden shadow-lg hover:shadow-warm-sage/30 hover:scale-105"
                 >
-                  <span className="relative z-10 flex items-center">
+                  <span className="relative z-10 flex items-center text-sm md:text-base">
                     {slide.cta}
-                    <ArrowRight className="ml-3 h-5 w-5 group-hover:translate-x-2 transition-transform duration-300" />
+                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-2 transition-transform duration-300" />
                   </span>
                   <div className="absolute inset-0 bg-gradient-to-r from-warm-sage via-soft-taupe to-warm-sage transform -translate-x-full group-hover:translate-x-0 transition-transform duration-700"></div>
                 </Button>
@@ -155,10 +155,10 @@ const HeroSection = () => {
                 <Button 
                   variant="outline" 
                   size="lg"
-                  className="group border-2 border-cream-white/40 text-cream-white hover:bg-cream-white/10 hover:border-cream-white font-medium px-10 py-5 rounded-lg transition-all duration-300 backdrop-blur-sm hover:scale-105"
+                  className="group border border-cream-white/40 text-cream-white hover:bg-cream-white/10 hover:border-cream-white font-normal px-8 py-4 rounded-md transition-all duration-300 backdrop-blur-sm hover:scale-105"
                 >
-                  <span className="flex items-center">
-                    <Heart className="mr-3 h-5 w-5 group-hover:text-warm-sage transition-colors" />
+                  <span className="flex items-center text-sm md:text-base">
+                    <Heart className="mr-2 h-4 w-4 group-hover:text-warm-sage transition-colors" />
                     Séance Découverte Gratuite
                   </span>
                 </Button>
