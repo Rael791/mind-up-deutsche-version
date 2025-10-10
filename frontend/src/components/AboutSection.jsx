@@ -71,47 +71,7 @@ const AboutSection = () => {
           <div class="w-32 h-1 bg-gradient-to-r from-warm-sage to-soft-taupe mx-auto rounded-full"></div>
         </div>
 
-        {/* Entre les Mondes Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
-          <div>
-            <h3 className="text-4xl font-serif font-light text-charcoal mb-8 tracking-tight flex items-center">
-              <div className="bg-warm-sage/20 p-3 rounded-xl mr-4">
-                <Globe className="h-8 w-8 text-warm-sage" />
-              </div>
-              Entre les Mondes
-            </h3>
-            <div className="space-y-8">
-              <div className="group">
-                <p className="text-xl text-charcoal leading-relaxed mb-4 transform group-hover:translate-x-2 transition-transform duration-300">
-                  Marocaine de naissance et de cœur, cette terre d'âme et de sens. 
-                  Allemande de nationalité, d'éducation, de discipline et de vision. 
-                  Affinée par l'élégance du verbe français.
-                </p>
-                <div className="w-16 h-px bg-warm-sage/40 group-hover:w-24 transition-all duration-500"></div>
-              </div>
-              
-              <div className="group">
-                <p className="text-lg text-charcoal leading-relaxed mb-4 transform group-hover:translate-x-2 transition-transform duration-300 delay-100">
-                  J'ai appris à naviguer les non-dits culturels comme on apprend une langue maternelle. 
-                  Entre Casablanca et Stuttgart, entre les thés à la menthe et les réunions structurées, 
-                  entre la chaleur méditerranéenne et la rigueur germanique.
-                </p>
-                <div className="w-16 h-px bg-soft-taupe/40 group-hover:w-24 transition-all duration-500 delay-100"></div>
-              </div>
-            </div>
-          </div>
-
-          <div className="relative group">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="https://images.unsplash.com/photo-1622104547694-574ff6207fe6"
-                alt="Paysage méditerranéen moderne"
-                className="w-full h-96 object-cover transform group-hover:scale-110 transition-transform duration-1000"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 via-transparent to-warm-sage/20" />
-            </div>
-          </div>
-        </div>
+        {/* Section supprimée - contenu intégré dans L'Alchimie du Trop */}
 
         {/* Formation et Expertise Section */}
         <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden mb-32">
