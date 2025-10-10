@@ -278,10 +278,7 @@ const AboutSection = () => {
                   </div>
                 </div>
 
-                {/* Poetic sections moved outside main container for full width */}
               </div>
-
-              {/* Section supprimée - intégrée dans le contenu principal */}
             </div>
           </div>
         </div>
