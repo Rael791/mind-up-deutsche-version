@@ -10,7 +10,7 @@ const HeroSection = () => {
       title: "Femme racine du monde, porteuse d'avenirs",
       subtitle: "Tu ne portes pas seulement une vie ; tu portes la continuité. Ton identité mérite un espace. Ton histoire mérite du respect. Ton présent mérite de te ressembler.",
       cta: "Reconnaître ma valeur",
-      image: "https://images.unsplash.com/photo-1637690076866-c4809faa5d1d",
+      image: "https://customer-assets.emergentagent.com/job_mindup-landing/artifacts/nm1er5gw_Gemini_Generated_Image_mmvpzsmmvpzsmmvp.png",
       overlay: "bg-gradient-to-r from-charcoal/70 via-warm-sage/50 to-transparent"
     },
     {
