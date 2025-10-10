@@ -284,85 +284,56 @@ const AboutSection = () => {
         </div>
       </div>
 
-      {/* Full Width Poetic Sections - Outside main container */}
-      <div className="w-full space-y-16 py-16">
-        {/* Le Choix de ne pas Choisir */}
-        <div className="w-full text-center px-4 sm:px-6 lg:px-8">
-          <h4 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight">
-            Le Choix de ne pas Choisir
+      {/* Full Width Unified Poetic Section */}
+      <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-24 px-6 md:px-12 lg:px-16">
+        <div className="max-w-6xl mx-auto">
+          <h4 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-16 tracking-tight text-left">
+            L'Alchimie du « Trop »
           </h4>
-          <div className="space-y-6 text-lg leading-relaxed font-light">
+          
+          <div className="prose prose-xl max-w-none text-left space-y-8 leading-relaxed font-light">
             <p className="text-charcoal">
-              J'ai longtemps cru qu'il fallait choisir.<br />
-              Être la mère ou la femme de carrière.<br />
-              L'une ou l'autre.<br />
-              <span className="text-warm-sage font-medium italic">Comme si l'âme pouvait se diviser.</span>
+              J'ai longtemps cru qu'il fallait choisir. Être la mère ou la femme de carrière. L'une ou l'autre. 
+              <span className="text-warm-sage font-medium italic">Comme si l'âme pouvait se diviser.</span> 
+              Mais la vérité, douce et implacable, c'est qu'on ne choisit pas. 
+              <span className="text-warm-sage font-medium">On tient tout. On devient tout.</span> 
+              On s'ajuste, on glisse, on tient bon. Comme l'eau qui épouse la forme de chaque vase sans jamais perdre sa nature profonde.
             </p>
+            
             <p className="text-charcoal">
-              Mais la vérité, douce et implacable, c'est qu'on ne choisit pas.<br />
-              <span className="text-warm-sage font-medium">On tient tout. On devient tout.</span><br />
-              On s'ajuste, on glisse, on tient bon.<br />
-              Comme l'eau qui épouse la forme de chaque vase<br />
-              sans jamais perdre sa nature profonde.
+              J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction, à un cadre, à une définition. 
+              <span className="text-rich-chocolate font-medium italic">Car comment contenir l'océan dans un verre ?</span> 
+              J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span> — 
+              trop sensible, comme si sentir était un défaut, trop engagée, comme si l'âme devait rester tiède, 
+              trop complexe, comme si la richesse intérieure dérangeait — 
+              <span className="text-warm-sage font-medium text-xl">en excellence vivante.</span>
             </p>
-          </div>
-        </div>
-
-        {/* J'ai transformé */}
-        <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-16 px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h4 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight">
-              L'Alchimie du « Trop »
-            </h4>
-            <div className="space-y-6 text-lg leading-relaxed">
-              <p className="text-charcoal font-light">
-                J'ai choisi que mes chemins soient aussi multiples que mes vérités.<br />
-                Refusé de me réduire à une fonction, à un cadre, à une définition.<br />
-                <span className="text-rich-chocolate font-medium italic">Car comment contenir l'océan dans un verre ?</span>
-              </p>
-              <p className="text-charcoal font-light">
-                J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span><br />
-                — trop sensible, comme si sentir était un défaut,<br />
-                — trop engagée, comme si l'âme devait rester tiède,<br />
-                — trop complexe, comme si la richesse intérieure dérangeait —<br />
-                <span className="text-warm-sage font-medium text-xl">en excellence vivante.</span>
-              </p>
-              <p className="text-warm-gray italic font-light">
-                Car ce « trop » était en réalité ma signature.<br />
-                L'empreinte unique de mon passage sur cette terre.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Tisseuse entre les Mondes */}
-        <div className="w-full text-center px-4 sm:px-6 lg:px-8">
-          <h4 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight">
-            Tisseuse entre les Mondes
-          </h4>
-          <div className="space-y-8 text-lg leading-relaxed">
-            <p className="text-charcoal font-light">
-              Je suis devenue tisseuse en traversant moi-même les frontières invisibles.<br />
-              J'ai navigué ma vie entre les mondes, mes pieds dans deux terres,<br />
-              mon cœur parlant trois langues, mon âme conjuguant mille nuances.<br />
-              <span className="text-warm-sage font-medium italic">Apprenant à marier la flexibilité de l'âme orientale<br />
+            
+            <p className="text-warm-gray italic">
+              Car ce « trop » était en réalité ma signature. L'empreinte unique de mon passage sur cette terre.
+            </p>
+            
+            <p className="text-charcoal">
+              Je suis devenue tisseuse en traversant moi-même les frontières invisibles. 
+              J'ai navigué ma vie entre les mondes, mes pieds dans deux terres, 
+              mon cœur parlant trois langues, mon âme conjuguant mille nuances. 
+              <span className="text-warm-sage font-medium italic">Apprenant à marier la flexibilité de l'âme orientale 
               avec la structure du fonctionnement occidental.</span>
             </p>
-            <div className="bg-warm-sage/10 p-8 rounded-2xl border border-warm-sage/20 max-w-4xl mx-auto">
-              <blockquote className="text-xl font-serif font-light text-charcoal italic leading-relaxed">
-                "Je ne vous apporterai pas seulement des outils froids et techniques.<br />
-                Je vous offrirai la compréhension profonde de celle qui a navigué<br />
-                ces eaux tumultueuses, qui s'est perdue et retrouvée,<br />
-                qui a pleuré et ri dans les mêmes larmes,<br />
-                <span className="text-warm-sage font-medium">et qui en a ramené une carte tracée à l'encre du cœur<br />
+            
+            <div className="bg-warm-sage/10 p-10 rounded-2xl border border-warm-sage/20 my-12">
+              <blockquote className="text-xl font-serif text-charcoal italic leading-relaxed text-left">
+                "Je ne vous apporterai pas seulement des outils froids et techniques. 
+                Je vous offrirai la compréhension profonde de celle qui a navigué ces eaux tumultueuses, 
+                qui s'est perdue et retrouvée, qui a pleuré et ri dans les mêmes larmes, 
+                <span className="text-warm-sage font-medium">et qui en a ramené une carte tracée à l'encre du cœur 
                 pour vous guider vers votre propre lumière."</span>
               </blockquote>
             </div>
-            <p className="text-warm-gray font-light italic">
-              Mon approche est unique car elle allie l'excellence académique<br />
-              à l'humilité de l'expérience vécue,<br />
-              la rigueur méthodologique à la chaleur de l'âme<br />
-              qui a su transformer ses blessures en sagesse.
+            
+            <p className="text-warm-gray italic text-lg">
+              Mon approche est unique car elle allie l'excellence académique à l'humilité de l'expérience vécue, 
+              la rigueur méthodologique à la chaleur de l'âme qui a su transformer ses blessures en sagesse.
             </p>
           </div>
         </div>
