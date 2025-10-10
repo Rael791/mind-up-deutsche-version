@@ -171,6 +171,7 @@ const PricingSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
               size="lg"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-8 py-4 rounded-md transition-all duration-300"
             >
               Réserver ma conversation d'exploration
@@ -178,6 +179,7 @@ const PricingSection = () => {
             <Button 
               variant="outline"
               size="lg" 
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="border-2 border-warm-sage text-warm-sage hover:bg-warm-sage hover:text-cream-white font-medium px-8 py-4 rounded-md transition-all duration-300"
             >
               Poser mes questions
