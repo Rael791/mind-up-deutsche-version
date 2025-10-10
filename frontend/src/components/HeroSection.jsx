@@ -144,6 +144,7 @@ const HeroSection = () => {
               }`}>
                 <Button 
                   size="lg" 
+                  onClick={() => document.getElementById('apropos')?.scrollIntoView({ behavior: 'smooth' })}
                   className="group relative bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-normal px-8 py-4 rounded-md transition-all duration-500 overflow-hidden shadow-lg hover:shadow-warm-sage/30 hover:scale-105"
                 >
                   <span className="relative z-10 flex items-center text-sm md:text-base">
@@ -156,6 +157,7 @@ const HeroSection = () => {
                 <Button 
                   variant="outline" 
                   size="lg"
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                   className="group border border-cream-white/40 text-cream-white hover:bg-cream-white/10 hover:border-cream-white font-normal px-8 py-4 rounded-md transition-all duration-300 backdrop-blur-sm hover:scale-105"
                 >
                   <span className="flex items-center text-sm md:text-base">
