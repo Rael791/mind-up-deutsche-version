@@ -62,18 +62,27 @@ const WhyChooseSection = () => {
               et les neurosciences comportementales.
             </p>
             
-            <div className="space-y-4">
-              <div className="flex items-center">
-                <div className="bg-warm-sage text-cream-white w-16 h-8 rounded-full flex items-center justify-center text-sm font-medium mr-4">
-                  80%
+            <div className="bg-gradient-to-r from-warm-sage/10 to-soft-taupe/10 p-6 rounded-2xl border border-warm-sage/20 mb-6">
+              <h4 className="text-lg font-medium text-charcoal mb-4">La Répartition 80/20 : Votre Autonomisation</h4>
+              <div className="space-y-4">
+                <div className="flex items-start space-x-4">
+                  <div className="bg-warm-sage text-cream-white w-20 h-12 rounded-xl flex items-center justify-center text-lg font-bold flex-shrink-0">
+                    80%
+                  </div>
+                  <div>
+                    <h5 className="font-medium text-charcoal mb-2">Votre Expertise Intérieure</h5>
+                    <p className="text-warm-gray text-sm">Vous possédez déjà toute la sagesse nécessaire. Vous connaissez vos valeurs, vos rêves, votre histoire. Mon rôle est de vous aider à organiser cette richesse en vision claire et actions concrètes.</p>
+                  </div>
                 </div>
-                <span className="text-charcoal">Coachée</span>
-              </div>
-              <div className="flex items-center">
-                <div className="bg-soft-taupe text-charcoal w-16 h-8 rounded-full flex items-center justify-center text-sm font-medium mr-4">
-                  20%
+                <div className="flex items-start space-x-4">
+                  <div className="bg-soft-taupe text-charcoal w-20 h-12 rounded-xl flex items-center justify-center text-lg font-bold flex-shrink-0">
+                    20%
+                  </div>
+                  <div>
+                    <h5 className="font-medium text-charcoal mb-2">Ma Facilitation Experte</h5>
+                    <p className="text-warm-gray text-sm">J'apporte la structure, les outils systémiques et l'art de poser les bonnes questions. Je vous aide à voir ce que vous ne pouvez pas voir seule et à transformer vos insights en transformations durables.</p>
+                  </div>
                 </div>
-                <span className="text-charcoal">Coach</span>
               </div>
             </div>
 
