@@ -6,7 +6,7 @@ export const testimonials = [
     name: "Samar",
     role: "Femme au foyer",
     location: "Strasbourg",
-    image: "https://images.unsplash.com/photo-1637690076866-c4809faa5d1d",
+    image: "https://images.unsplash.com/photo-1625987306773-8b9e554b25e2",
     quote: "Je n'ai pas eu à expliquer pourquoi un simple appel familial pouvait me vider de mon énergie. Elle le comprenait. Elle m'a appris à poser des frontières avec grâce, sans trahir mon amour vers eux parce que j'ai commencé à voir les choses différemment et souhaitais si seulement ils pouvaient les voir aussi de face.",
     category: "personal"
   },
@@ -15,7 +15,7 @@ export const testimonials = [
     name: "Sarah",
     role: "Consultante",
     location: "Genève",
-    image: "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda",
+    image: "https://images.pexels.com/photos/34225151/pexels-photo-34225151.jpeg",
     quote: "M'a aidée à réconcilier la femme d'affaires que je suis devenue avec la jeune fille que j'ai toujours été, ce goût de légèreté est bizarre parce que je ne le connaissais pas et je ne voudrais plus jamais le perdre.",
     category: "business"
   },
@@ -24,7 +24,7 @@ export const testimonials = [
     name: "Amani",
     role: "Nouvelle Maman",
     location: "Karlsruhe",
-    image: "https://images.unsplash.com/photo-1611892867709-f98cc8c3b309",
+    image: "https://images.pexels.com/photos/1036622/pexels-photo-1036622.jpeg",
     quote: "Le post-partum en Allemagne, loin de ma famille, était un désert. Sanaa a été mon oasis. Elle a compris ma solitude sans un mot, m'a accompagnée avec tant de douceur et de compréhension. Elle savait exactement ce que je traversais.",
     category: "maternity"
   },
@@ -33,7 +33,7 @@ export const testimonials = [
     name: "Leila",
     role: "Directrice",
     location: "Zurich",
-    image: "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4",
+    image: "https://images.unsplash.com/photo-1521511189395-b82252213754",
     quote: "Son approche systémique m'a aidée à gérer mon équipe multiculturelle avec une empathie et une efficacité que je ne pensais pas possibles. Je dirige maintenant avec mon cœur autant qu'avec ma tête.",
     category: "leadership"
   }
