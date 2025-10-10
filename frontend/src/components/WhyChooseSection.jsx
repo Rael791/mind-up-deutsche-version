@@ -133,7 +133,7 @@ const WhyChooseSection = () => {
                   <X className="h-8 w-8 text-cream-white" />
                 </div>
                 <h4 className="text-2xl font-medium text-charcoal">
-                  "Coaching" Non Encadré
+                  "Coaching" Sauvage des Réseaux
                 </h4>
               </div>
               <div className="space-y-4">
