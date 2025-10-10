@@ -208,91 +208,131 @@ const AboutSection = () => {
             <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-soft-taupe/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700 delay-200"></div>
           </div>
 
-          {/* Premium Content - La Femme */}
-          <div className="space-y-12">
-            {/* Pause - Avant tout je suis une femme */}
-            <div className="relative">
-              <div className="absolute -left-6 top-0 w-1 h-32 bg-gradient-to-b from-warm-sage to-soft-taupe rounded-full"></div>
-              <div className="pl-8">
-                <div className="bg-gradient-to-r from-warm-sage/10 to-soft-taupe/10 p-8 rounded-2xl border border-warm-sage/20 mb-8">
-                  <h3 className="text-3xl font-serif font-light text-charcoal mb-6 tracking-tight text-center">
-                    Mais avant tout, je suis une femme
-                  </h3>
-                  <div className="h-px bg-warm-sage/30 w-24 mx-auto mb-6"></div>
+          {/* Creative Content - La Femme */}
+          <div className="relative">
+            {/* Artistic Typography Layout */}
+            <div className="space-y-16">
+              {/* Opening Statement - Full Width Creative */}
+              <div className="text-center relative">
+                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-8 opacity-20">
+                  <Heart className="h-24 w-24 text-warm-sage animate-pulse" />
                 </div>
-                
-                <p className="text-xl text-charcoal leading-relaxed mb-6 font-light">
-                  Avant les enfants, avant les projets, avant le bruit, avant les rôles. 
-                  Je suis moi. La femme. Entière. Vivante. Assez.
-                </p>
-                <p className="text-lg text-warm-gray leading-relaxed mb-6 font-light">
-                  Pas parce que je donne, ni parce que je réussis. Mais simplement parce que je suis. 
-                  C'est ça, la base. Celle qu'on oublie trop souvent. Celle qu'on apprend à réaimer quand on se sent effacée.
-                </p>
+                <h3 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-8 tracking-tight relative z-10">
+                  Mais avant tout, je suis une femme
+                </h3>
+                <div className="w-32 h-1 bg-gradient-to-r from-warm-sage to-soft-taupe mx-auto rounded-full mb-12"></div>
               </div>
-            </div>
 
-            {/* Les facettes de la femme */}
-            <div className="space-y-8">
-              <div className="bg-gradient-to-r from-warm-sage/10 to-warm-sage/5 p-8 rounded-2xl border border-warm-sage/20">
-                <h4 className="text-xl font-medium text-charcoal mb-4 font-serif flex items-center">
-                  <Heart className="h-6 w-6 text-warm-sage mr-3" />
-                  La Maman
-                </h4>
-                <p className="text-warm-gray leading-relaxed font-light mb-4">
-                  Trois naissances. Trois tempêtes douces. Et trois versions de moi-même que j'ai appris à aimer à nouveau.
-                </p>
+              {/* Flowing Text Layout */}
+              <div className="grid lg:grid-cols-12 gap-8 items-start">
+                {/* Left Column - Key Phrases */}
+                <div className="lg:col-span-5 space-y-12">
+                  <div className="relative">
+                    <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-warm-sage via-soft-taupe to-transparent rounded-full"></div>
+                    <div className="pl-8">
+                      <p className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-relaxed mb-6">
+                        Avant les enfants,<br />
+                        avant les projets,<br />
+                        avant le bruit,<br />
+                        <span className="text-warm-sage">avant les rôles.</span>
+                      </p>
+                      <div className="space-y-4">
+                        <p className="text-xl text-charcoal font-light">Je suis moi.</p>
+                        <p className="text-xl text-charcoal font-light">La femme.</p>
+                        <p className="text-xl text-warm-sage font-medium">Entière. Vivante. Assez.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="text-center bg-warm-sage/5 p-8 rounded-2xl border-l-4 border-warm-sage">
+                    <p className="text-lg text-charcoal italic font-light leading-relaxed">
+                      "Pas parce que je donne,<br />
+                      ni parce que je réussis.<br />
+                      Mais simplement<br />
+                      <span className="text-warm-sage font-medium">parce que je suis."</span>
+                    </p>
+                  </div>
+                </div>
+
+                {/* Center Column - Flowing Content */}
+                <div className="lg:col-span-4 space-y-10">
+                  <div className="relative">
+                    <h4 className="text-2xl font-serif font-medium text-charcoal mb-6 flex items-center">
+                      <div className="w-3 h-3 bg-warm-sage rounded-full mr-4 animate-pulse"></div>
+                      La Maman
+                    </h4>
+                    <p className="text-charcoal leading-relaxed font-light mb-6">
+                      <span className="text-warm-sage font-medium">Trois naissances.</span> Trois tempêtes douces. 
+                      Et trois versions de moi-même que j'ai appris à aimer à nouveau.
+                    </p>
+                  </div>
+
+                  <div className="relative">
+                    <h4 className="text-2xl font-serif font-medium text-charcoal mb-6 flex items-center">
+                      <div className="w-3 h-3 bg-soft-taupe rounded-full mr-4 animate-pulse" style={{animationDelay: '1s'}}></div>
+                      L'Épouse
+                    </h4>
+                    <p className="text-charcoal leading-relaxed font-light mb-4">
+                      Pas parfaite. <span className="text-soft-taupe font-medium">Mais vraie.</span> 
+                      Aimante, blessable, résistante.
+                    </p>
+                    <p className="text-warm-gray leading-relaxed font-light italic text-sm">
+                      L'intimité qui change. Les rendez-vous qu'on ne prend plus. 
+                      La tendresse silencieuse, parfois fragile, mais vivante.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Right Column - Transformation Story */}
+                <div className="lg:col-span-3 space-y-8">
+                  <div className="bg-gradient-to-b from-rich-chocolate/5 to-warm-sage/10 p-6 rounded-2xl border border-warm-sage/20">
+                    <h5 className="text-lg font-medium text-charcoal mb-4">Le Choix de ne pas Choisir</h5>
+                    <p className="text-charcoal font-light text-sm leading-relaxed mb-4">
+                      J'ai longtemps cru qu'il fallait choisir. Être la mère ou la femme de carrière.
+                    </p>
+                    <p className="text-warm-sage font-medium text-sm italic">
+                      Mais la vérité, c'est qu'on ne choisit pas. On tient tout.
+                    </p>
+                  </div>
+
+                  <div className="text-right">
+                    <p className="text-lg text-charcoal font-light leading-relaxed">
+                      J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span>
+                    </p>
+                    <p className="text-warm-gray text-sm mt-2">
+                      — trop sensible, trop engagée, trop complexe —
+                    </p>
+                    <p className="text-xl text-warm-sage font-medium mt-4">
+                      en excellence vivante.
+                    </p>
+                  </div>
+                </div>
               </div>
-              
-              <div className="bg-gradient-to-r from-soft-taupe/10 to-soft-taupe/5 p-8 rounded-2xl border border-soft-taupe/20">
-                <h4 className="text-xl font-medium text-charcoal mb-4 font-serif flex items-center">
-                  <Users className="h-6 w-6 text-soft-taupe mr-3" />
-                  L'Épouse
-                </h4>
-                <p className="text-warm-gray leading-relaxed font-light mb-4">
-                  Pas parfaite. Mais vraie. Aimante, blessable, résistante. 
-                  Toujours en train d'apprendre ce que ça veut dire d'aimer à deux quand on devient trois, puis quatre, puis cinq.
-                </p>
-                <p className="text-warm-gray leading-relaxed font-light italic">
-                  L'intimité qui change. Les rendez-vous qu'on ne prend plus. La tendresse silencieuse, parfois fragile, mais vivante.
-                </p>
-              </div>
-            </div>
-            
-            {/* Le choix de ne pas choisir */}
-            <div className="bg-gradient-to-r from-rich-chocolate/10 to-warm-sage/10 p-8 rounded-2xl border border-warm-sage/20">
-              <p className="text-charcoal leading-relaxed font-light mb-4">
-                J'ai longtemps cru qu'il fallait choisir. Être la mère ou la femme de carrière. L'une ou l'autre.
-              </p>
-              <p className="text-charcoal leading-relaxed font-light mb-6">
-                Mais la vérité, c'est qu'on ne choisit pas. On tient tout. On devient tout. On s'ajuste, on glisse, on tient bon.
-              </p>
-              
-              <div className="border-l-4 border-warm-sage pl-6">
-                <p className="text-lg text-charcoal italic font-light mb-4">
-                  J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction ou un cadre. 
-                </p>
-                <p className="text-lg text-charcoal italic font-light">
-                  J'ai transformé ce que l'on appelait « trop » — trop sensible, trop engagée, trop complexe — en excellence vivante.
-                </p>
-              </div>
-            </div>
-            
-            {/* Passeuse entre les mondes */}
-            <div className="bg-gradient-to-r from-warm-sage/10 to-soft-taupe/10 p-8 rounded-2xl border border-warm-sage/20">
-              <h4 className="text-xl font-medium text-charcoal mb-4 font-serif">Passeuse entre les Mondes</h4>
-              <p className="text-warm-gray leading-relaxed font-light mb-4">
-                Je suis devenue passeuse en traversant moi-même les frontières. J'ai navigué ma vie entre les mondes, 
-                apprenant à conjuguer la flexibilité de l'âme orientale avec la structure du fonctionnement occidental.
-              </p>
-              
-              <div className="mt-6 p-6 bg-cream-white rounded-xl">
-                <blockquote className="text-lg font-serif font-light text-charcoal italic">
-                  "Je ne vous apporterai pas seulement des outils. Je vous offrirai la compréhension profonde 
-                  de celle qui a navigué ces eaux tumultueuses et en a ramené une carte pour vous guider. 
-                  Mon approche est unique car elle allie l'excellence académique et méthodologique 
-                  à l'humilité et la chaleur de l'expérience vécue."
-                </blockquote>
+
+              {/* Full Width Conclusion */}
+              <div className="border-t border-warm-sage/20 pt-16 mt-16">
+                <div className="max-w-5xl mx-auto">
+                  <h4 className="text-3xl font-serif font-light text-charcoal text-center mb-8 tracking-tight">
+                    Passeuse entre les Mondes
+                  </h4>
+                  <div className="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                      <p className="text-lg text-charcoal leading-relaxed font-light mb-6">
+                        Je suis devenue passeuse en traversant moi-même les frontières. 
+                        J'ai navigué ma vie entre les mondes, apprenant à conjuguer 
+                        <span className="text-warm-sage font-medium"> la flexibilité de l'âme orientale</span> avec 
+                        <span className="text-rich-chocolate font-medium"> la structure du fonctionnement occidental.</span>
+                      </p>
+                    </div>
+                    <div className="bg-gradient-to-br from-warm-sage/10 to-soft-taupe/10 p-8 rounded-2xl relative overflow-hidden">
+                      <div className="absolute top-0 right-0 w-16 h-16 bg-warm-sage/10 rounded-full blur-xl"></div>
+                      <blockquote className="text-lg font-serif font-light text-charcoal italic relative z-10 leading-relaxed">
+                        "Je ne vous apporterai pas seulement des outils. Je vous offrirai la compréhension profonde 
+                        de celle qui a navigué ces eaux tumultueuses et en a ramené une carte pour vous guider."
+                      </blockquote>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
