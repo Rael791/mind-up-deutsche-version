@@ -263,6 +263,7 @@ const InvestmentSection = () => {
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button 
               size="lg"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="group relative bg-gradient-to-r from-warm-sage to-rich-chocolate text-cream-white font-medium px-12 py-5 rounded-2xl transition-all duration-500 shadow-2xl hover:shadow-3xl hover:scale-105 overflow-hidden"
             >
               <span className="relative z-10 flex items-center text-lg">
