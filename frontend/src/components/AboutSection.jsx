@@ -129,33 +129,38 @@ const AboutSection = () => {
               <div>
                 <h4 className="text-xl font-medium text-charcoal mb-8 flex items-center">
                   <Award className="h-6 w-6 text-warm-sage mr-3" />
-                  Formation Universitaire & Certifications
+                  Formation & Certifications
                 </h4>
-                <div className="space-y-6">
-                  <div className="bg-gradient-to-r from-warm-sage/10 to-soft-taupe/10 p-6 rounded-2xl">
-                    <h5 className="font-medium text-charcoal mb-3">Diplômes Universitaires</h5>
-                    <ul className="space-y-2 text-warm-gray font-light">
-                      <li>• Business International & Études Interculturelles</li>
-                      <li>• Business Administration and Economics</li>
-                    </ul>
+                <div className="space-y-4">
+                  <div className="group flex items-start">
+                    <Award className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
+                    <span className="text-charcoal font-light leading-relaxed group-hover:translate-x-1 transition-transform duration-300">
+                      Diplôme universitaire en Business International & Études Interculturelles
+                    </span>
                   </div>
-                  
-                  <div className="bg-gradient-to-r from-warm-sage/10 to-soft-taupe/10 p-6 rounded-2xl">
-                    <h5 className="font-medium text-charcoal mb-3">Certifications Professionnelles</h5>
-                    <ul className="space-y-2 text-warm-gray font-light">
-                      <li>• Business Coach Certifiée selon International Coach Federation (ICF)</li>
-                      <li>• Spécialiste en Coaching Systémique et Interculturel</li>
-                      <li>• Coach PNL Certifiée</li>
-                      <li>• Consultante certifiée ISO 17024</li>
-                    </ul>
+                  <div className="group flex items-start">
+                    <Award className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
+                    <span className="text-charcoal font-light leading-relaxed group-hover:translate-x-1 transition-transform duration-300">
+                      Diplôme universitaire en Business Administration and Economics
+                    </span>
                   </div>
-                  
-                  <div className="bg-gradient-to-r from-rich-chocolate/10 to-warm-sage/10 p-6 rounded-2xl border border-warm-sage/20">
-                    <p className="text-charcoal italic font-light">
-                      <span className="font-medium">"Einem der höchsten Qualitätsstandards für Professionalität in der Coaching-Welt. Psychologisch fundiert"</span>
-                      <br />
-                      — L'un des plus hauts standards de qualité pour le professionnalisme dans le monde du coaching. Fondé psychologiquement.
-                    </p>
+                  <div className="group flex items-start">
+                    <Award className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
+                    <span className="text-charcoal font-light leading-relaxed group-hover:translate-x-1 transition-transform duration-300">
+                      Business Coach Certifiée selon International Coach Federation (ICF)
+                    </span>
+                  </div>
+                  <div className="group flex items-start">
+                    <Award className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
+                    <span className="text-charcoal font-light leading-relaxed group-hover:translate-x-1 transition-transform duration-300">
+                      Spécialiste en Coaching Systémique, Interculturel et PNL
+                    </span>
+                  </div>
+                  <div className="group flex items-start">
+                    <Award className="h-5 w-5 text-warm-sage mt-1 mr-3 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" />
+                    <span className="text-charcoal font-light leading-relaxed group-hover:translate-x-1 transition-transform duration-300">
+                      Consultante et formatrice accréditée ISO 17024 - L'un des plus hauts standards de qualité pour le professionnalisme dans le monde du coaching. Fondé psychologiquement.
+                    </span>
                   </div>
                 </div>
               </div>
