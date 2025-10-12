@@ -45,16 +45,54 @@ const InvestmentSection = () => {
         </div>
 
         {/* Main Philosophy Statement */}
-        <div className="max-w-5xl mx-auto mb-24">
-          <div className="bg-gradient-to-br from-rich-chocolate/10 via-warm-sage/15 to-soft-taupe/10 p-16 rounded-3xl border border-rich-chocolate/20 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-48 h-48 bg-warm-sage/10 rounded-full blur-3xl"></div>
-            <div className="absolute bottom-0 left-0 w-32 h-32 bg-rich-chocolate/10 rounded-full blur-2xl"></div>
+        <div className="max-w-6xl mx-auto mb-24">
+          <div className="bg-gradient-to-br from-rich-chocolate/10 via-warm-sage/15 to-soft-taupe/10 p-12 md:p-16 rounded-3xl border border-rich-chocolate/20 relative overflow-hidden shadow-2xl">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-48 h-48 bg-rich-chocolate/10 rounded-full blur-2xl"></div>
             
-            <div className="relative z-10 text-center">
-              <h3 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-12 tracking-tight leading-tight">
-                LE LUXE N'EST PLUS CE QUE VOUS PORTEZ.<br />
-                <span className="text-rich-chocolate">C'EST CE QUE VOUS INCARNEZ.</span>
-              </h3>
+            <div className="relative z-10 space-y-12">
+              <div className="text-center space-y-8">
+                <p className="text-2xl md:text-3xl font-light text-charcoal leading-relaxed">
+                  Certains investissements définissent non seulement votre succès, mais votre <span className="font-serif italic text-rich-chocolate">légende</span>.
+                </p>
+                
+                <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed max-w-4xl mx-auto">
+                  Dans un monde où le luxe se banalise, le véritable privilège est l'accès à une transformation si profonde qu'elle redéfinit votre place dans le monde.
+                </p>
+              </div>
+
+              {/* Masterpiece Statement */}
+              <div className="bg-gradient-to-r from-warm-sage/20 via-rich-chocolate/15 to-soft-taupe/20 p-10 rounded-2xl border border-rich-chocolate/30">
+                <div className="text-center space-y-6">
+                  <p className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-relaxed">
+                    Vous n'êtes pas la vitrine que contemple le monde.<br />
+                    <span className="text-rich-chocolate font-medium">Vous êtes le monde qui permet à la vitrine de briller.</span>
+                  </p>
+                  
+                  <div className="flex justify-center items-center space-x-4 my-8">
+                    <div className="h-px w-16 bg-gradient-to-r from-transparent to-warm-sage"></div>
+                    <Palette className="h-6 w-6 text-warm-sage" />
+                    <div className="h-px w-16 bg-gradient-to-l from-transparent to-warm-sage"></div>
+                  </div>
+
+                  <p className="text-xl md:text-2xl font-light text-charcoal italic leading-relaxed">
+                    Vous êtes le seuil, le pilier, le commencement.
+                  </p>
+                </div>
+              </div>
+
+              {/* The Artist Statement - ACCENTUÉ */}
+              <div className="relative py-8">
+                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-warm-sage/10 to-transparent rounded-2xl"></div>
+                <div className="relative z-10 text-center space-y-4">
+                  <div className="text-4xl md:text-5xl font-serif text-rich-chocolate/20">"</div>
+                  <p className="text-2xl md:text-3xl lg:text-4xl font-serif font-light text-charcoal leading-tight px-4">
+                    Avant le chef-d'œuvre, il y a <span className="text-warm-sage font-medium">l'Artiste</span>.<br />
+                    Avant le monde, il y a <span className="text-rich-chocolate font-medium">la Femme</span>.
+                  </p>
+                  <div className="text-4xl md:text-5xl font-serif text-rich-chocolate/20 flex justify-end">"</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
