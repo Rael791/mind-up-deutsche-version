@@ -269,63 +269,37 @@ const InvestmentSection = () => {
             Philosophie des Tarifs
           </h3>
           
-          <div className="max-w-4xl mx-auto space-y-8">
-            <p className="text-lg text-charcoal leading-relaxed font-light text-center">
-              Chaque femme, chaque histoire, chaque culture mérite un accompagnement sur mesure. 
-              Nos programmes s'adaptent à votre réalité et la valeur de votre investissement varie en fonction du contexte local, 
-              du format choisi (individuel ou hybride) et du niveau d'accompagnement souhaité.
+          <div className="max-w-5xl mx-auto space-y-10">
+            <p className="text-xl md:text-2xl text-charcoal leading-relaxed font-light text-center">
+              Chaque femme, chaque histoire, chaque culture mérite un accompagnement sur mesure.
             </p>
             
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-gradient-to-br from-warm-sage/10 to-warm-sage/5 p-6 rounded-2xl border border-warm-sage/20">
-                <Heart className="h-8 w-8 text-warm-sage mb-4 mx-auto" />
-                <h4 className="text-lg font-medium text-charcoal text-center mb-3">Selon votre Contexte</h4>
-                <p className="text-warm-gray text-sm text-center font-light">
-                  Ajustement au pays de résidence, cadre privé/business, et réalité économique locale
-                </p>
-              </div>
+            <div className="bg-gradient-to-br from-warm-sage/15 to-soft-taupe/10 p-10 rounded-3xl border border-warm-sage/30">
+              <p className="text-lg text-charcoal leading-relaxed font-light text-center mb-6">
+                Nos programmes s'adaptent à votre réalité et la valeur de votre investissement varie en fonction du contexte local, du format choisi (individuel ou hybride) et du niveau d'accompagnement souhaité.
+              </p>
               
-              <div className="bg-gradient-to-br from-rich-chocolate/10 to-rich-chocolate/5 p-6 rounded-2xl border border-rich-chocolate/20">
-                <Crown className="h-8 w-8 text-rich-chocolate mb-4 mx-auto" />
-                <h4 className="text-lg font-medium text-charcoal text-center mb-3">Haut de gamme, Accessible</h4>
-                <p className="text-warm-gray text-sm text-center font-light">
-                  Exigence de fond, rendue accessible par formats modulaires et facilités de paiement
-                </p>
-              </div>
-              
-              <div className="bg-gradient-to-br from-soft-taupe/10 to-soft-taupe/5 p-6 rounded-2xl border border-soft-taupe/20">
-                <Gem className="h-8 w-8 text-soft-taupe mb-4 mx-auto" />
-                <h4 className="text-lg font-medium text-charcoal text-center mb-3">Langues & Cultures</h4>
-                <p className="text-warm-gray text-sm text-center font-light">
-                  FR • DE • AR — Préparation interculturelle incluse pour honorer votre langue d'âme
-                </p>
-              </div>
+              <p className="text-lg text-charcoal leading-relaxed font-light text-center">
+                Nous définissons ensemble la formule la plus juste lors de l'entretien découverte offert de <span className="font-medium text-warm-sage">30 minutes</span>.
+              </p>
             </div>
-            
-            <div className="bg-gradient-to-r from-warm-sage/20 to-rich-chocolate/20 p-8 rounded-2xl border border-warm-sage/30 text-center">
-              <p className="text-xl text-charcoal font-light italic">
-                L'investissement équivaut à un beau voyage all-inclusive, 
-                pour un retour vers vous-même qui transformera toutes vos destinations futures.
+
+            <div className="bg-rich-chocolate/10 p-8 rounded-2xl border border-rich-chocolate/20">
+              <p className="text-xl font-serif text-charcoal text-center italic">
+                <span className="font-medium text-rich-chocolate">Repère simple :</span> L'investissement est réfléchi selon la nature de votre demande, votre cadre de vie et vos priorités.
+              </p>
+            </div>
+
+            <div className="bg-warm-sage/10 p-6 rounded-2xl border border-warm-sage/20">
+              <p className="text-lg text-warm-gray text-center font-light">
+                Des programmes spécifiques ou immersifs peuvent être envisagés sur demande (accompagnement de transitions, projets professionnels, matrescence, etc.).
               </p>
             </div>
           </div>
         </div>
 
-        {/* CTA Section */}
-        <div className="text-center">
-          <h3 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight">
-            Comment choisir — et pourquoi maintenant
-          </h3>
-          
-          <div className="max-w-4xl mx-auto mb-12">
-            <p className="text-xl text-charcoal leading-relaxed font-light mb-8">
-              Choisis l'endroit où ton identité respire, où tes racines ne sont pas un poids mais une force, 
-              où tes décisions deviennent simples parce qu'elles sont alignées.
-            </p>
-            <p className="text-lg text-warm-gray font-light italic">
-              Un bon accompagnement ne parle pas plus fort que toi : il fait de la place pour que ta voix se lève.
-            </p>
-          </div>
+        {/* CTA Section - Final */}
+        <div className="text-center mt-24">
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button 
