@@ -7,7 +7,7 @@ const HeroSection = () => {
 
   const slides = [
     {
-      title: "Femme racine du monde, porteuse d'avenirs",
+      title: "Je Te Vois, Femme d'Aujourd'hui",
       subtitle: "Tu ne portes pas seulement une vie ; tu portes la continuité. Ton identité mérite un espace. Ton histoire mérite du respect. Ton présent mérite de te ressembler.",
       cta: "Reconnaître ma valeur",
       image: "https://customer-assets.emergentagent.com/job_mindup-landing/artifacts/nm1er5gw_Gemini_Generated_Image_mmvpzsmmvpzsmmvp.png",
