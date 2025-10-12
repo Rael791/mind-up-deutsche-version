@@ -219,6 +219,31 @@ const InvestmentSection = () => {
             <Star className="h-8 w-8 text-warm-sage mr-4" />
             Philosophie de vos engagements avec Mind'Up
           </h3>
+            
+          <div className="space-y-6">
+            <p className="text-xl text-charcoal leading-relaxed font-light">
+              Un chef-d'œuvre rare au centre de la pièce. L'œuvre dont la simple présence transforme l'espace. 
+              Et un chef-d'œuvre ne s'entretient pas avec des paillettes.
+            </p>
+            
+            <div className="bg-gradient-to-r from-rich-chocolate/10 to-warm-sage/10 p-6 rounded-2xl border border-rich-chocolate/20">
+              <p className="text-lg text-charcoal italic font-light">
+                Il se restaure avec une expertise rare.
+              </p>
+            </div>
+            
+            <div className="border-l-4 border-warm-sage pl-6">
+              <h4 className="text-2xl font-serif font-medium text-rich-chocolate mb-4">Mind'Up est ce soin-là.</h4>
+              <ul className="space-y-3 text-charcoal font-light">
+                <li>• Pas une transformation artificielle.</li>
+                <li>• Pas une opération esthétique de plus.</li>
+                <li>• Mais le geste précis de rassembler ton puzzle intérieur,</li>
+                <li>• de remettre ton monde discret en ordre,</li>
+                <li>• de redonner sa puissance à ta voix.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
 
         {/* Claim */}
         <div className="text-center mb-24">
