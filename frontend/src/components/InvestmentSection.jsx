@@ -97,74 +97,75 @@ const InvestmentSection = () => {
           </div>
         </div>
 
-        {/* The Realization */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center mb-24">
-          <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight">
-              La Révélation
-            </h3>
-            
-            <div className="space-y-6">
-              <div className="group">
-                <p className="text-xl text-charcoal leading-relaxed font-light transform group-hover:translate-x-2 transition-transform duration-300">
-                  On a appris à investir dans ce qui brille. Des sacs. Des chaussures. Des crèmes. 
-                  Des reflets de soi, jamais soi.
-                </p>
-                <div className="w-16 h-px bg-rich-chocolate/40 group-hover:w-24 transition-all duration-500 mt-4"></div>
-              </div>
-              
-              <div className="group">
-                <p className="text-xl text-charcoal leading-relaxed font-light transform group-hover:translate-x-2 transition-transform duration-300 delay-100">
-                  Mais vous, femme racine, savez que le véritable luxe est silencieux. 
-                  Il ne s'exhibe pas, il se vit. Il ne se porte pas, il se respire.
-                </p>
-                <div className="w-16 h-px bg-warm-sage/40 group-hover:w-24 transition-all duration-500 delay-100 mt-4"></div>
-              </div>
+        {/* POURQUOI CETTE EXPÉRIENCE N'A PAS DE PRIX */}
+        <div className="max-w-6xl mx-auto mb-24">
+          <div className="text-center mb-16">
+            <div className="flex items-center justify-center mb-8">
+              <Diamond className="h-10 w-10 text-rich-chocolate" />
             </div>
+            <h3 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-6 tracking-tight">
+              POURQUOI CETTE EXPÉRIENCE<br />
+              <span className="text-rich-chocolate">N'A PAS DE PRIX</span>
+            </h3>
           </div>
-          
-          <div className="relative group">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="https://images.unsplash.com/photo-1585951237313-1979e4df7385"
-                alt="Le véritable luxe - Investissement en soi"
-                className="w-full h-96 object-cover transform group-hover:scale-110 transition-transform duration-1000"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-rich-chocolate/60 via-transparent to-warm-sage/20" />
-              
-              {/* Overlay quote */}
-              <div className="absolute bottom-8 left-8 right-8 text-center">
-                <blockquote className="text-lg font-serif text-cream-white italic">
-                  "Le véritable luxe ne se porte pas, il se respire"
-                </blockquote>
+
+          <div className="space-y-10">
+            <div className="bg-gradient-to-br from-warm-sage/10 via-cream-white to-soft-taupe/10 p-12 rounded-3xl border border-warm-sage/20 shadow-xl">
+              <p className="text-2xl md:text-3xl font-light text-charcoal leading-relaxed text-center italic">
+                Parce que comment chiffrer le retour à soi ?
+              </p>
+              <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed text-center mt-6">
+                Comment monétiser cette sensation de se regarder dans le miroir et de reconnaître <span className="text-warm-sage font-medium">enfin</span> celle que vous étiez destinée à être ?
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-rich-chocolate/5 p-8 rounded-2xl border border-rich-chocolate/20">
+                <Crown className="h-10 w-10 text-rich-chocolate mb-6" />
+                <p className="text-lg text-charcoal leading-relaxed font-light">
+                  Certaines portes ne s'ouvrent qu'avec des <span className="text-rich-chocolate font-medium">clés rares</span>.
+                </p>
+                <p className="text-lg text-charcoal leading-relaxed font-light mt-4">
+                  Mon calendrier est un jardin où chaque plante reçoit l'espace et la lumière dont elle a besoin pour s'épanouir pleinement.
+                </p>
+              </div>
+
+              <div className="bg-warm-sage/5 p-8 rounded-2xl border border-warm-sage/20">
+                <Heart className="h-10 w-10 text-warm-sage mb-6" />
+                <p className="text-lg text-charcoal leading-relaxed font-light">
+                  C'est pourquoi je ne peux accueillir qu'un <span className="text-warm-sage font-medium">nombre limité de femmes</span> à la fois.
+                </p>
+                <p className="text-lg text-charcoal leading-relaxed font-light mt-4 italic">
+                  Une liste d'attente discrète existe pour celles qui comprennent que les choses les plus précieuses ne peuvent être précipitées.
+                </p>
               </div>
             </div>
           </div>
         </div>
 
-        {/* The Truth */}
-        <div className="max-w-6xl mx-auto mb-24">
-          <div className="bg-gradient-to-r from-charcoal/5 to-rich-chocolate/10 p-12 rounded-3xl border border-rich-chocolate/20">
-            <div className="text-center mb-8">
-              <Gem className="h-12 w-12 text-rich-chocolate mx-auto mb-4" />
-              <h3 className="text-3xl font-serif font-light text-charcoal tracking-tight">
-                La Vérité Cachée
-              </h3>
-            </div>
-            
-            <div className="space-y-6 max-w-4xl mx-auto">
-              <p className="text-xl text-charcoal leading-relaxed font-light text-center">
-                Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes. 
-                On nous a réduites à des vitrines – et sans le savoir, on a poli la surface, encore et encore.
+        {/* LE PREMIER PAS N'EST PAS UN ENGAGEMENT */}
+        <div className="max-w-5xl mx-auto mb-24">
+          <div className="bg-gradient-to-br from-charcoal/5 to-warm-sage/10 p-12 md:p-16 rounded-3xl border border-charcoal/20 shadow-2xl">
+            <h3 className="text-3xl md:text-4xl font-serif font-light text-charcoal text-center mb-10 tracking-tight leading-tight">
+              LE PREMIER PAS N'EST PAS UN ENGAGEMENT.<br />
+              <span className="text-warm-sage">C'EST UNE RECONNAISSANCE.</span>
+            </h3>
+
+            <div className="space-y-8 max-w-4xl mx-auto">
+              <p className="text-xl font-light text-charcoal leading-relaxed text-center">
+                Si ces mots résonnent en vous comme un écho ancien et familier... Si vous sentez que cette conversation arrive à point nommé dans le récit de votre vie...
               </p>
-              
-              <div className="bg-gradient-to-r from-warm-sage/20 to-rich-chocolate/20 p-8 rounded-2xl border border-warm-sage/30 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-16 h-16 bg-warm-sage/20 rounded-full blur-xl"></div>
-                <blockquote className="text-2xl font-serif font-light text-charcoal italic text-center relative z-10">
-                  Mais ce que personne ne t'a dit :<br />
-                  <span className="text-rich-chocolate font-medium">c'est que le chef-d'œuvre… c'était toi.</span>
-                </blockquote>
+
+              <div className="bg-warm-sage/10 p-8 rounded-2xl border border-warm-sage/30">
+                <p className="text-lg font-light text-charcoal leading-relaxed text-center">
+                  Alors prenons <span className="font-medium text-warm-sage">30 minutes</span> pour nous découvrir. Pour déterminer si nos chemins sont faits pour se croiser à ce chapitre de votre transformation.
+                </p>
               </div>
+
+              <p className="text-lg font-light text-warm-gray leading-relaxed text-center italic">
+                Quelques créneaux privilégiés sont réservés chaque mois à ces conversations inaugurales. 
+                Le reste de mon énergie étant dédiée à celles qui m'ont déjà choisie comme architecte de leur renaissance.
+              </p>
             </div>
           </div>
         </div>
