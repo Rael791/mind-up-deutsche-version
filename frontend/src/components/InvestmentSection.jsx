@@ -170,23 +170,54 @@ const InvestmentSection = () => {
           </div>
         </div>
 
-        {/* The Masterpiece Metaphor */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center mb-24">
-          <div className="relative group">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="https://images.unsplash.com/photo-1758875569220-6934933d443c"
-                alt="Chef-d'œuvre au centre de la pièce"
-                className="w-full h-96 object-cover transform group-hover:scale-110 transition-transform duration-1000"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 via-transparent to-warm-sage/20" />
+        {/* Une Invitation - CLAIM */}
+        <div className="max-w-6xl mx-auto mb-24">
+          <div className="relative bg-gradient-to-br from-rich-chocolate/10 via-warm-sage/10 to-soft-taupe/10 p-16 rounded-3xl border border-rich-chocolate/30 overflow-hidden shadow-2xl">
+            <div className="absolute top-0 right-0 w-96 h-96 bg-warm-sage/5 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-rich-chocolate/5 rounded-full blur-3xl"></div>
+
+            <div className="relative z-10 text-center space-y-10">
+              <div className="flex justify-center items-center space-x-6 mb-8">
+                <div className="h-px w-24 bg-gradient-to-r from-transparent to-warm-sage"></div>
+                <Sparkles className="h-8 w-8 text-warm-sage animate-pulse" />
+                <div className="h-px w-24 bg-gradient-to-l from-transparent to-warm-sage"></div>
+              </div>
+
+              <div className="space-y-8 max-w-4xl mx-auto">
+                <p className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-relaxed italic">
+                  Si vos yeux ont ralenti sur ces lignes, si votre respiration s'est faite plus calme, c'est que quelque chose en vous <span className="text-warm-sage font-medium">sait déjà</span>.
+                </p>
+
+                <div className="bg-warm-sage/20 backdrop-blur-sm p-8 rounded-2xl">
+                  <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed">
+                    Ce n'est pas un hasard. <span className="font-serif italic text-rich-chocolate">C'est une rencontre</span>.
+                  </p>
+                </div>
+
+                <div className="space-y-4 pt-6">
+                  <p className="text-xl font-medium text-charcoal">
+                    Réservez votre entretien de découverte Mind'Up.
+                  </p>
+                  <p className="text-lg font-light text-warm-gray">
+                    Un espace d'écoute. Un seuil d'évidence. Un commencement.
+                  </p>
+                </div>
+              </div>
+
+              <div className="pt-8">
+                <p className="text-2xl md:text-3xl font-serif font-light text-charcoal italic">
+                  Mind'Up — <span className="text-warm-sage font-medium">Le luxe d'une âme alignée</span>.
+                </p>
+              </div>
             </div>
           </div>
-          
-          <div className="space-y-8">
-            <h3 className="text-3xl font-serif font-light text-charcoal mb-8 tracking-tight flex items-center">
-              <Star className="h-8 w-8 text-warm-sage mr-4" />
-              Comme un Chef-d'Œuvre Rare
+        </div>
+
+        {/* Philosophie de vos engagements - RETRAVAILLÉE */}
+        <div className="max-w-6xl mx-auto mb-24">
+          <h3 className="text-3xl md:text-4xl font-serif font-light text-charcoal text-center mb-12 tracking-tight flex items-center justify-center">
+            <Star className="h-8 w-8 text-warm-sage mr-4" />
+            Philosophie de vos engagements avec Mind'Up
             </h3>
             
             <div className="space-y-6">
