@@ -7,6 +7,8 @@ import axios from "axios";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import RecognitionSection from "./components/RecognitionSection";
+import PrivilegeSection from "./components/PrivilegeSection";
+import VisionSection from "./components/VisionSection";
 import ApproachSection from "./components/ApproachSection";
 import DomainsSection from "./components/DomainsSection";
 import WhyChooseSection from "./components/WhyChooseSection";
