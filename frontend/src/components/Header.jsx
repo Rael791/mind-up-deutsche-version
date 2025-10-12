@@ -10,7 +10,7 @@ const Header = () => {
   
   const menuItems = [
     { name: 'Accueil', href: '#accueil' },
-    { name: 'Mon Approche', href: '#approche' },
+    { name: 'Ma Vision', href: '#mavision' },
     { name: 'Domaines', href: '#domaines' },
     { name: 'À Propos', href: '#apropos' },
     { name: 'Investissement', href: '#investissement' },
