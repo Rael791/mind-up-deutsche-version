@@ -1,5 +1,5 @@
 import React from 'react';
-import { Crown, Heart, Sparkles, Star, Diamond, Palette } from 'lucide-react';
+import { Crown, Heart, Sparkles, Star, Diamond, Palette, Gem } from 'lucide-react';
 import { Button } from './ui/button';
 
 const InvestmentSection = () => {
