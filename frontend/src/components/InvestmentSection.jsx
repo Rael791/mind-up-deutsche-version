@@ -1,5 +1,5 @@
 import React from 'react';
-import { Crown, Heart, Sparkles, Star, Diamond, Gem } from 'lucide-react';
+import { Crown, Heart, Sparkles, Star, Diamond, Palette } from 'lucide-react';
 import { Button } from './ui/button';
 
 const InvestmentSection = () => {
@@ -33,18 +33,15 @@ const InvestmentSection = () => {
           <div className="flex items-center justify-center mb-8">
             <div className="h-px bg-gradient-to-r from-transparent via-rich-chocolate to-transparent w-32"></div>
             <div className="mx-8 p-4 bg-rich-chocolate/10 rounded-full">
-              <Crown className="h-8 w-8 text-rich-chocolate animate-pulse" />
+              <Palette className="h-8 w-8 text-rich-chocolate animate-pulse" />
             </div>
             <div className="h-px bg-gradient-to-r from-transparent via-rich-chocolate to-transparent w-32"></div>
           </div>
           
-          <h2 className="text-5xl md:text-6xl font-serif font-light text-charcoal mb-6 tracking-tight">
-            Votre Investissement Le Plus Sensé
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-charcoal mb-10 tracking-tight leading-tight">
+            L'ŒUVRE ULTIME :<br />
+            <span className="text-rich-chocolate">VOTRE VIE COMME CHEF-D'ŒUVRE</span>
           </h2>
-          <p className="text-2xl text-warm-gray font-light mb-8">Investir là où tout commence</p>
-          <p className="text-xl text-rich-chocolate font-medium italic">
-            L'investissement qui définit non seulement votre succès, mais votre légende.
-          </p>
         </div>
 
         {/* Main Philosophy Statement */}
