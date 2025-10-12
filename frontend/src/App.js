@@ -42,7 +42,8 @@ const Home = () => {
       <main>
         <HeroSection />
         <RecognitionSection />
-        <ApproachSection />
+        <PrivilegeSection />
+        <VisionSection />
         <DomainsSection />
         <WhyChooseSection />
         <JourneySection />
