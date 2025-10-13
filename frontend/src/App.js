@@ -51,6 +51,7 @@ const Home = () => {
         <AboutSection />
         <InvestmentSection />
         <TestimonialsSection />
+        <FirstStepSection />
         <ContactSection />
       </main>
       <Footer />
