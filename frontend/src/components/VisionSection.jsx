@@ -34,16 +34,16 @@ const VisionSection = () => {
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-40"></div>
           </div>
           
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif font-light text-charcoal mb-10 tracking-tight leading-tight">
+          <h2 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-6 tracking-tight leading-tight">
             La Science de l'Âme<br />
             <span className="text-warm-sage">et le Système de la Vie</span>
           </h2>
           
           <div className="max-w-3xl mx-auto">
-            <p className="text-3xl font-serif font-light text-charcoal/80 mb-6 italic">
+            <p className="text-xl font-light text-charcoal/70 mb-6">
               Mind'Up — Bien plus qu'un coaching
             </p>
-            <div className="w-40 h-1 bg-gradient-to-r from-warm-sage via-soft-taupe to-warm-sage mx-auto rounded-full"></div>
+            <div className="w-20 h-px bg-warm-sage mx-auto"></div>
           </div>
         </div>
 
