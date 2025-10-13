@@ -298,41 +298,50 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Section Break */}
-          <div className="flex justify-center items-center space-x-6 my-20">
-            <div className="h-px w-24 bg-warm-sage"></div>
-            <Sparkles className="h-5 w-5 text-warm-sage" />
-            <div className="h-px w-24 bg-warm-sage"></div>
+          {/* Section Break - Refined */}
+          <div className="flex justify-center items-center space-x-3 my-20 md:my-28">
+            <div className="h-px w-16 bg-[#8B9A7E]"></div>
+            <Sparkles className="h-4 w-4 text-[#8B9A7E]" />
+            <div className="w-1 h-1 rounded-full bg-[#8B9A7E]"></div>
+            <Sparkles className="h-4 w-4 text-[#8B9A7E]" />
+            <div className="h-px w-16 bg-[#8B9A7E]"></div>
           </div>
 
           {/* Closing - How to Choose */}
-          <div className="mb-16">
-            <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-10 text-center">
-              Comment choisir — et pourquoi maintenant
-            </h3>
+          <div className="mb-20 md:mb-28">
+            <div className="text-center mb-12 md:mb-16">
+              <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal tracking-wide">
+                Comment choisir — et pourquoi maintenant
+              </h3>
+            </div>
             
-            <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed mb-8 text-center max-w-4xl mx-auto">
-              Choisis l'endroit où ton identité respire, où tes racines ne sont pas un poids mais une force, où tes décisions deviennent simples parce qu'elles sont alignées.
-            </p>
-            
-            <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed text-center max-w-4xl mx-auto mb-12">
-              Un bon accompagnement ne parle pas plus fort que toi : il fait de la place pour que ta voix se lève.
-            </p>
+            <div className="max-w-3xl mx-auto space-y-8 mb-16">
+              <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
+                Choisis l'endroit où ton identité respire, où tes racines ne sont pas un poids mais une force, où tes décisions deviennent simples parce qu'elles sont alignées.
+              </p>
+              
+              <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
+                Un bon accompagnement ne parle pas plus fort que toi : il fait de la place pour que ta voix se lève.
+              </p>
+            </div>
 
-            {/* Final CTA */}
+            {/* Final CTA - Elegant */}
             <div className="text-center">
-              <Button 
-                size="lg"
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                className="group bg-gradient-to-r from-warm-sage via-soft-taupe to-warm-sage hover:from-rich-chocolate hover:via-warm-sage hover:to-rich-chocolate text-cream-white px-12 py-6 rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 text-lg"
-              >
-                <span className="flex items-center">
-                  <Heart className="mr-3 h-6 w-6" />
-                  Réserve ta conversation d'exploration (30 min — offerte)
-                  <Sparkles className="ml-3 h-6 w-6" />
-                </span>
-              </Button>
-              <p className="text-sm text-warm-gray mt-6 font-light">
+              <div className="inline-block relative">
+                <div className="absolute -inset-2 bg-gradient-to-r from-[#8B9A7E]/20 to-warm-sage/20 rounded-3xl blur"></div>
+                <Button 
+                  size="lg"
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="relative group bg-gradient-to-r from-[#8B9A7E] to-[#7A8970] hover:from-[#7A8970] hover:to-[#8B9A7E] text-cream-white px-10 py-5 rounded-full shadow-lg hover:shadow-xl transition-all duration-500"
+                >
+                  <span className="flex items-center text-sm md:text-base">
+                    <Heart className="mr-2 h-5 w-5" />
+                    Réserve ta conversation d'exploration (30 min — offerte)
+                    <Sparkles className="ml-2 h-5 w-5" />
+                  </span>
+                </Button>
+              </div>
+              <p className="text-xs md:text-sm text-warm-gray mt-6 font-light tracking-wide">
                 Nous ajusterons ensuite l'investissement à ton contexte
               </p>
             </div>
