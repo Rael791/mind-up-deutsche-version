@@ -1,20 +1,20 @@
 import React, { useState } from 'react';
-import { Menu, X, Globe } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { Menu, X } from 'lucide-react';
 import { Button } from './ui/button';
+import LanguageSwitcher from './LanguageSwitcher';
 
 const Header = () => {
+  const { t } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [currentLanguage, setCurrentLanguage] = useState('FR');
-
-  const languages = ['FR', 'DE', 'AR'];
   
   const menuItems = [
-    { name: 'Accueil', href: '#accueil' },
-    { name: 'Ma Vision', href: '#mavision' },
-    { name: 'Domaines', href: '#domaines' },
-    { name: 'À Propos', href: '#apropos' },
-    { name: 'Investissement', href: '#investissement' },
-    { name: 'Contact', href: '#contact' }
+    { name: t('nav.home'), href: '#accueil' },
+    { name: t('nav.vision'), href: '#mavision' },
+    { name: t('nav.domains'), href: '#domaines' },
+    { name: t('nav.about'), href: '#apropos' },
+    { name: t('nav.investment'), href: '#investissement' },
+    { name: t('nav.contact'), href: '#contact' }
   ];
 
   return (
@@ -44,17 +44,12 @@ const Header = () => {
 
           {/* Language Switcher & CTA */}
           <div className="hidden md:flex items-center space-x-4">
-            <div className="relative">
-              <button className="flex items-center space-x-1 text-sm text-charcoal hover:text-warm-sage transition-colors">
-                <Globe size={16} />
-                <span>{currentLanguage}</span>
-              </button>
-            </div>
+            <LanguageSwitcher />
             <Button 
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-6 py-2 rounded-md transition-all duration-300"
             >
-              Séance Découverte
+              {t('nav.cta')}
             </Button>
           </div>
 
