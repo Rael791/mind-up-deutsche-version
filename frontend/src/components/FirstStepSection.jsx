@@ -4,9 +4,19 @@ import { Button } from './ui/button';
 
 const FirstStepSection = () => {
   return (
-    <section className="py-24 bg-gradient-to-b from-soft-gray to-cream-white">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center space-y-8">
+    <section className="relative py-32 overflow-hidden">
+      {/* Warm Background with Image */}
+      <div className="absolute inset-0 z-0">
+        <img 
+          src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+          alt="Mountain landscape"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-rich-chocolate/85 via-warm-sage/75 to-charcoal/90"></div>
+      </div>
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center space-y-12">
           <h2 className="text-3xl md:text-4xl font-serif font-light text-charcoal leading-tight">
             LE PREMIER PAS N'EST PAS UN ENGAGEMENT.<br />
             <span className="text-warm-sage">C'EST UNE RECONNAISSANCE.</span>
