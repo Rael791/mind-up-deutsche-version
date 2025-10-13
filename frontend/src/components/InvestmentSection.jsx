@@ -129,40 +129,31 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Section Break - Ornamental */}
-          <div className="flex justify-center items-center space-x-4 my-20 md:my-28">
-            <div className="h-px w-16 bg-[#8B9A7E]"></div>
-            <Heart className="h-4 w-4 text-[#8B9A7E]" />
-            <div className="w-1 h-1 rounded-full bg-[#8B9A7E]"></div>
-            <Heart className="h-4 w-4 text-[#8B9A7E]" />
-            <div className="h-px w-16 bg-[#8B9A7E]"></div>
+          {/* Section Break - Simple */}
+          <div className="flex justify-center items-center space-x-4 my-12">
+            <div className="h-px w-12 bg-warm-sage"></div>
+            <Heart className="h-3 w-3 text-warm-sage" />
+            <div className="h-px w-12 bg-warm-sage"></div>
           </div>
 
-          {/* Philosophie Précieuse - Magazine Layout */}
-          <div className="mb-20 md:mb-28">
-            <div className="text-center mb-12 md:mb-16">
-              <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal tracking-wide">
-                Philosophie précieuse de cet investissement
-              </h3>
-            </div>
+          {/* Philosophie Précieuse - Simplifié */}
+          <div className="mb-12 max-w-4xl mx-auto">
+            <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal text-center mb-8">
+              Philosophie précieuse de cet investissement
+            </h3>
             
-            <div className="grid md:grid-cols-2 gap-12 md:gap-16 max-w-5xl mx-auto">
-              <div className="relative">
-                <div className="absolute -left-4 top-0 w-px h-24 bg-gradient-to-b from-[#8B9A7E] to-transparent"></div>
-                <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed">
-                  Certains investissements définissent non seulement ton succès, mais ta légende.
-                </p>
-              </div>
+            <div className="space-y-6">
+              <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed">
+                Certains investissements définissent non seulement ton succès, mais ta légende.
+              </p>
               
-              <div className="space-y-8">
-                <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
-                  Chaque femme, chaque histoire, chaque culture mérite un accompagnement sur mesure.
-                </p>
-                
-                <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
-                  Ici, tu n'achètes pas des heures. Tu profites d'un espace où ta voix redevient centrale, qu'elle parle en arabe, allemand ou français. Un engagement confidentiel, exigeant, respectueux de tes racines et de tes responsabilités.
-                </p>
-              </div>
+              <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
+                Chaque femme, chaque histoire, chaque culture mérite un accompagnement sur mesure.
+              </p>
+              
+              <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
+                Ici, tu n'achètes pas des heures. Tu profites d'un espace où ta voix redevient centrale, qu'elle parle en arabe, allemand ou français. Un engagement confidentiel, exigeant, respectueux de tes racines et de tes responsabilités.
+              </p>
             </div>
           </div>
 
