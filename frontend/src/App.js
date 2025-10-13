@@ -15,7 +15,6 @@ import WhyChooseSection from "./components/WhyChooseSection";
 import JourneySection from "./components/JourneySection";
 import AboutSection from "./components/AboutSection";
 import TestimonialsSection from "./components/TestimonialsSection";
-import InvestmentSection from "./components/InvestmentSection";
 import FirstStepSection from "./components/FirstStepSection";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
