@@ -4,19 +4,16 @@ import { Button } from './ui/button';
 
 const InvestmentSection = () => {
   return (
-    <section id="investissement" className="relative py-24 md:py-32 overflow-hidden">
-      {/* Rich Layered Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-cream-white via-[#A8947D]/5 to-soft-gray">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("https://images.unsplash.com/photo-1604076850742-4c7221f3101b?w=1920")`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          opacity: 0.03
-        }}></div>
+    <section id="investissement" className="relative py-20 md:py-24 overflow-hidden bg-cream-white">
+      {/* Subtle Pattern comme le reste du site */}
+      <div className="absolute inset-0 opacity-[0.02]">
+        <svg className="w-full h-full" viewBox="0 0 100 100">
+          <pattern id="investment-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+            <circle cx="10" cy="10" r="1" fill="#8B7355" />
+          </pattern>
+          <rect width="100" height="100" fill="url(#investment-dots)" />
+        </svg>
       </div>
-      
-      {/* Elegant Accent Line */}
-      <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-transparent via-[#8B9A7E] to-transparent"></div>
 
       <div className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
         
