@@ -224,24 +224,20 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Section Break - Refined */}
-          <div className="flex justify-center items-center space-x-3 my-20 md:my-28">
-            <div className="h-px w-16 bg-[#8B9A7E]"></div>
-            <Sparkles className="h-4 w-4 text-[#8B9A7E]" />
-            <div className="w-1 h-1 rounded-full bg-[#8B9A7E]"></div>
-            <Sparkles className="h-4 w-4 text-[#8B9A7E]" />
-            <div className="h-px w-16 bg-[#8B9A7E]"></div>
+          {/* Section Break - Simple */}
+          <div className="flex justify-center items-center space-x-4 my-12">
+            <div className="h-px w-12 bg-warm-sage"></div>
+            <Sparkles className="h-3 w-3 text-warm-sage" />
+            <div className="h-px w-12 bg-warm-sage"></div>
           </div>
 
           {/* Closing - How to Choose */}
-          <div className="mb-20 md:mb-28">
-            <div className="text-center mb-12 md:mb-16">
-              <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal tracking-wide">
-                Comment choisir — et pourquoi maintenant
-              </h3>
-            </div>
+          <div className="mb-12">
+            <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal text-center mb-8">
+              Comment choisir — et pourquoi maintenant
+            </h3>
             
-            <div className="max-w-3xl mx-auto space-y-8 mb-16">
+            <div className="max-w-3xl mx-auto space-y-6 mb-10">
               <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
                 Choisis l'endroit où ton identité respire, où tes racines ne sont pas un poids mais une force, où tes décisions deviennent simples parce qu'elles sont alignées.
               </p>
@@ -251,23 +247,20 @@ const InvestmentSection = () => {
               </p>
             </div>
 
-            {/* Final CTA - Elegant */}
+            {/* Final CTA - Cohérent */}
             <div className="text-center">
-              <div className="inline-block relative">
-                <div className="absolute -inset-2 bg-gradient-to-r from-[#8B9A7E]/20 to-warm-sage/20 rounded-3xl blur"></div>
-                <Button 
-                  size="lg"
-                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="relative group bg-gradient-to-r from-[#8B9A7E] to-[#7A8970] hover:from-[#7A8970] hover:to-[#8B9A7E] text-cream-white px-10 py-5 rounded-full shadow-lg hover:shadow-xl transition-all duration-500"
-                >
-                  <span className="flex items-center text-sm md:text-base">
-                    <Heart className="mr-2 h-5 w-5" />
-                    Réserve ta conversation d'exploration (30 min — offerte)
-                    <Sparkles className="ml-2 h-5 w-5" />
-                  </span>
-                </Button>
-              </div>
-              <p className="text-xs md:text-sm text-warm-gray mt-6 font-light tracking-wide">
+              <Button 
+                size="lg"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                className="group bg-warm-sage hover:bg-warm-sage/90 text-cream-white px-10 py-5 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300"
+              >
+                <span className="flex items-center text-sm md:text-base">
+                  <Heart className="mr-2 h-5 w-5" />
+                  Réserve ta conversation d'exploration (30 min — offerte)
+                  <Sparkles className="ml-2 h-5 w-5" />
+                </span>
+              </Button>
+              <p className="text-xs md:text-sm text-warm-gray mt-6 font-light">
                 Nous ajusterons ensuite l'investissement à ton contexte
               </p>
             </div>
