@@ -16,7 +16,7 @@ export const testimonials = [
     role: "Consultante",
     location: "Genève",
     image: "https://images.pexels.com/photos/34225151/pexels-photo-34225151.jpeg",
-    quote: "M'a aidée à réconcilier la femme d'affaires que je suis devenue avec la jeune fille que j'ai toujours été, ce goût de légèreté est bizarre parce que je ne le connaissais pas et je ne voudrais plus jamais le perdre.",
+    quote: "M'a aidée à réconcilier la femme d'affaires que je suis devenue avec la jeune fille que j'ai toujours été. Cette légèreté retrouvée est si précieuse — je ne la connaissais pas et je ne voudrais plus jamais la perdre.",
     category: "business"
   },
   {
