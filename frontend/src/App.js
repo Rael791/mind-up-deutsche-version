@@ -14,6 +14,7 @@ import DomainsSection from "./components/DomainsSection";
 import WhyChooseSection from "./components/WhyChooseSection";
 import JourneySection from "./components/JourneySection";
 import AboutSection from "./components/AboutSection";
+import InvestmentSection from "./components/InvestmentSection";
 import TestimonialsSection from "./components/TestimonialsSection";
 import FirstStepSection from "./components/FirstStepSection";
 import ContactSection from "./components/ContactSection";
