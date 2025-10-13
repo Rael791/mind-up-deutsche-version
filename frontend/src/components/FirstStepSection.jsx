@@ -1,8 +1,11 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { Heart, Sparkles } from 'lucide-react';
 import { Button } from './ui/button';
 
 const FirstStepSection = () => {
+  const { t } = useTranslation();
+  
   return (
     <section className="relative py-16 overflow-hidden">
       {/* Warm Background with Image */}
@@ -26,11 +29,11 @@ const FirstStepSection = () => {
             </div>
             
             <h2 className="text-3xl md:text-4xl font-serif font-light text-cream-white leading-tight">
-              LE PREMIER PAS N'EST PAS UN ENGAGEMENT.
+              {t('firststep.title1')} {t('firststep.title2')}
             </h2>
             
             <p className="text-2xl md:text-3xl font-serif font-light text-soft-taupe italic">
-              C'est une Reconnaissance.
+              {t('firststep.subtitle')}
             </p>
           </div>
 
@@ -38,16 +41,16 @@ const FirstStepSection = () => {
           <div className="space-y-6 max-w-4xl mx-auto">
             <div className="bg-cream-white/10 backdrop-blur-sm p-6 rounded-2xl border border-cream-white/20">
               <p className="text-base md:text-lg font-light text-cream-white leading-relaxed">
-                Si ces mots résonnent en toi comme un écho ancien et familier... Si tu sens que cette conversation arrive à point nommé dans le récit de ta vie...
+                {t('firststep.text1')}
               </p>
             </div>
 
             <p className="text-lg md:text-xl font-light text-cream-white/90">
-              Alors prenons <span className="font-medium text-soft-taupe text-xl md:text-2xl">30 minutes</span> pour nous découvrir.
+              {t('firststep.text2')}
             </p>
 
             <blockquote className="text-lg md:text-xl font-serif font-light text-cream-white italic border-l-4 border-soft-taupe pl-6">
-              Si tes yeux ont ralenti sur ces lignes, c'est que quelque chose en toi <span className="text-soft-taupe font-medium">sait déjà</span>.
+              {t('firststep.quote')}
             </blockquote>
           </div>
 
@@ -60,13 +63,13 @@ const FirstStepSection = () => {
             >
               <span className="relative z-10 flex items-center">
                 <Heart className="mr-2 h-5 w-5 group-hover:animate-pulse" />
-                Réservez votre entretien de découverte Mind'Up
+                {t('firststep.cta')}
                 <Sparkles className="ml-2 h-5 w-5 group-hover:rotate-180 transition-transform duration-700" />
               </span>
             </Button>
             
             <p className="text-sm text-cream-white/80 font-light italic mt-4">
-              Mind'Up — <span className="text-soft-taupe font-medium">Le luxe d'une âme alignée</span>.
+              {t('firststep.note')}
             </p>
           </div>
         </div>
