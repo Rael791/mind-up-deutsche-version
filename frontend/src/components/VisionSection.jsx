@@ -51,12 +51,10 @@ const VisionSection = () => {
         <div className="max-w-5xl mx-auto">
           <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-12 md:p-16 rounded-3xl border border-warm-sage/20 shadow-2xl">
             {/* Decorative Header */}
-            <div className="flex items-center justify-center mb-12">
-              <Heart className="h-6 w-6 text-warm-sage mr-3" />
-              <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal tracking-wide">
+            <div className="flex items-center justify-center mb-10">
+              <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal">
                 Philosophie Mind'Up
               </h3>
-              <Heart className="h-6 w-6 text-warm-sage ml-3" />
             </div>
 
             {/* Main Philosophy Content */}
