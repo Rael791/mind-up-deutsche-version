@@ -108,26 +108,26 @@ export const faqs = [
   {
     id: 1,
     question: "Quelle est la différence entre coaching et thérapie ?",
-    answer: "Le coaching se concentre sur l'atteinte d'objectifs futurs et le développement de votre potentiel, tandis que la thérapie traite principalement les blessures du passé. Mon approche coaching vous aide à créer la vie que vous souhaitez en partant de vos ressources actuelles."
+    answer: "Le coaching se concentre sur l'atteinte d'objectifs futurs et le développement de ton potentiel, tandis que la thérapie traite principalement les blessures du passé. Mon approche coaching t'aide à créer la vie que tu souhaites en partant de tes ressources actuelles."
   },
   {
     id: 2,
     question: "Pourquoi choisir un coaching interculturel spécialisé ?",
-    answer: "Parce que votre réalité multiculturelle est une richesse, pas un obstacle. Je comprends intimement les défis spécifiques aux femmes qui naviguent entre plusieurs cultures, langues et systèmes de valeurs. Cette expertise unique permet un accompagnement authentique et profond."
+    answer: "Parce que ta réalité multiculturelle est une richesse, pas un obstacle. Je comprends intimement les défis spécifiques aux femmes qui naviguent entre plusieurs cultures, langues et systèmes de valeurs. Cette expertise unique permet un accompagnement authentique et profond."
   },
   {
     id: 3,
     question: "Comment se déroule la première séance découverte ?",
-    answer: "Nous commençons par 30 minutes de conversation authentique pour faire vraiment connaissance, comprendre vos défis et clarifier vos besoins. C'est un moment d'écoute pure, sans jugement, dans la langue de votre choix. Aucun engagement n'est requis."
+    answer: "Nous commençons par 30 minutes de conversation authentique pour faire vraiment connaissance, comprendre tes défis et clarifier tes besoins. C'est un moment d'écoute pure, sans jugement, dans la langue de ton choix. Aucun engagement n'est requis."
   },
   {
     id: 4,
     question: "Les séances peuvent-elles vraiment se faire en arabe ?",
-    answer: "Absolument. Je propose mes services en français, allemand et arabe, avec une compréhension profonde des nuances culturelles et émotionnelles de chaque langue. Nous travaillons dans la langue où vous vous sentez le plus authentique."
+    answer: "Absolument. Je propose mes services en français, allemand et arabe, avec une compréhension profonde des nuances culturelles et émotionnelles de chaque langue. Nous travaillons dans la langue où tu te sens la plus authentique."
   },
   {
     id: 5,
     question: "Combien de séances sont généralement nécessaires ?",
-    answer: "Cela dépend entièrement de vos objectifs et de votre rythme. Généralement, un accompagnement efficace nécessite 6 à 10 séances, espacées de 2 à 3 semaines pour permettre l'intégration profonde. Certaines transformations se font plus rapidement, d'autres demandent plus de temps - nous nous adaptons à votre réalité."
+    answer: "Cela dépend entièrement de tes objectifs et de ton rythme. Généralement, un accompagnement efficace nécessite 6 à 10 séances, espacées de 2 à 3 semaines pour permettre l'intégration profonde. Certaines transformations se font plus rapidement, d'autres demandent plus de temps - nous nous adaptons à ta réalité."
   }
 ];
