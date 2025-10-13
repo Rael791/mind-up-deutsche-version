@@ -28,7 +28,7 @@ const ApproachSection = () => {
   ];
 
   return (
-    <section id="approche" className="py-24 bg-cream-white">
+    <section id="approche" className="py-12 bg-cream-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-20">
@@ -42,7 +42,7 @@ const ApproachSection = () => {
         </div>
 
         {/* Philosophy Section */}
-        <div className="grid md:grid-cols-2 gap-16 items-center mb-24">
+        <div className="grid md:grid-cols-2 gap-16 items-center mb-8">
           <div>
             <h3 className="text-3xl font-light text-charcoal mb-8 tracking-wide">
               La Philosophie : Mind → Up
@@ -121,7 +121,7 @@ const ApproachSection = () => {
         </div>
 
         {/* Methodology */}
-        <div className="mt-24 bg-soft-gray/50 p-12 rounded-lg">
+        <div className="mt-8 bg-soft-gray/50 p-12 rounded-lg">
           <h3 className="text-2xl font-light text-charcoal text-center mb-8">
             Comment ? Aide-toi à T'Aider Toi-Même
           </h3>

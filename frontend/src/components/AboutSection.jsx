@@ -38,7 +38,7 @@ const AboutSection = () => {
   ];
 
   return (
-    <section id="apropos" className="py-32 bg-gradient-to-b from-soft-gray via-cream-white to-soft-gray relative overflow-hidden">
+    <section id="apropos" className="py-12 bg-gradient-to-b from-soft-gray via-cream-white to-soft-gray relative overflow-hidden">
       {/* Artistic Background */}
       <div className="absolute inset-0 pointer-events-none">
         <svg className="absolute top-0 left-0 w-full h-full opacity-5" viewBox="0 0 1920 1080">
@@ -56,7 +56,7 @@ const AboutSection = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Premium Header */}
-        <div className="text-center mb-24">
+        <div className="text-center mb-8">
           <div className="flex items-center justify-center mb-8">
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
             <div className="mx-8 p-4 bg-warm-sage/10 rounded-full">
@@ -72,7 +72,7 @@ const AboutSection = () => {
         </div>
 
         {/* Entre les Mondes Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
+        <div className="grid lg:grid-cols-2 gap-20 items-center mb-10">
           <div>
             <h3 className="text-4xl font-serif font-light text-charcoal mb-8 tracking-tight flex items-center">
               <div className="bg-warm-sage/20 p-3 rounded-xl mr-4">
@@ -114,7 +114,7 @@ const AboutSection = () => {
         </div>
 
         {/* Les 3 Piliers - Professionnelle */}
-        <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden mb-32">
+        <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden mb-10">
           <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
           
@@ -244,7 +244,7 @@ const AboutSection = () => {
         </div>
 
         {/* La Femme Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-start mb-32">
+        <div className="grid lg:grid-cols-2 gap-20 items-start mb-10">
           {/* Premium Portrait */}
           <div className="relative group">
             <div className="relative overflow-hidden rounded-3xl shadow-2xl transform group-hover:scale-105 transition-all duration-700">
@@ -338,7 +338,7 @@ const AboutSection = () => {
       </div>
 
       {/* Full Width Unified Poetic Section */}
-      <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-24 px-6 md:px-12 lg:px-16">
+      <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-12 px-6 md:px-12 lg:px-16">
         <div className="max-w-6xl mx-auto">
           <h4 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-16 tracking-tight text-left">
             L'Alchimie du « Trop »

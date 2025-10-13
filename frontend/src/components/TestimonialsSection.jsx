@@ -22,7 +22,7 @@ const TestimonialsSection = () => {
   };
 
   return (
-    <section className="py-32 bg-gradient-to-b from-cream-white via-soft-gray/30 to-cream-white relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-b from-cream-white via-soft-gray/30 to-cream-white relative overflow-hidden">
       {/* Artistic Background */}
       <div className="absolute inset-0 pointer-events-none">
         <svg className="absolute top-0 left-0 w-full h-full opacity-5" viewBox="0 0 1920 1080">
@@ -47,7 +47,7 @@ const TestimonialsSection = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Premium Header */}
-        <div className="text-center mb-24">
+        <div className="text-center mb-8">
           <div className="flex items-center justify-center mb-8">
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
             <div className="mx-8 p-4 bg-warm-sage/10 rounded-full">

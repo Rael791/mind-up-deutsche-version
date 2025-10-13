@@ -6,7 +6,7 @@ import { Button } from './ui/button';
 
 const PricingSection = () => {
   return (
-    <section id="investissement" className="py-24 bg-soft-gray">
+    <section id="investissement" className="py-12 bg-soft-gray">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-20">

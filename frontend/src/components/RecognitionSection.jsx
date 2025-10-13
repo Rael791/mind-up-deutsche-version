@@ -3,7 +3,7 @@ import { Heart, Eye, Compass, Sparkles, Brain, Users } from 'lucide-react';
 
 const RecognitionSection = () => {
   return (
-    <section className="py-32 bg-gradient-to-b from-soft-gray to-cream-white relative overflow-hidden">
+    <section className="py-12 bg-gradient-to-b from-soft-gray to-cream-white relative overflow-hidden">
       {/* Artistic Background Elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <svg className="absolute top-0 left-0 w-full h-full opacity-5" viewBox="0 0 1920 1080">
@@ -34,7 +34,7 @@ const RecognitionSection = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Premium Header */}
-        <div className="text-center mb-24">
+        <div className="text-center mb-8">
           <div className="inline-flex items-center mb-8 group">
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-24 mr-6 group-hover:w-32 transition-all duration-700"></div>
             <div className="relative">
@@ -138,7 +138,7 @@ const RecognitionSection = () => {
         </div>
 
         {/* Philosophy Preview Section */}
-        <div className="mt-32 text-center relative">
+        <div className="mt-10 text-center relative">
           <div className="max-w-5xl mx-auto">
             {/* Artistic section divider */}
             <div className="flex items-center justify-center mb-16">

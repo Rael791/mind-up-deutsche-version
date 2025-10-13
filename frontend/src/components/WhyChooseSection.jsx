@@ -28,7 +28,7 @@ const WhyChooseSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-cream-white">
+    <section className="py-12 bg-cream-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-20">
@@ -49,7 +49,7 @@ const WhyChooseSection = () => {
         </div>
 
         {/* Methodology */}
-        <div className="grid md:grid-cols-2 gap-16 items-center mb-24">
+        <div className="grid md:grid-cols-2 gap-16 items-center mb-8">
           <div>
             <div className="flex items-center mb-6">
               <Shield className="h-8 w-8 text-warm-sage mr-3" />
@@ -105,7 +105,7 @@ const WhyChooseSection = () => {
         </div>
 
         {/* Professional vs Popular Coaching Comparison */}
-        <div className="mb-24">
+        <div className="mb-8">
           <h3 className="text-3xl font-light text-charcoal text-center mb-4 tracking-wide">
             Coaching Professionnel vs « Coaching en Vogue »
           </h3>
