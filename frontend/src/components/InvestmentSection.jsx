@@ -264,26 +264,38 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Breathtaking Claim */}
-          <div className="my-20">
-            <div className="text-center mb-12">
-              <p className="text-2xl md:text-3xl lg:text-4xl font-serif font-light text-charcoal leading-tight italic">
-                Ce n'est pas des vacances de plus dont tu as besoin pour souffler.
-              </p>
-            </div>
-            
-            <div className="bg-gradient-to-r from-warm-sage/20 via-soft-taupe/30 to-warm-sage/20 p-10 md:p-14 rounded-3xl">
-              <p className="text-2xl md:text-3xl font-serif font-medium text-rich-chocolate text-center leading-relaxed">
-                Le seul voyage all inclusive dont tu as besoin, c'est la conquête de ton île interne, un aller-retour qui transformera toutes tes destinations futures.
-              </p>
+          {/* Breathtaking Claim - Image Background */}
+          <div className="my-24 md:my-36 relative -mx-6 sm:-mx-8 lg:-mx-12">
+            <div className="relative overflow-hidden">
+              <div className="absolute inset-0">
+                <img 
+                  src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920" 
+                  alt="Island"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-br from-[#8B9A7E]/90 via-warm-sage/85 to-charcoal/90"></div>
+              </div>
+              
+              <div className="relative z-10 px-8 py-16 md:px-16 md:py-24 text-center">
+                <p className="text-lg md:text-xl lg:text-2xl font-serif font-light text-cream-white/90 leading-tight italic mb-10">
+                  Ce n'est pas des vacances de plus dont tu as besoin pour souffler.
+                </p>
+                
+                <p className="text-xl md:text-2xl lg:text-3xl font-serif font-medium text-cream-white leading-relaxed max-w-3xl mx-auto">
+                  Le seul voyage all inclusive dont tu as besoin, c'est la conquête de ton île interne, un aller-retour qui transformera toutes tes destinations futures.
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* Final Claim */}
-          <div className="my-20 text-center">
-            <blockquote className="text-xl md:text-2xl lg:text-3xl font-serif font-light text-charcoal leading-relaxed italic max-w-4xl mx-auto">
-              "Dans un monde qui te pousse à consommer vite, je te ramène à l'investissement le plus précieux : celui qui porte tes racines, tes décisions, ton avenir — <span className="text-warm-sage font-medium">TOI</span>."
-            </blockquote>
+          {/* Final Claim - Pull Quote */}
+          <div className="my-20 md:my-32 max-w-4xl mx-auto">
+            <div className="relative">
+              <div className="absolute -left-4 md:-left-8 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-[#8B9A7E] to-transparent"></div>
+              <blockquote className="pl-8 md:pl-16 text-lg md:text-xl lg:text-2xl font-serif font-light text-charcoal leading-relaxed italic">
+                "Dans un monde qui te pousse à consommer vite, je te ramène à l'investissement le plus précieux : celui qui porte tes racines, tes décisions, ton avenir — <span className="text-[#8B9A7E] font-medium">TOI</span>."
+              </blockquote>
+            </div>
           </div>
 
           {/* Section Break */}
