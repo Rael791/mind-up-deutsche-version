@@ -87,6 +87,8 @@ module.exports = {
       fontFamily: {
         'serif': ['The Seasons Light', 'serif'],
         'sans': ['Montserrat Classic', 'sans-serif'],
+        'arabic': ['Noto Naskh Arabic', 'serif'],
+        'arabic-sans': ['Cairo', 'sans-serif'],
       }
   	}
   },
