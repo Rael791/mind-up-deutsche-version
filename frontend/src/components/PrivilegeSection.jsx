@@ -1,17 +1,14 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { Heart } from 'lucide-react';
 
 const PrivilegeSection = () => {
+  const { t } = useTranslation();
+  
   const privileges = [
-    {
-      text: "À celle qui sent qu'elle est à l'aube d'un nouveau chapitre, mais qui ne trouve pas les mots pour l'écrire."
-    },
-    {
-      text: "À celle qui a tout essayé : les livres, les retraites, les conseils bienveillants. Mais qui cherche encore cette clé qui ouvre la porte entre ses mondes intérieurs."
-    },
-    {
-      text: "À celle qui est prête à investir dans l'infrastructure invisible de sa vie : Ces fondations si solides que même les tempêtes deviennent chorégraphie."
-    }
+    { text: t('privilege.text1') },
+    { text: t('privilege.text2') },
+    { text: t('privilege.text3') }
   ];
 
   return (
@@ -20,7 +17,7 @@ const PrivilegeSection = () => {
         {/* Compact Header */}
         <div className="text-center mb-8">
           <h2 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-2">
-            À Qui Revient Ce Privilège ?
+            {t('privilege.title')}
           </h2>
           <div className="w-16 h-px bg-warm-sage mx-auto"></div>
         </div>
