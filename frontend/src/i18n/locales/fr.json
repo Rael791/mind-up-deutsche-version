@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "vision": "Ma Vision",
+    "domains": "Domaines",
+    "about": "À Propos",
+    "investment": "Investissement",
+    "contact": "Contact",
+    "cta": "Séance Découverte"
+  },
+  "hero": {
+    "title1": "Mind'UP by Sanaa Ait Balla",
+    "title2": "Je Te Vois, Femme d'Aujourd'hui",
+    "subtitle": "Tu ne portes pas seulement une vie : tu portes la continuité. Ton identité mérite un espace. Ton histoire mérite du respect. Ton présent mérite de te ressembler.",
+    "cta1": "Reconnaître ma valeur",
+    "cta2": "Séance Découverte Gratuite"
+  },
+  "investment": {
+    "title": "Votre Investissement Le Plus Sensé",
+    "subtitle": "Là où tout commence",
+    "text1": "On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.",
+    "text2": "Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit.",
+    "quote1": "Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.",
+    "quote2": "On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.",
+    "core1": "Tu n'es pas une vitrine à contempler par le monde.",
+    "core2": "Tu es le monde qui permet à la vitrine de briller.",
+    "masterpiece1": "Le chef-d'œuvre…",
+    "masterpiece2": "c'est TOI.",
+    "statement": "Le chef-d'œuvre rare au centre de la pièce.",
+    "mindup": "Mind'Up est ce soin-là.",
+    "philosophy_title": "Philosophie précieuse de cet investissement",
+    "pricing_title": "Tarification, avec respect des contextes",
+    "pricing_desc": "Un investissement ajusté à tes réalités culturelles et économiques — Europe, Maroc, pays du Golfe — sans te réduire à une case.",
+    "luxury_claim1": "LE LUXE N'EST PLUS CE QUE TU PORTES.",
+    "luxury_claim2": "C'EST CE QUE TU INCARNES.",
+    "journey_text": "Ce n'est pas des vacances de plus dont tu as besoin pour souffler. Le seul voyage all inclusive dont tu as besoin, c'est la conquête de ton île interne.",
+    "cta": "Réserve ta conversation d'exploration (30 min — offerte)",
+    "cta_note": "Nous ajusterons ensuite l'investissement à ton contexte"
+  },
+  "privilege": {
+    "title": "À Qui Revient Ce Privilège ?",
+    "text1": "À celle qui sent qu'elle est à l'aube d'un nouveau chapitre, mais qui ne trouve pas les mots pour l'écrire.",
+    "text2": "À celle qui a tout essayé : les livres, les retraites, les conseils bienveillants. Mais qui cherche encore cette clé qui ouvre la porte entre ses mondes intérieurs.",
+    "text3": "À celle qui est prête à investir dans l'infrastructure invisible de sa vie : Ces fondations si solides que même les tempêtes deviennent chorégraphie."
+  },
+  "domains": {
+    "title": "Votre Jardin Secret",
+    "subtitle": "Votre Terre de Transformation",
+    "cta_question": "Quelle femme choisissez-vous de devenir ?",
+    "cta_text": "Chaque domaine est une invitation à explorer une facette de votre potentiel.",
+    "cta_button": "Commencer mon voyage de transformation",
+    "discover": "Découvrir ce parcours"
+  },
+  "vision": {
+    "title": "La Science de l'Âme",
+    "title2": "et le Système de la Vie",
+    "subtitle": "Mind'Up — Bien plus qu'un coaching",
+    "philosophy_title": "Philosophie Mind'Up",
+    "text1": "Trouver le bon coach, c'est trouver un allié stratégique qui comprend les codes culturels et le langage du silence de votre histoire.",
+    "text2": "Il doit posséder l'empathie pour entendre votre vulnérabilité et la rigueur pour la transformer en force.",
+    "text3": "Il doit vous poser les questions systémiques qui réveillent votre propre sagesse.",
+    "approach": "Une approche systémique, interculturelle et profondément humaine"
+  },
+  "firststep": {
+    "title1": "LE PREMIER PAS",
+    "title2": "N'EST PAS UN ENGAGEMENT.",
+    "subtitle": "C'est une Reconnaissance.",
+    "text1": "Si ces mots résonnent en toi comme un écho ancien et familier... Si tu sens que cette conversation arrive à point nommé dans le récit de ta vie...",
+    "text2": "Alors prenons 30 minutes pour nous découvrir.",
+    "quote": "Si tes yeux ont ralenti sur ces lignes, c'est que quelque chose en toi sait déjà.",
+    "cta": "Réservez votre entretien de découverte Mind'Up",
+    "note": "Mind'Up — Le luxe d'une âme alignée."
+  }
+}
