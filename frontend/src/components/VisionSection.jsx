@@ -64,16 +64,16 @@ const VisionSection = () => {
                 "
               </div>
               
-              <div className="relative z-10 space-y-8">
-                <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed text-center md:text-left px-4 md:px-8">
+              <div className="relative z-10 space-y-6">
+                <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed text-center px-4">
                   Trouver le bon coach, c'est trouver un <span className="font-medium text-warm-sage">allié stratégique</span> qui comprend les codes culturels et le langage du silence de votre histoire.
                 </p>
 
-                <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed text-center md:text-left px-4 md:px-8">
+                <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed text-center px-4">
                   Il doit posséder l'<span className="font-medium text-warm-sage">empathie</span> pour entendre votre vulnérabilité et la <span className="font-medium text-warm-sage">rigueur</span> pour la transformer en force.
                 </p>
 
-                <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed text-center md:text-left px-4 md:px-8">
+                <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed text-center px-4">
                   Il doit vous poser les <span className="font-medium text-warm-sage">questions systémiques</span> qui réveillent votre propre sagesse.
                 </p>
               </div>
