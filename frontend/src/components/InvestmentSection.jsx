@@ -1,18 +1,35 @@
 import React from 'react';
-import { Palette, Star } from 'lucide-react';
+import { Palette, Star, Heart, Sparkles } from 'lucide-react';
 
 const InvestmentSection = () => {
   return (
-    <section id="investissement" className="py-24 bg-cream-white">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="investissement" className="relative py-32 overflow-hidden">
+      {/* Rich Background with Image Overlay */}
+      <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 bg-gradient-to-br from-rich-chocolate/90 via-charcoal/85 to-warm-sage/80"></div>
+        <img 
+          src="https://images.unsplash.com/photo-1519681393784-d120267933ba"
+          alt="Background"
+          className="w-full h-full object-cover opacity-20"
+        />
+      </div>
+
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Header */}
-        <div className="text-center mb-16">
-          <Palette className="h-8 w-8 text-warm-sage mx-auto mb-6" />
-          <h2 className="text-3xl md:text-4xl font-serif font-light text-charcoal mb-8 leading-tight">
-            L'ŒUVRE ULTIME :<br />
-            <span className="text-rich-chocolate">VOTRE VIE COMME CHEF-D'ŒUVRE</span>
+        {/* Header - Eye Catching */}
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center justify-center mb-8 space-x-4">
+            <div className="h-px w-20 bg-gradient-to-r from-transparent to-warm-sage"></div>
+            <Palette className="h-10 w-10 text-warm-sage animate-pulse" />
+            <div className="h-px w-20 bg-gradient-to-l from-transparent to-warm-sage"></div>
+          </div>
+          
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-cream-white mb-6 leading-tight tracking-wide">
+            L'ŒUVRE ULTIME
           </h2>
+          <p className="text-2xl md:text-3xl font-serif font-light text-warm-sage italic">
+            Votre Vie comme Chef-d'Œuvre
+          </p>
         </div>
 
         {/* Main Content - Clean & Simple */}
