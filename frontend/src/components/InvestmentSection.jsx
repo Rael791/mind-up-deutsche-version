@@ -32,43 +32,79 @@ const InvestmentSection = () => {
           </p>
         </div>
 
-        {/* Main Content - Clean & Simple */}
-        <div className="space-y-12">
+        {/* Main Content - Rich & Emotional */}
+        <div className="space-y-16">
           
-          {/* Introduction */}
-          <div className="text-center space-y-6">
-            <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed">
-              Certains investissements définissent non seulement votre succès, mais votre <span className="font-serif italic text-rich-chocolate">légende</span>.
-            </p>
-            
-            <p className="text-lg font-light text-charcoal leading-relaxed">
-              Dans un monde où le luxe se banalise, le véritable privilège est l'accès à une transformation si profonde qu'elle redéfinit votre place dans le monde.
-            </p>
-          </div>
-
-          {/* Key Statement */}
-          <div className="bg-soft-gray/30 p-10 rounded-lg border border-warm-sage/20">
-            <p className="text-xl md:text-2xl font-serif font-light text-charcoal leading-relaxed text-center">
-              Vous n'êtes pas la vitrine que contemple le monde.<br />
-              <span className="text-rich-chocolate font-medium">Vous êtes le monde qui permet à la vitrine de briller.</span>
-            </p>
-            
-            <div className="mt-6 text-center">
-              <p className="text-lg font-light text-charcoal italic">
-                Vous êtes le seuil, le pilier, le commencement.
+          {/* Introduction with Image Background */}
+          <div className="relative overflow-hidden rounded-3xl">
+            <div className="absolute inset-0 bg-gradient-to-r from-warm-sage/90 to-rich-chocolate/85"></div>
+            <div className="relative z-10 p-12 md:p-16 text-center space-y-8">
+              <Heart className="h-12 w-12 text-cream-white mx-auto opacity-70 animate-pulse" />
+              
+              <p className="text-2xl md:text-3xl font-light text-cream-white leading-relaxed">
+                Certains investissements définissent non seulement votre succès,<br />
+                mais votre <span className="font-serif italic text-soft-taupe text-3xl md:text-4xl">légende</span>.
+              </p>
+              
+              <p className="text-lg md:text-xl font-light text-cream-white/90 leading-relaxed max-w-3xl mx-auto">
+                Dans un monde où le luxe se banalise, le véritable privilège est l'accès à une transformation si profonde qu'elle redéfinit votre place dans le monde.
               </p>
             </div>
           </div>
 
-          {/* Artist Statement - ACCENTUÉ */}
-          <div className="text-center py-8">
-            <p className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-tight">
-              Avant le chef-d'œuvre, il y a <span className="text-warm-sage font-medium">l'Artiste</span>.<br />
-              Avant le monde, il y a <span className="text-rich-chocolate font-medium">la Femme</span>.
-            </p>
+          {/* Key Statement with Contrast */}
+          <div className="relative">
+            <div className="absolute -inset-4 bg-gradient-to-r from-warm-sage/20 via-soft-taupe/30 to-rich-chocolate/20 blur-2xl"></div>
+            <div className="relative bg-cream-white/95 backdrop-blur-sm p-12 md:p-16 rounded-3xl border border-warm-sage/30 shadow-2xl">
+              <div className="text-center space-y-8">
+                <div className="flex justify-center">
+                  <Sparkles className="h-8 w-8 text-warm-sage" />
+                </div>
+                
+                <p className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-relaxed">
+                  Vous n'êtes pas la vitrine que contemple le monde.
+                </p>
+                
+                <p className="text-2xl md:text-3xl font-serif font-medium text-rich-chocolate leading-relaxed">
+                  Vous êtes le monde qui permet à la vitrine de briller.
+                </p>
+                
+                <div className="pt-6">
+                  <p className="text-xl font-light text-warm-gray italic">
+                    Vous êtes le seuil, le pilier, le commencement.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div className="w-20 h-px bg-warm-sage mx-auto my-12"></div>
+          {/* Artist Statement - DRAMATIQUE */}
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-charcoal/95 to-rich-chocolate/90 p-12 md:p-20">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/20 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-80 h-80 bg-soft-taupe/10 rounded-full blur-3xl"></div>
+            
+            <div className="relative z-10 text-center space-y-10">
+              <div className="text-8xl font-serif text-warm-sage/20">"</div>
+              
+              <p className="text-3xl md:text-4xl lg:text-5xl font-serif font-light text-cream-white leading-tight px-4">
+                Avant le chef-d'œuvre,<br />
+                il y a <span className="text-warm-sage font-medium">l'Artiste</span>.
+              </p>
+              
+              <p className="text-3xl md:text-4xl lg:text-5xl font-serif font-light text-cream-white leading-tight px-4">
+                Avant le monde,<br />
+                il y a <span className="text-soft-taupe font-medium">la Femme</span>.
+              </p>
+              
+              <div className="flex justify-end text-8xl font-serif text-warm-sage/20">"</div>
+            </div>
+          </div>
+
+          <div className="flex justify-center items-center space-x-6 my-16">
+            <div className="h-px w-32 bg-gradient-to-r from-transparent to-warm-sage"></div>
+            <Star className="h-6 w-6 text-warm-sage" />
+            <div className="h-px w-32 bg-gradient-to-l from-transparent to-warm-sage"></div>
+          </div>
 
           {/* Pourquoi cette expérience */}
           <div className="text-center space-y-8">
