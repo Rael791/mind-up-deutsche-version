@@ -1,23 +1,25 @@
 import React, { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Heart, Sparkles, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from './ui/button';
 
 const InvestmentSection = () => {
+  const { t } = useTranslation();
   const [activeSlide, setActiveSlide] = useState(0);
 
   // Carousel data pour philosophie/valeurs
   const philosophySlides = [
     {
-      title: "L'investissement qui définit ta légende",
-      text: "Certains investissements définissent non seulement ton succès, mais ta légende. Mind'Up n'est pas un service, c'est un soin rare pour un chef-d'œuvre rare."
+      title: t('investment.philosophy1_title'),
+      text: t('investment.philosophy1_text')
     },
     {
-      title: "Un espace où ta voix redevient centrale",
-      text: "Ici, tu n'achètes pas des heures. Tu profites d'un espace où ta voix redevient centrale, qu'elle parle en arabe, allemand ou français."
+      title: t('investment.philosophy2_title'),
+      text: t('investment.philosophy2_text')
     },
     {
-      title: "Le luxe silencieux de l'authenticité",
-      text: "Dans un monde qui te pousse à consommer vite, je te ramène à l'investissement le plus précieux : celui qui porte tes racines, tes décisions, ton avenir — TOI."
+      title: t('investment.philosophy3_title'),
+      text: t('investment.philosophy3_text')
     }
   ];
 
