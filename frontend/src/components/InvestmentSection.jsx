@@ -115,26 +115,17 @@ const InvestmentSection = () => {
             </Button>
           </div>
 
-          {/* CLAIM - Immersive Statement */}
-          <div className="my-24 md:my-36 relative -mx-6 sm:-mx-8 lg:-mx-12">
-            <div className="relative overflow-hidden">
-              <div className="absolute inset-0">
-                <img 
-                  src="https://images.unsplash.com/photo-1558882224-dda166733046?w=1920" 
-                  alt="Background"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-br from-charcoal/95 via-[#8B9A7E]/85 to-rich-chocolate/90"></div>
-              </div>
-              <div className="relative z-10 px-8 py-20 md:px-16 md:py-28 text-center">
-                <Sparkles className="h-10 w-10 text-[#8B9A7E] mx-auto mb-10 opacity-70 animate-pulse" />
-                <p className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-light text-cream-white leading-tight mb-6">
-                  LE LUXE N'EST PLUS<br />CE QUE TU PORTES.
-                </p>
-                <p className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-light text-[#A8947D] leading-tight">
-                  C'EST CE QUE TU INCARNES.
-                </p>
-              </div>
+          {/* CLAIM - Harmonisé avec fond sombre lisible */}
+          <div className="my-16 relative overflow-hidden rounded-2xl">
+            <div className="absolute inset-0 bg-gradient-to-br from-charcoal/95 to-rich-chocolate/90"></div>
+            <div className="relative z-10 px-6 py-16 md:px-12 md:py-20 text-center">
+              <Sparkles className="h-8 w-8 text-warm-sage mx-auto mb-8 opacity-70" />
+              <p className="text-2xl md:text-3xl lg:text-4xl font-serif font-light text-cream-white leading-tight mb-4">
+                LE LUXE N'EST PLUS<br />CE QUE TU PORTES.
+              </p>
+              <p className="text-2xl md:text-3xl lg:text-4xl font-serif font-light text-soft-taupe leading-tight">
+                C'EST CE QUE TU INCARNES.
+              </p>
             </div>
           </div>
 
