@@ -61,7 +61,7 @@ export const pricingOptions = [
     type: "Programme Transformation",
     priceEUR: "Sur mesure",
     duration: "6-10 séances",
-    description: "Accompagnement complet pour une transformation profonde et durable de votre vie",
+    description: "Accompagnement complet pour une transformation profonde et durable de ta vie",
     features: [
       "Bilan initial approfondi interculturel",
       "Plan de développement personnalisé", 
