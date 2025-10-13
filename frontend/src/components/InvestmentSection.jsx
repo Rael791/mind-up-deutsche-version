@@ -32,29 +32,17 @@ const InvestmentSection = () => {
           </p>
         </div>
 
-        {/* NARRATIVE FLOW - Haute Couture Editorial */}
-        <article className="max-w-none">
+        {/* NARRATIVE FLOW - Cohérent */}
+        <article className="space-y-12">
           
-          {/* Opening - With Image Integration */}
-          <div className="grid md:grid-cols-12 gap-8 md:gap-12 mb-20 md:mb-28 items-center">
-            <div className="md:col-span-7 order-2 md:order-1">
-              <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed mb-6">
-                On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.
-              </p>
-              <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed">
-                Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit. Il ne se porte pas, il se respire.
-              </p>
-            </div>
-            <div className="md:col-span-5 order-1 md:order-2">
-              <div className="relative group">
-                <div className="absolute -inset-4 bg-gradient-to-br from-[#8B9A7E]/20 to-warm-sage/10 blur-2xl group-hover:blur-3xl transition-all duration-700"></div>
-                <img 
-                  src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800" 
-                  alt="Luxe silencieux"
-                  className="relative rounded-2xl shadow-2xl w-full h-64 md:h-80 object-cover grayscale hover:grayscale-0 transition-all duration-700"
-                />
-              </div>
-            </div>
+          {/* Opening - Simple & Élégant */}
+          <div className="max-w-4xl mx-auto mb-12">
+            <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed mb-5">
+              On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.
+            </p>
+            <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed">
+              Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit. Il ne se porte pas, il se respire.
+            </p>
           </div>
 
           {/* Pull Quote - Elegant Asymmetry */}
