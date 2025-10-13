@@ -47,10 +47,10 @@ export const pricingOptions = [
     priceMAD: "1500 MAD", 
     priceAED: "600 AED",
     duration: "90 minutes",
-    description: "Session individuelle personnalisée selon votre contexte et vos besoins culturels spécifiques",
+    description: "Session individuelle personnalisée selon ton contexte et tes besoins culturels spécifiques",
     features: [
       "Approche interculturelle personnalisée",
-      "Outils systémiques adaptés à votre réalité",
+      "Outils systémiques adaptés à ta réalité",
       "Support entre les séances par email",
       "Matériel pédagogique inclus en 3 langues",
       "Confidentialité absolue garantie"
