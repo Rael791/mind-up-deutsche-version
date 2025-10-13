@@ -89,8 +89,8 @@ const InvestmentSection = () => {
           </div>
 
           {/* Paragraph - Flowing Text */}
-          <div className="mb-16 md:mb-24 max-w-3xl mx-auto">
-            <p className="text-base md:text-lg font-light text-charcoal leading-relaxed mb-6">
+          <div className="mb-10 max-w-3xl mx-auto">
+            <p className="text-base md:text-lg font-light text-charcoal leading-relaxed mb-4">
               Le chef-d'œuvre rare au centre de la pièce. L'œuvre dont la simple présence transforme l'espace.
             </p>
             <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
@@ -98,26 +98,21 @@ const InvestmentSection = () => {
             </p>
           </div>
 
-          {/* Mind'Up Statement - Elegant Card */}
-          <div className="my-20 md:my-28">
-            <div className="relative max-w-2xl mx-auto">
-              <div className="absolute -inset-1 bg-gradient-to-r from-[#8B9A7E]/20 to-warm-sage/20 rounded-3xl blur"></div>
-              <div className="relative bg-cream-white p-12 md:p-16 rounded-3xl border border-[#8B9A7E]/10 text-center">
-                <p className="text-xl md:text-2xl font-serif text-charcoal mb-10">
-                  Mind'Up est ce soin-là.
-                </p>
-                <Button 
-                  size="lg"
-                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="group bg-[#8B9A7E] hover:bg-[#7A8970] text-cream-white px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
-                >
-                  <span className="flex items-center text-sm md:text-base">
-                    Découvrir mon accompagnement
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-                  </span>
-                </Button>
-              </div>
-            </div>
+          {/* Mind'Up Statement - Simple */}
+          <div className="my-12 text-center">
+            <p className="text-xl md:text-2xl font-serif text-charcoal mb-8">
+              Mind'Up est ce soin-là.
+            </p>
+            <Button 
+              size="lg"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              className="group bg-warm-sage hover:bg-warm-sage/90 text-cream-white px-8 py-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300"
+            >
+              <span className="flex items-center text-sm md:text-base">
+                Découvrir mon accompagnement
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Button>
           </div>
 
           {/* CLAIM - Immersive Statement */}
