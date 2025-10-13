@@ -391,10 +391,6 @@ const AboutSection = () => {
           </div>
         </div>
       </div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Formation et Expertise Section */}
-        {/* Professional Excellence */}
         <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
