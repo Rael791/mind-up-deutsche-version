@@ -222,44 +222,46 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Encadré - Tarification */}
-          <div className="my-16 bg-gradient-to-br from-soft-taupe/15 via-warm-sage/10 to-soft-taupe/15 p-10 md:p-12 rounded-2xl border border-warm-sage/20">
-            <h4 className="text-xl md:text-2xl font-serif text-charcoal mb-8 text-center">
-              Tarification, avec respect des contextes
-            </h4>
-            
-            <p className="text-base md:text-lg font-light text-charcoal leading-relaxed mb-8 text-center">
-              Un investissement ajusté à tes réalités culturelles et économiques,<br className="hidden md:block" />
-              Europe, Maroc, pays du Golfe — sans te réduire à une case.
-            </p>
-
-            <div className="grid md:grid-cols-3 gap-8 mb-8">
-              <div className="text-center">
-                <p className="text-sm text-warm-gray uppercase tracking-wide mb-2">Europe</p>
-                <p className="text-2xl font-serif text-charcoal">à partir de 189€</p>
-                <p className="text-sm text-warm-gray mt-1">/ session</p>
-              </div>
-              <div className="text-center">
-                <p className="text-sm text-warm-gray uppercase tracking-wide mb-2">Maroc</p>
-                <p className="text-2xl font-serif text-charcoal">à partir de 1 700 MAD</p>
-                <p className="text-sm text-warm-gray mt-1">/ session</p>
-              </div>
-              <div className="text-center">
-                <p className="text-sm text-warm-gray uppercase tracking-wide mb-2">GCC</p>
-                <p className="text-2xl font-serif text-charcoal">à partir de 220€</p>
-                <p className="text-sm text-warm-gray mt-1">/ session</p>
-              </div>
+          {/* Tarification - Clean Cards */}
+          <div className="my-20 md:my-32 max-w-5xl mx-auto">
+            <div className="text-center mb-12 md:mb-16">
+              <h4 className="text-lg md:text-xl font-serif text-charcoal mb-6 tracking-wide">
+                Tarification, avec respect des contextes
+              </h4>
+              <p className="text-sm md:text-base font-light text-charcoal leading-relaxed max-w-2xl mx-auto">
+                Un investissement ajusté à tes réalités culturelles et économiques,<br className="hidden md:block" />
+                Europe, Maroc, pays du Golfe — sans te réduire à une case.
+              </p>
             </div>
 
-            <p className="text-base font-light text-warm-gray text-center italic">
-              L'ajustement final se fait après un diagnostic de 30 minutes, gratuit et confidentiel.<br />
-              Accessibilité et équité guidées par le contexte de vie, pas par la comparaison.
-            </p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+              {[
+                { region: 'Europe', price: '189€', currency: '/ session' },
+                { region: 'Maroc', price: '1 700 MAD', currency: '/ session' },
+                { region: 'GCC', price: '220€', currency: '/ session' }
+              ].map((item, i) => (
+                <div key={i} className="group relative">
+                  <div className="absolute -inset-0.5 bg-gradient-to-br from-[#8B9A7E]/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                  <div className="relative bg-cream-white/80 backdrop-blur-sm p-8 rounded-2xl border border-[#8B9A7E]/10 hover:border-[#8B9A7E]/30 transition-all duration-300">
+                    <p className="text-xs text-warm-gray uppercase tracking-wider mb-3">{item.region}</p>
+                    <p className="text-xl md:text-2xl font-serif text-charcoal mb-1">à partir de {item.price}</p>
+                    <p className="text-xs text-warm-gray">{item.currency}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
 
-            <p className="text-sm font-light text-warm-gray text-center mt-6">
-              Des programmes spécifiques ou immersifs peuvent être envisagés sur demande<br className="hidden md:block" />
-              (accompagnement de transitions, projets professionnels, matrescence, etc.).
-            </p>
+            <div className="text-center space-y-4 max-w-3xl mx-auto">
+              <p className="text-sm md:text-base font-light text-warm-gray italic leading-relaxed">
+                L'ajustement final se fait après un diagnostic de 30 minutes, gratuit et confidentiel.<br />
+                Accessibilité et équité guidées par le contexte de vie, pas par la comparaison.
+              </p>
+
+              <p className="text-xs md:text-sm font-light text-warm-gray leading-relaxed">
+                Des programmes spécifiques ou immersifs peuvent être envisagés sur demande<br className="hidden md:block" />
+                (accompagnement de transitions, projets professionnels, matrescence, etc.).
+              </p>
+            </div>
           </div>
 
           {/* Breathtaking Claim */}
