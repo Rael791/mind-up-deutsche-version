@@ -58,24 +58,18 @@ const InvestmentSection = () => {
             </blockquote>
           </div>
 
-          {/* Core Message - Pillar Layout */}
-          <div className="my-20 md:my-32">
-            <div className="grid md:grid-cols-3 gap-1 max-w-5xl mx-auto">
-              <div className="bg-gradient-to-br from-[#8B9A7E]/10 to-transparent p-8 md:p-10 hover:from-[#8B9A7E]/20 transition-all duration-500">
-                <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
-                  Tu n'es pas une vitrine à contempler par le monde.
-                </p>
-              </div>
-              <div className="bg-gradient-to-br from-[#8B9A7E]/15 via-soft-taupe/10 to-transparent p-8 md:p-10 hover:from-[#8B9A7E]/25 transition-all duration-500">
-                <p className="text-lg md:text-xl font-serif font-medium text-rich-chocolate leading-relaxed">
-                  Tu es le monde qui permet à la vitrine de briller.
-                </p>
-              </div>
-              <div className="bg-gradient-to-br from-[#8B9A7E]/10 to-transparent p-8 md:p-10 hover:from-[#8B9A7E]/20 transition-all duration-500">
-                <p className="text-base md:text-lg font-light text-charcoal leading-relaxed">
-                  Tu es le seuil, le pilier, le commencement.
-                </p>
-              </div>
+          {/* Core Message - Encadré Simple */}
+          <div className="my-12 max-w-4xl mx-auto">
+            <div className="bg-gradient-to-br from-warm-sage/10 via-soft-taupe/5 to-transparent p-8 md:p-10 rounded-lg">
+              <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed mb-4">
+                Tu n'es pas une vitrine à contempler par le monde.
+              </p>
+              <p className="text-xl md:text-2xl font-serif font-medium text-rich-chocolate leading-relaxed mb-4">
+                Tu es le monde qui permet à la vitrine de briller.
+              </p>
+              <p className="text-lg font-light text-charcoal leading-relaxed">
+                Tu es le seuil, le pilier, le commencement.
+              </p>
             </div>
           </div>
 
