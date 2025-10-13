@@ -106,32 +106,55 @@ const InvestmentSection = () => {
             <div className="h-px w-32 bg-gradient-to-l from-transparent to-warm-sage"></div>
           </div>
 
-          {/* Pourquoi cette expérience */}
-          <div className="text-center space-y-8">
-            <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal">
-              POURQUOI CETTE EXPÉRIENCE<br />
-              <span className="text-rich-chocolate">N'A PAS DE PRIX</span>
-            </h3>
+          {/* Pourquoi cette expérience - WARM & EMOTIONAL */}
+          <div className="relative overflow-hidden rounded-3xl">
+            <div className="absolute inset-0">
+              <img 
+                src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29"
+                alt="Experience Background"
+                className="w-full h-full object-cover opacity-15"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/90 via-soft-taupe/85 to-rich-chocolate/90"></div>
+            </div>
+            
+            <div className="relative z-10 p-12 md:p-20 text-center space-y-10">
+              <div className="inline-flex items-center justify-center space-x-3 mb-6">
+                <Heart className="h-8 w-8 text-cream-white animate-pulse" />
+                <Heart className="h-6 w-6 text-cream-white/70 animate-pulse" style={{animationDelay: '0.3s'}} />
+                <Heart className="h-8 w-8 text-cream-white animate-pulse" style={{animationDelay: '0.6s'}} />
+              </div>
+              
+              <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif font-light text-cream-white leading-tight">
+                POURQUOI CETTE EXPÉRIENCE<br />
+                <span className="text-soft-taupe text-4xl md:text-5xl lg:text-6xl">N'A PAS DE PRIX</span>
+              </h3>
 
-            <p className="text-xl font-light text-charcoal leading-relaxed italic">
-              Parce que comment chiffrer le retour à soi ?
-            </p>
+              <div className="max-w-4xl mx-auto space-y-8 pt-8">
+                <p className="text-2xl md:text-3xl font-serif font-light text-cream-white leading-relaxed italic">
+                  Parce que comment chiffrer le retour à soi ?
+                </p>
 
-            <p className="text-lg font-light text-charcoal leading-relaxed">
-              Comment monétiser cette sensation de se regarder dans le miroir et de reconnaître <span className="text-warm-sage font-medium">enfin</span> celle que vous étiez destinée à être ?
-            </p>
+                <p className="text-xl md:text-2xl font-light text-cream-white/95 leading-relaxed">
+                  Comment monétiser cette sensation de se regarder dans le miroir et de reconnaître <span className="text-soft-taupe font-medium text-2xl">enfin</span> celle que vous étiez destinée à être ?
+                </p>
 
-            <div className="pt-6">
-              <p className="text-base font-light text-warm-gray leading-relaxed">
-                Certaines portes ne s'ouvrent qu'avec des clés rares. Mon calendrier est un jardin où chaque plante reçoit l'espace et la lumière dont elle a besoin pour s'épanouir pleinement.
-              </p>
-              <p className="text-base font-light text-warm-gray leading-relaxed italic mt-4">
-                Une liste d'attente discrète existe pour celles qui comprennent que les choses les plus précieuses ne peuvent être précipitées.
-              </p>
+                <div className="pt-8 space-y-6 border-t border-cream-white/20">
+                  <p className="text-lg font-light text-cream-white/90 leading-relaxed">
+                    Certaines portes ne s'ouvrent qu'avec des clés rares. Mon calendrier est un jardin où chaque plante reçoit l'espace et la lumière dont elle a besoin pour s'épanouir pleinement.
+                  </p>
+                  <p className="text-lg font-light text-cream-white/80 leading-relaxed italic">
+                    Une liste d'attente discrète existe pour celles qui comprennent que les choses les plus précieuses ne peuvent être précipitées.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div className="w-20 h-px bg-warm-sage mx-auto my-12"></div>
+          <div className="flex justify-center items-center space-x-6 my-16">
+            <Sparkles className="h-6 w-6 text-cream-white/70" />
+            <div className="h-px w-32 bg-gradient-to-r from-transparent via-cream-white/50 to-transparent"></div>
+            <Sparkles className="h-6 w-6 text-cream-white/70" />
+          </div>
 
           {/* Philosophie de vos engagements */}
           <div className="space-y-8">
