@@ -18,22 +18,24 @@ const InvestmentSection = () => {
       {/* Elegant Accent Line */}
       <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-transparent via-[#8B9A7E] to-transparent"></div>
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
         
-        {/* HEADER - Magazine Style */}
-        <div className="text-center mb-20">
-          <p className="text-sm tracking-[0.3em] text-warm-sage uppercase mb-6 font-light">
-            Chapitre IV
-          </p>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-charcoal leading-tight mb-4">
+        {/* HEADER - Editorial Sophistication */}
+        <div className="text-center mb-16 md:mb-24">
+          <div className="inline-block mb-8">
+            <span className="text-xs tracking-[0.4em] text-[#8B9A7E] uppercase font-light">
+              Chapitre IV
+            </span>
+          </div>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-extralight text-charcoal leading-[1.1] mb-6 px-4">
             Votre Investissement<br />Le Plus Sensé
           </h2>
-          <div className="flex justify-center items-center space-x-4 mt-8">
-            <div className="h-px w-16 bg-warm-sage"></div>
-            <Heart className="h-4 w-4 text-warm-sage" />
-            <div className="h-px w-16 bg-warm-sage"></div>
+          <div className="flex justify-center items-center space-x-3 mt-8">
+            <div className="h-px w-12 bg-[#8B9A7E]"></div>
+            <div className="w-1 h-1 rounded-full bg-[#8B9A7E]"></div>
+            <div className="h-px w-12 bg-[#8B9A7E]"></div>
           </div>
-          <p className="text-lg font-light text-warm-gray italic mt-6">
+          <p className="text-sm md:text-base font-light text-warm-gray italic mt-6 tracking-wide">
             Là où tout commence
           </p>
         </div>
