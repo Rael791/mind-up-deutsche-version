@@ -156,37 +156,44 @@ const InvestmentSection = () => {
             <Sparkles className="h-6 w-6 text-cream-white/70" />
           </div>
 
-          {/* Philosophie de vos engagements */}
-          <div className="space-y-8">
-            <div className="flex items-center justify-center space-x-3">
-              <Star className="h-6 w-6 text-warm-sage" />
-              <h3 className="text-2xl font-serif font-light text-charcoal text-center">
+          {/* Philosophie de vos engagements - ELEGANT */}
+          <div className="relative">
+            <div className="bg-cream-white/95 backdrop-blur-sm rounded-3xl p-12 md:p-16 border border-warm-sage/30 shadow-2xl">
+              <div className="flex items-center justify-center space-x-4 mb-12">
+                <div className="h-px w-20 bg-warm-sage"></div>
+                <Star className="h-8 w-8 text-warm-sage" />
+                <div className="h-px w-20 bg-warm-sage"></div>
+              </div>
+              
+              <h3 className="text-3xl md:text-4xl font-serif font-light text-charcoal text-center mb-12">
                 Philosophie de vos engagements
               </h3>
-            </div>
 
-            <div className="space-y-6 max-w-4xl mx-auto">
-              <p className="text-lg font-light text-charcoal leading-relaxed text-center">
-                Chaque femme, chaque histoire, chaque culture mérite un accompagnement sur mesure.
-              </p>
-              
-              <p className="text-base font-light text-charcoal leading-relaxed text-center">
-                Nos programmes s'adaptent à votre réalité et la valeur de votre investissement varie en fonction du contexte local, du format choisi (individuel ou hybride) et du niveau d'accompagnement souhaité.
-              </p>
-              
-              <p className="text-base font-light text-charcoal leading-relaxed text-center">
-                Nous définissons ensemble la formule la plus juste lors de l'entretien découverte offert de <span className="font-medium text-warm-sage">30 minutes</span>.
-              </p>
+              <div className="space-y-8 max-w-4xl mx-auto">
+                <p className="text-xl md:text-2xl font-light text-charcoal leading-relaxed text-center">
+                  Chaque femme, chaque histoire, chaque culture mérite un accompagnement <span className="text-warm-sage font-medium italic">sur mesure</span>.
+                </p>
+                
+                <div className="bg-gradient-to-r from-warm-sage/10 via-soft-taupe/10 to-warm-sage/10 p-8 rounded-2xl">
+                  <p className="text-lg font-light text-charcoal leading-relaxed text-center">
+                    Nos programmes s'adaptent à votre réalité et la valeur de votre investissement varie en fonction du contexte local, du format choisi (individuel ou hybride) et du niveau d'accompagnement souhaité.
+                  </p>
+                </div>
+                
+                <p className="text-lg font-light text-charcoal leading-relaxed text-center">
+                  Nous définissons ensemble la formule la plus juste lors de l'entretien découverte offert de <span className="font-medium text-warm-sage text-xl">30 minutes</span>.
+                </p>
 
-              <div className="pt-4">
-                <p className="text-base font-serif italic text-charcoal text-center">
-                  <span className="font-medium text-rich-chocolate">Repère simple :</span> L'investissement est réfléchi selon la nature de votre demande, votre cadre de vie et vos priorités.
+                <div className="pt-6 border-t border-warm-sage/20">
+                  <p className="text-lg font-serif italic text-rich-chocolate text-center">
+                    <span className="font-medium">Repère simple :</span> L'investissement est réfléchi selon la nature de votre demande, votre cadre de vie et vos priorités.
+                  </p>
+                </div>
+
+                <p className="text-base text-warm-gray text-center font-light italic">
+                  Des programmes spécifiques ou immersifs peuvent être envisagés sur demande (accompagnement de transitions, projets professionnels, matrescence, etc.).
                 </p>
               </div>
-
-              <p className="text-sm text-warm-gray text-center font-light">
-                Des programmes spécifiques ou immersifs peuvent être envisagés sur demande (accompagnement de transitions, projets professionnels, matrescence, etc.).
-              </p>
             </div>
           </div>
 
