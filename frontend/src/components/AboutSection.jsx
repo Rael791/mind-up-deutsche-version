@@ -113,6 +113,136 @@ const AboutSection = () => {
           </div>
         </div>
 
+        {/* Les 3 Piliers - Professionnelle */}
+        <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden mb-32">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
+          
+          <div className="bg-gradient-to-br from-[#C4A896]/20 via-[#D4C4B0]/10 to-cream-white p-16 rounded-3xl">
+            <div className="text-center mb-16">
+              <p className="text-2xl md:text-3xl font-serif font-light text-charcoal/80 italic mb-8">
+                Et puis, il y a aussi la professionnelle...
+              </p>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+              {/* Certifications Pillar */}
+              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-warm-sage/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
+                <div className="flex items-center justify-center mb-8">
+                  <div className="bg-warm-sage/20 p-4 rounded-full">
+                    <Award className="h-8 w-8 text-warm-sage" />
+                  </div>
+                </div>
+                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
+                  Certifications
+                </h4>
+                <div className="space-y-4">
+                  <div className="flex items-start">
+                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business Coach Certifiée ICF</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Coaching Systémique & Interculturel</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Change Management (ISO 17024)</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Formatrice accréditée</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Formation Pillar */}
+              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-soft-taupe/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
+                <div className="flex items-center justify-center mb-8">
+                  <div className="bg-soft-taupe/20 p-4 rounded-full">
+                    <GraduationCap className="h-8 w-8 text-soft-taupe" />
+                  </div>
+                </div>
+                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
+                  Formation
+                </h4>
+                <div className="space-y-4">
+                  <div className="flex items-start">
+                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business International</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Études Interculturelles</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business Administration</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Économie Internationale</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Expertise Pillar */}
+              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-rich-chocolate/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
+                <div className="flex items-center justify-center mb-8">
+                  <div className="bg-rich-chocolate/20 p-4 rounded-full">
+                    <Briefcase className="h-8 w-8 text-rich-chocolate" />
+                  </div>
+                </div>
+                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
+                  Expertise
+                </h4>
+                <div className="space-y-4">
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Management Interculturel</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Transformation Organisationnelle</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">New Work</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Projets Complexes Europe-MENA</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* La Femme Section */}
         <div className="grid lg:grid-cols-2 gap-20 items-start mb-32">
           {/* Premium Portrait */}
