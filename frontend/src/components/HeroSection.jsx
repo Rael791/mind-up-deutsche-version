@@ -14,7 +14,7 @@ const HeroSection = () => {
       overlay: "bg-gradient-to-r from-charcoal/70 via-warm-sage/50 to-transparent"
     },
     {
-      title: "LE LUXE N'EST PLUS CE QUE VOUS PORTEZ, C'EST CE QUE VOUS INCARNEZ",
+      title: "LE LUXE N'EST PLUS CE QUE TU PORTES, C'EST CE QUE TU INCARNES",
       subtitle: "Comme une œuvre rare au cœur d'un musée, ta valeur ne se mesure pas à ton apparence, mais à l'art subtil et précieux de prendre soin de ton monde intérieur.",
       subheadline: "Investir en toi, ce n'est pas une dépense. C'est la préservation vivante de ton âme. Mind'Up n'est pas un luxe extérieur, c'est le luxe intime qui te révèle.",
       cta: "Découvrir ce luxe intime",
