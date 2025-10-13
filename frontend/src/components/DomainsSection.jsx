@@ -41,10 +41,10 @@ const DomainsSection = () => {
   ];
 
   return (
-    <section id="domaines" className="py-32 bg-gradient-to-b from-cream-white to-soft-gray relative overflow-hidden">
-      {/* Artistic Background */}
-      <div className="absolute inset-0 pointer-events-none">
-        <svg className="absolute top-0 left-0 w-full h-full opacity-5" viewBox="0 0 1920 1080">
+    <section id="domaines" className="py-16 bg-gradient-to-b from-cream-white to-soft-gray relative overflow-hidden">
+      {/* Subtle Background */}
+      <div className="absolute inset-0 pointer-events-none opacity-5">
+        <svg className="absolute top-0 left-0 w-full h-full" viewBox="0 0 1920 1080">
           <defs>
             <pattern id="dots" patternUnits="userSpaceOnUse" width="40" height="40">
               <circle cx="20" cy="20" r="2" fill="#C4B5A0" />
@@ -52,34 +52,23 @@ const DomainsSection = () => {
           </defs>
           <rect width="100%" height="100%" fill="url(#dots)" />
         </svg>
-        
-        {/* Floating elements */}
-        <div className="absolute top-32 right-1/4 opacity-10">
-          <Brain className="h-32 w-32 text-warm-sage animate-pulse" />
-        </div>
-        <div className="absolute bottom-32 left-1/4 opacity-15">
-          <Star className="h-24 w-24 text-soft-taupe transform rotate-12 animate-spin" style={{animationDuration: '10s'}} />
-        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Premium Header */}
-        <div className="text-center mb-24">
-          <div className="flex items-center justify-center mb-8">
-            <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
-            <div className="mx-8 p-4 bg-warm-sage/10 rounded-full">
-              <Sparkles className="h-8 w-8 text-warm-sage animate-pulse" />
+        {/* Compact Header */}
+        <div className="text-center mb-10">
+          <div className="flex items-center justify-center mb-4">
+            <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-20"></div>
+            <div className="mx-4 p-2 bg-warm-sage/10 rounded-full">
+              <Sparkles className="h-5 w-5 text-warm-sage" />
             </div>
-            <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
+            <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-20"></div>
           </div>
           
-          <h2 className="text-5xl md:text-6xl font-serif font-light text-charcoal mb-8 tracking-tight">
+          <h2 className="text-3xl md:text-4xl font-serif font-light text-charcoal mb-3 tracking-tight">
             Votre Jardin Secret
           </h2>
-          <div className="max-w-3xl mx-auto">
-            <p className="text-2xl text-warm-gray font-light mb-4">Votre Terre de Transformation</p>
-            <div className="w-32 h-1 bg-gradient-to-r from-warm-sage to-soft-taupe mx-auto rounded-full"></div>
-          </div>
+          <p className="text-base text-warm-gray font-light">Votre Terre de Transformation</p>
         </div>
 
         {/* Premium Domains Grid */}
