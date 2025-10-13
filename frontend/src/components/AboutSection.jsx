@@ -391,11 +391,11 @@ const AboutSection = () => {
           </div>
         </div>
       </div>
-        <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
-          
-          <div className="bg-gradient-to-br from-[#C4A896]/20 via-[#D4C4B0]/10 to-cream-white p-16 rounded-3xl">
+    </section>
+  );
+};
+
+export default AboutSection;
             <div className="text-center mb-16">
               <p className="text-2xl md:text-3xl font-serif font-light text-charcoal/80 italic mb-8">
                 Et puis, il y a aussi la professionnelle...
