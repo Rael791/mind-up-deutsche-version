@@ -1,7 +1,10 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { Compass, Sparkles } from 'lucide-react';
 
 const VisionSection = () => {
+  const { t } = useTranslation();
+  
   return (
     <section id="mavision" className="py-16 bg-gradient-to-b from-cream-white via-soft-gray to-cream-white relative overflow-hidden">
       {/* Subtle Background */}
@@ -28,12 +31,12 @@ const VisionSection = () => {
           </div>
           
           <h2 className="text-3xl md:text-4xl font-serif font-light text-charcoal mb-4 leading-tight">
-            La Science de l'Âme<br />
-            <span className="text-warm-sage">et le Système de la Vie</span>
+            {t('vision.title')}<br />
+            <span className="text-warm-sage">{t('vision.title2')}</span>
           </h2>
           
           <p className="text-base font-light text-charcoal/70 mb-3">
-            Mind'Up — Bien plus qu'un coaching
+            {t('vision.subtitle')}
           </p>
           <div className="w-16 h-px bg-warm-sage mx-auto"></div>
         </div>
@@ -43,15 +46,15 @@ const VisionSection = () => {
           <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-8 md:p-10 rounded-2xl border border-warm-sage/20 shadow-xl">
             <div className="space-y-4">
               <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
-                Trouver le bon coach, c'est trouver un <span className="font-medium text-warm-sage">allié stratégique</span> qui comprend les codes culturels et le langage du silence de votre histoire.
+                {t('vision.text1')}
               </p>
 
               <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
-                Il doit posséder l'<span className="font-medium text-warm-sage">empathie</span> pour entendre votre vulnérabilité et la <span className="font-medium text-warm-sage">rigueur</span> pour la transformer en force.
+                {t('vision.text2')}
               </p>
 
               <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
-                Il doit vous poser les <span className="font-medium text-warm-sage">questions systémiques</span> qui réveillent votre propre sagesse.
+                {t('vision.text3')}
               </p>
             </div>
 
@@ -65,7 +68,7 @@ const VisionSection = () => {
           <div className="mt-6 text-center">
             <div className="inline-block bg-warm-sage/10 px-6 py-3 rounded-full">
               <p className="text-sm font-light text-charcoal italic">
-                Une approche systémique, interculturelle et profondément humaine
+                {t('vision.approach')}
               </p>
             </div>
           </div>
