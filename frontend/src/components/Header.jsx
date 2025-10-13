@@ -53,10 +53,10 @@ const Header = () => {
             </Button>
           </div>
 
-          {/* Mobile menu button */}
+          {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden p-2 text-charcoal hover:text-warm-sage transition-colors"
+            className="md:hidden text-charcoal hover:text-warm-sage transition-colors"
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -77,10 +77,7 @@ const Header = () => {
                 </a>
               ))}
               <div className="flex items-center justify-between pt-4 border-t border-soft-gray">
-                <div className="flex items-center space-x-1">
-                  <Globe size={16} />
-                  <span className="text-sm">{currentLanguage}</span>
-                </div>
+                <LanguageSwitcher />
                 <Button 
                   onClick={() => {
                     setIsMenuOpen(false);
@@ -88,7 +85,7 @@ const Header = () => {
                   }}
                   className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white text-sm px-4 py-2 rounded-md"
                 >
-                  Séance Découverte
+                  {t('nav.cta')}
                 </Button>
               </div>
             </nav>
