@@ -71,107 +71,88 @@ const DomainsSection = () => {
           <p className="text-base text-warm-gray font-light">Votre Terre de Transformation</p>
         </div>
 
-        {/* Premium Domains Grid */}
-        <div className="space-y-24">
+        {/* Compact Domains Grid */}
+        <div className="space-y-12">
           {domains.map((domain, index) => {
             const IconComponent = domain.icon;
             const isReverse = index % 2 === 1;
             
             return (
-              <div key={index} className={`group transform hover:scale-[1.02] transition-all duration-700 ${isReverse ? 'lg:flex-row-reverse' : ''}`}>
-                <Card className={`overflow-hidden shadow-2xl bg-gradient-to-br ${domain.bgColor} border-0 rounded-3xl hover:shadow-3xl transition-all duration-700`}>
+              <div key={index} className={`group ${isReverse ? 'lg:flex-row-reverse' : ''}`}>
+                <Card className={`overflow-hidden shadow-xl bg-gradient-to-br ${domain.bgColor} border-0 rounded-2xl hover:shadow-2xl transition-all duration-500`}>
                   <div className={`grid lg:grid-cols-2 ${isReverse ? 'lg:grid-cols-2' : ''}`}>
-                    {/* Premium Image Section */}
-                    <div className={`relative h-96 lg:h-auto overflow-hidden ${isReverse ? 'lg:order-2' : ''}`}>
-                      <div className="absolute inset-0 bg-gradient-to-br from-charcoal/20 via-transparent to-warm-sage/30 z-10"></div>
+                    {/* Compact Image */}
+                    <div className={`relative h-64 lg:h-80 overflow-hidden ${isReverse ? 'lg:order-2' : ''}`}>
+                      <div className="absolute inset-0 bg-gradient-to-br from-charcoal/20 via-transparent to-warm-sage/20 z-10"></div>
                       <img
                         src={domain.image}
                         alt={domain.title}
-                        className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000"
+                        className="w-full h-full object-cover"
                       />
                       
-                      {/* Floating Icon */}
-                      <div className={`absolute top-8 left-8 z-20 bg-${domain.color}/90 backdrop-blur-sm p-4 rounded-2xl transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500`}>
-                        <IconComponent className="h-10 w-10 text-cream-white" />
-                      </div>
-                      
-                      {/* Artistic overlay */}
-                      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-charcoal/60 to-transparent z-10"></div>
-                      
-                      {/* Decorative elements */}
-                      <div className="absolute bottom-8 right-8 z-20">
-                        <div className={`w-16 h-16 bg-${domain.color}/20 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700`}></div>
+                      <div className={`absolute top-4 left-4 z-20 bg-${domain.color}/90 p-3 rounded-xl`}>
+                        <IconComponent className="h-6 w-6 text-cream-white" />
                       </div>
                     </div>
 
-                    {/* Premium Content Section */}
-                    <div className={`p-12 lg:p-16 ${isReverse ? 'lg:order-1' : ''} relative`}>
-                      {/* Background decoration */}
-                      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-warm-sage/5 to-transparent rounded-bl-[3rem]"></div>
-                      
-                      <div className="relative z-10">
-                        {/* Title Section */}
-                        <div className="mb-10">
-                          <div className="flex items-center mb-4">
-                            <div className={`h-1 w-16 bg-${domain.color} rounded-full mr-4`}></div>
-                            <span className="text-sm font-medium text-warm-gray uppercase tracking-[0.2em]">Domaine</span>
-                          </div>
-                          <h3 className="text-4xl lg:text-5xl font-serif font-light text-charcoal mb-3 tracking-tight">
-                            {domain.title}
-                          </h3>
-                          <p className={`text-xl text-${domain.color} font-medium`}>
-                            {domain.subtitle}
+                    {/* Compact Content */}
+                    <div className={`p-6 lg:p-8 ${isReverse ? 'lg:order-1' : ''}`}>
+                      {/* Title */}
+                      <div className=\"mb-6\">
+                        <h3 className="text-2xl lg:text-3xl font-serif font-light text-charcoal mb-2\">
+                          {domain.title}
+                        </h3>
+                        <p className={`text-base text-${domain.color} font-medium`}>
+                          {domain.subtitle}
+                        </p>
+                      </div>
+
+                      {/* Content Sections - Compact */}
+                      <div className=\"space-y-4\">
+                        <div>
+                          <h4 className="text-xs font-bold text-warm-gray uppercase tracking-wide mb-2 flex items-center">
+                            <Heart className="h-3 w-3 mr-1" />
+                            Pour qui
+                          </h4>
+                          <p className="text-sm text-charcoal leading-relaxed font-light">
+                            {domain.target}
                           </p>
                         </div>
 
-                        {/* Content Sections */}
-                        <div className="space-y-8">
-                          <div className="group/content">
-                            <h4 className="text-sm font-bold text-warm-gray uppercase tracking-[0.15em] mb-4 flex items-center">
-                              <Heart className="h-4 w-4 mr-2" />
-                              Pour qui
-                            </h4>
-                            <p className="text-charcoal leading-relaxed font-light text-lg transform group-hover/content:translate-x-2 transition-transform duration-300">
-                              {domain.target}
-                            </p>
-                          </div>
-
-                          <div className="group/content">
-                            <h4 className="text-sm font-bold text-warm-gray uppercase tracking-[0.15em] mb-4 flex items-center">
-                              <Brain className="h-4 w-4 mr-2" />
-                              Outils & Champs d'Action
-                            </h4>
-                            <p className="text-charcoal leading-relaxed font-light transform group-hover/content:translate-x-2 transition-transform duration-300">
-                              {domain.tools}
-                            </p>
-                          </div>
-
-                          <div className="group/content">
-                            <h4 className="text-sm font-bold text-warm-gray uppercase tracking-[0.15em] mb-4 flex items-center">
-                              <Star className="h-4 w-4 mr-2" />
-                              La Transformation
-                            </h4>
-                            <div className={`bg-gradient-to-r ${domain.bgColor} p-6 rounded-2xl border border-${domain.color}/20 transform group-hover/content:translate-x-2 transition-transform duration-300`}>
-                              <p className="text-charcoal leading-relaxed italic font-light text-lg">
-                                "{domain.transformation}"
-                              </p>
-                            </div>
-                          </div>
+                        <div>
+                          <h4 className="text-xs font-bold text-warm-gray uppercase tracking-wide mb-2 flex items-center">
+                            <Brain className="h-3 w-3 mr-1" />
+                            Outils
+                          </h4>
+                          <p className="text-sm text-charcoal leading-relaxed font-light">
+                            {domain.tools}
+                          </p>
                         </div>
 
-                        {/* Premium CTA */}
-                        <div className="mt-12">
-                          <Button 
-                            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                            className={`group/btn relative bg-${domain.color} hover:bg-${domain.color}/90 text-cream-white font-medium px-8 py-4 rounded-2xl transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105 overflow-hidden`}
-                          >
-                            <span className="relative z-10 flex items-center">
-                              Découvrir ce parcours
-                              <ArrowRight className="ml-3 h-5 w-5 group-hover/btn:translate-x-2 transition-transform duration-300" />
-                            </span>
-                            <div className={`absolute inset-0 bg-gradient-to-r from-${domain.color} to-soft-taupe transform -translate-x-full group-hover/btn:translate-x-0 transition-transform duration-700`}></div>
-                          </Button>
+                        <div>
+                          <h4 className="text-xs font-bold text-warm-gray uppercase tracking-wide mb-2 flex items-center">
+                            <Star className="h-3 w-3 mr-1" />
+                            Transformation
+                          </h4>
+                          <div className={`bg-gradient-to-r ${domain.bgColor} p-4 rounded-xl border border-${domain.color}/20`}>
+                            <p className="text-sm text-charcoal leading-relaxed italic font-light">
+                              "{domain.transformation}"
+                            </p>
+                          </div>
                         </div>
+                      </div>
+
+                      {/* Compact CTA */}
+                      <div className="mt-6">
+                        <Button 
+                          onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                          className={`bg-${domain.color} hover:bg-${domain.color}/90 text-cream-white font-medium px-6 py-3 rounded-xl text-sm transition-all duration-300 shadow-lg hover:shadow-xl`}
+                        >
+                          <span className="flex items-center">
+                            Découvrir ce parcours
+                            <ArrowRight className="ml-2 h-4 w-4" />
+                          </span>
+                        </Button>
                       </div>
                     </div>
                   </div>
@@ -181,34 +162,27 @@ const DomainsSection = () => {
           })}
         </div>
 
-        {/* Premium CTA Section */}
-        <div className="mt-32 text-center">
-          <div className="max-w-4xl mx-auto bg-gradient-to-br from-warm-sage/10 via-cream-white to-soft-taupe/10 p-12 rounded-3xl border border-warm-sage/20 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/5 rounded-full blur-3xl"></div>
-            <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/5 rounded-full blur-2xl"></div>
+        {/* Compact CTA Section */}
+        <div className="mt-12 text-center">
+          <div className="max-w-4xl mx-auto bg-gradient-to-br from-warm-sage/10 via-cream-white to-soft-taupe/10 p-8 rounded-2xl border border-warm-sage/20">
+            <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-4">
+              Quelle femme choisissez-vous de devenir ?
+            </h3>
+            <p className="text-base text-warm-gray mb-6 font-light">
+              Chaque domaine est une invitation à explorer une facette de votre potentiel.
+            </p>
             
-            <div className="relative z-10">
-              <h3 className="text-3xl md:text-4xl font-serif font-light text-charcoal mb-6 tracking-tight">
-                Quelle femme choisissez-vous de devenir ?
-              </h3>
-              <p className="text-xl text-warm-gray mb-10 leading-relaxed font-light">
-                Chaque domaine est une invitation à explorer une facette de votre potentiel. 
-                Votre chemin commence par une conversation.
-              </p>
-              
-              <Button 
-                size="lg"
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                className="group relative bg-gradient-to-r from-warm-sage via-soft-taupe to-warm-sage text-cream-white font-medium px-12 py-5 rounded-2xl transition-all duration-500 shadow-2xl hover:shadow-3xl hover:scale-105 overflow-hidden"
-              >
-                <span className="relative z-10 flex items-center text-lg">
-                  <Heart className="mr-3 h-6 w-6 group-hover:animate-pulse" />
-                  Commencer mon voyage de transformation
-                  <Sparkles className="ml-3 h-6 w-6 group-hover:rotate-180 transition-transform duration-700" />
-                </span>
-                <div className="absolute inset-0 bg-gradient-to-r from-soft-taupe via-warm-sage to-rich-chocolate transform -translate-x-full group-hover:translate-x-0 transition-transform duration-1000"></div>
-              </Button>
-            </div>
+            <Button 
+              size="lg"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              className="group bg-gradient-to-r from-warm-sage via-soft-taupe to-warm-sage text-cream-white font-medium px-10 py-4 rounded-xl transition-all duration-500 shadow-xl hover:shadow-2xl"
+            >
+              <span className="flex items-center">
+                <Heart className="mr-2 h-5 w-5" />
+                Commencer mon voyage de transformation
+                <Sparkles className="ml-2 h-5 w-5" />
+              </span>
+            </Button>
           </div>
         </div>
       </div>
