@@ -15,25 +15,19 @@ const InvestmentSection = () => {
         </svg>
       </div>
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      {/* COMPACT MAGAZINE SPREAD - 2 SCREENS MAX */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* HEADER - Cohérent avec le reste */}
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-serif font-light text-charcoal leading-tight mb-3">
+        {/* HEADER INTÉGRÉ - Compact */}
+        <div className="text-center mb-8">
+          <h2 className="text-2xl md:text-3xl font-serif font-light text-charcoal leading-tight mb-2">
             Votre Investissement Le Plus Sensé
           </h2>
-          <div className="flex justify-center items-center space-x-4 mt-6 mb-4">
-            <div className="h-px w-12 bg-warm-sage"></div>
-            <Heart className="h-3 w-3 text-warm-sage" />
-            <div className="h-px w-12 bg-warm-sage"></div>
-          </div>
-          <p className="text-base font-light text-warm-gray italic">
-            Là où tout commence
-          </p>
+          <p className="text-sm font-light text-warm-gray italic">Là où tout commence</p>
         </div>
 
-        {/* NARRATIVE FLOW - Cohérent */}
-        <article className="space-y-12">
+        {/* LAYOUT DOUBLE PAGE - Utilise toute la largeur */}
+        <article className="space-y-8">
           
           {/* Opening - Simple & Élégant */}
           <div className="max-w-4xl mx-auto mb-12">
