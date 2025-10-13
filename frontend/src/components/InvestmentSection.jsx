@@ -45,20 +45,17 @@ const InvestmentSection = () => {
             </p>
           </div>
 
-          {/* Pull Quote - Elegant Asymmetry */}
-          <div className="my-20 md:my-32 relative max-w-4xl mx-auto">
-            <div className="absolute -left-8 top-0 w-px h-full bg-gradient-to-b from-transparent via-[#8B9A7E] to-transparent"></div>
-            <div className="relative pl-8 md:pl-16">
-              <div className="absolute -top-6 left-4 text-6xl md:text-8xl font-serif text-[#8B9A7E]/10 leading-none">"</div>
-              <blockquote className="relative">
-                <p className="text-xl md:text-2xl lg:text-3xl font-serif font-light text-charcoal leading-tight italic mb-6">
-                  Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.
-                </p>
-                <p className="text-base md:text-lg font-light text-warm-gray leading-relaxed">
-                  On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.
-                </p>
-              </blockquote>
-            </div>
+          {/* Pull Quote - Harmonisé */}
+          <div className="my-12 relative max-w-4xl mx-auto">
+            <div className="absolute -left-4 top-0 bottom-0 w-px bg-gradient-to-b from-warm-sage to-soft-taupe"></div>
+            <blockquote className="pl-10 pr-4">
+              <p className="text-xl md:text-2xl font-serif font-light text-charcoal leading-tight italic mb-4">
+                Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.
+              </p>
+              <p className="text-base md:text-lg font-light text-warm-gray leading-relaxed">
+                On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.
+              </p>
+            </blockquote>
           </div>
 
           {/* Core Message - Pillar Layout */}
