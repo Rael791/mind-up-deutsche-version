@@ -82,12 +82,12 @@ const DomainsSection = () => {
                 <Card className={`overflow-hidden shadow-xl bg-gradient-to-br ${domain.bgColor} border-0 rounded-2xl hover:shadow-2xl transition-all duration-500`}>
                   <div className={`grid lg:grid-cols-2 ${isReverse ? 'lg:grid-cols-2' : ''}`}>
                     {/* Compact Image */}
-                    <div className={`relative h-64 lg:h-80 overflow-hidden ${isReverse ? 'lg:order-2' : ''}`}>
+                    <div className={`relative h-80 lg:h-96 overflow-hidden ${isReverse ? 'lg:order-2' : ''}`}>
                       <div className="absolute inset-0 bg-gradient-to-br from-charcoal/20 via-transparent to-warm-sage/20 z-10"></div>
                       <img
                         src={domain.image}
                         alt={domain.title}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-cover object-center"
                       />
                       
                       <div className={`absolute top-4 left-4 z-20 bg-${domain.color}/90 p-3 rounded-xl`}>
