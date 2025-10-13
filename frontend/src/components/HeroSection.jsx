@@ -1,23 +1,25 @@
 import React, { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ChevronLeft, ChevronRight, ArrowRight, Heart, Star, Sparkles } from 'lucide-react';
 import { Button } from './ui/button';
 
 const HeroSection = () => {
+  const { t } = useTranslation();
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
     {
-      title: "Je Te Vois, Femme d'Aujourd'hui",
-      subtitle: "Tu ne portes pas seulement une vie ; tu portes la continuité. Ton identité mérite un espace. Ton histoire mérite du respect. Ton présent mérite de te ressembler.",
-      cta: "Reconnaître ma valeur",
+      title: t('hero.title2'),
+      subtitle: t('hero.subtitle'),
+      cta: t('hero.cta1'),
       image: "https://customer-assets.emergentagent.com/job_mindup-landing/artifacts/nm1er5gw_Gemini_Generated_Image_mmvpzsmmvpzsmmvp.png",
       overlay: "bg-gradient-to-r from-charcoal/70 via-warm-sage/50 to-transparent"
     },
     {
-      title: "LE LUXE N'EST PLUS CE QUE TU PORTES, C'EST CE QUE TU INCARNES",
-      subtitle: "Comme une œuvre rare au cœur d'un musée, ta valeur ne se mesure pas à ton apparence, mais à l'art subtil et précieux de prendre soin de ton monde intérieur.",
-      subheadline: "Investir en toi, ce n'est pas une dépense. C'est la préservation vivante de ton âme. Mind'Up n'est pas un luxe extérieur, c'est le luxe intime qui te révèle.",
-      cta: "Découvrir ce luxe intime",
+      title: t('hero.slide2_title'),
+      subtitle: t('hero.slide2_subtitle'),
+      subheadline: t('hero.slide2_subheadline'),
+      cta: t('hero.slide2_cta'),
       image: "https://images.unsplash.com/photo-1625987306773-8b9e554b25e2",
       overlay: "bg-gradient-to-r from-rich-chocolate/60 via-warm-sage/40 to-transparent"
     }
