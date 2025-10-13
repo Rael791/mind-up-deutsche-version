@@ -35,16 +35,25 @@ const FirstStepSection = () => {
             </p>
           </div>
 
-          {/* Main Content */}
+          {/* Main Content - NARRATIF */}
           <div className="space-y-10 max-w-4xl mx-auto">
+            {/* Pull Quote Encadré */}
             <div className="bg-cream-white/10 backdrop-blur-sm p-10 rounded-3xl border border-cream-white/20">
               <p className="text-xl md:text-2xl font-light text-cream-white leading-relaxed">
-                Si ces mots résonnent en vous comme un écho ancien et familier... Si vous sentez que cette conversation arrive à point nommé dans le récit de votre vie...
+                Si ces mots résonnent en toi comme un écho ancien et familier...
+              </p>
+              <p className="text-xl md:text-2xl font-light text-cream-white leading-relaxed mt-4">
+                Si tu sens que cette conversation arrive à point nommé dans le récit de ta vie...
               </p>
             </div>
 
+            {/* Texte Narratif */}
             <p className="text-xl md:text-2xl font-light text-cream-white/90 leading-relaxed px-6">
-              Alors prenons <span className="font-medium text-soft-taupe text-2xl md:text-3xl">30 minutes</span> pour nous découvrir. Pour déterminer si nos chemins sont faits pour se croiser à ce chapitre de votre transformation.
+              Alors prenons <span className="font-medium text-soft-taupe text-2xl md:text-3xl">30 minutes</span> pour nous découvrir.
+            </p>
+            
+            <p className="text-lg md:text-xl font-light text-cream-white/85 leading-relaxed px-6">
+              Pour déterminer si nos chemins sont faits pour se croiser à ce chapitre de ta transformation.
             </p>
 
             <p className="text-lg font-light text-cream-white/75 leading-relaxed italic px-6">
@@ -61,14 +70,15 @@ const FirstStepSection = () => {
               <div className="h-px w-24 bg-gradient-to-l from-transparent to-cream-white/50"></div>
             </div>
 
-            <div className="space-y-6 max-w-3xl mx-auto">
-              <p className="text-2xl md:text-3xl font-serif font-light text-cream-white italic leading-relaxed">
-                Si vos yeux ont ralenti sur ces lignes,<br />
-                si votre respiration s'est faite plus calme,<br />
-                c'est que quelque chose en vous <span className="text-soft-taupe font-medium">sait déjà</span>.
-              </p>
+            {/* Citation Centrale */}
+            <div className="space-y-8 max-w-3xl mx-auto">
+              <blockquote className="text-2xl md:text-3xl font-serif font-light text-cream-white italic leading-relaxed border-l-4 border-soft-taupe pl-8">
+                Si tes yeux ont ralenti sur ces lignes,<br />
+                si ta respiration s'est faite plus calme,<br />
+                c'est que quelque chose en toi <span className="text-soft-taupe font-medium">sait déjà</span>.
+              </blockquote>
 
-              <p className="text-xl md:text-2xl text-cream-white/90">
+              <p className="text-xl md:text-2xl text-cream-white/90 text-center">
                 Ce n'est pas un hasard. <span className="font-serif italic text-soft-taupe text-2xl">C'est une rencontre</span>.
               </p>
             </div>
