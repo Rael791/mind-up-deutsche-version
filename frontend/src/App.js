@@ -42,8 +42,8 @@ const Home = () => {
       <main>
         <HeroSection />
         <RecognitionSection />
-        <PrivilegeSection />
         <VisionSection />
+        <PrivilegeSection />
         <DomainsSection />
         <WhyChooseSection />
         <JourneySection />
