@@ -98,8 +98,8 @@ const DomainsSection = () => {
                     {/* Compact Content */}
                     <div className={`p-6 lg:p-8 ${isReverse ? 'lg:order-1' : ''}`}>
                       {/* Title */}
-                      <div className=\"mb-6\">
-                        <h3 className="text-2xl lg:text-3xl font-serif font-light text-charcoal mb-2\">
+                      <div className="mb-6">
+                        <h3 className="text-2xl lg:text-3xl font-serif font-light text-charcoal mb-2">
                           {domain.title}
                         </h3>
                         <p className={`text-base text-${domain.color} font-medium`}>
@@ -108,7 +108,7 @@ const DomainsSection = () => {
                       </div>
 
                       {/* Content Sections - Compact */}
-                      <div className=\"space-y-4\">
+                      <div className="space-y-4">
                         <div>
                           <h4 className="text-xs font-bold text-warm-gray uppercase tracking-wide mb-2 flex items-center">
                             <Heart className="h-3 w-3 mr-1" />
