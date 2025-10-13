@@ -102,17 +102,30 @@ const InvestmentSection = () => {
             </div>
           </div>
 
-          {/* Masterpiece Revelation */}
-          <div className="my-20 text-center">
-            <div className="inline-block relative">
-              <div className="absolute -inset-8 bg-gradient-to-r from-warm-sage/20 via-soft-taupe/30 to-warm-sage/20 blur-3xl"></div>
-              <div className="relative bg-cream-white/80 backdrop-blur-sm px-12 py-16 rounded-3xl border border-warm-sage/20">
-                <p className="text-3xl md:text-4xl lg:text-5xl font-serif font-light text-charcoal leading-tight mb-8">
-                  Le chef-d'œuvre…
-                </p>
-                <p className="text-4xl md:text-5xl lg:text-6xl font-serif font-medium text-warm-sage">
-                  c'était TOI.
-                </p>
+          {/* Masterpiece Revelation - Circular Zen */}
+          <div className="my-24 md:my-40 relative">
+            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+              <div className="w-96 h-96 rounded-full bg-gradient-to-br from-[#8B9A7E]/10 via-warm-sage/5 to-transparent blur-3xl"></div>
+            </div>
+            <div className="relative text-center max-w-3xl mx-auto">
+              <div className="inline-block">
+                <div className="relative">
+                  <img 
+                    src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=600" 
+                    alt="Chef d'oeuvre"
+                    className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover mx-auto mb-10 grayscale opacity-20"
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="text-center">
+                      <p className="text-2xl md:text-3xl lg:text-4xl font-serif font-light text-charcoal leading-tight mb-4">
+                        Le chef-d'œuvre…
+                      </p>
+                      <p className="text-3xl md:text-4xl lg:text-5xl font-serif font-medium text-[#8B9A7E]">
+                        c'était TOI.
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
