@@ -136,30 +136,61 @@ const AboutSection = () => {
                 <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
                   Certifications
                 </h4>
-                <div className="space-y-4">
-                  <div className="flex items-start">
-                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                <div className="space-y-5">
+                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Business Coach Certifiée ICF</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">International Coaching Federation</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business Coach Certifiée ICF</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                  
+                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Coaching Systémique & Interculturel</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Approche holistique des systèmes culturels</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Coaching Systémique & Interculturel</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                  
+                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Change Management (ISO 17024)</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Gestion du changement & transformation</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Change Management (ISO 17024)</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-warm-sage/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-warm-sage"></div>
+                  
+                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Formatrice Accréditée</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Transmission & pédagogie professionnelle</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Formatrice accréditée</p>
                   </div>
                 </div>
               </div>
