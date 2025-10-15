@@ -275,36 +275,76 @@ const AboutSection = () => {
                 <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
                   Expertise
                 </h4>
-                <div className="space-y-4">
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                <div className="space-y-5">
+                  <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-rich-chocolate" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-rich-chocolate transition-colors">Resilient & Systemisches Coaching</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Résilience & approche systémique approfondie</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Resilient & Systemisches Coaching</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                  
+                  <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-rich-chocolate" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd"/>
+                          <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-rich-chocolate transition-colors">Business & Career Coaching</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Stratégie professionnelle & évolution de carrière</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business & Career Coaching</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                  
+                  <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-rich-chocolate" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-rich-chocolate transition-colors">Management Interculturel</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Leadership dans des environnements multiculturels</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Management Interculturel</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                  
+                  <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-rich-chocolate" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-rich-chocolate transition-colors">Transformation Organisationnelle</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Conduite du changement structurel</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Transformation Organisationnelle</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                  
+                  <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-rich-chocolate" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M12 1.586l-4 4v12.828l4-4V1.586zM3.707 3.293A1 1 0 002 4v10a1 1 0 00.293.707L6 18.414V5.586L3.707 3.293zM17.707 5.293L14 1.586v12.828l2.293 2.293A1 1 0 0018 16V6a1 1 0 00-.293-.707z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-rich-chocolate transition-colors">Projets Complexes Europe-MENA</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Passerelle stratégique entre deux mondes</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Projets Complexes Europe-MENA</p>
                   </div>
                 </div>
                 
