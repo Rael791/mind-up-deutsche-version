@@ -80,7 +80,7 @@ const VisionSection = () => {
           </div>
         </div>
 
-        {/* LA PHILOSOPHIE Mind -> Up */}
+        {/* LA PHILOSOPHIE Mind -> Up AVEC IMAGE BACKGROUND */}
         <div className="max-w-6xl mx-auto mb-10">
           <div className="text-center mb-8">
             <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-2">
@@ -94,65 +94,96 @@ const VisionSection = () => {
             </p>
           </div>
 
-          {/* Mind & Up Cards - Design Moderne */}
-          <div className="grid md:grid-cols-2 gap-8">
-            
-            {/* MIND Card */}
-            <div className="relative group">
-              {/* Background dessin lignes */}
-              <div className="absolute inset-0 opacity-5">
-                <svg className="w-full h-full" viewBox="0 0 400 300">
-                  <path d="M0,150 Q100,50 200,150 T400,150" stroke="#C4B5A0" strokeWidth="2" fill="none" />
-                  <path d="M0,180 Q100,80 200,180 T400,180" stroke="#D4C4B0" strokeWidth="1.5" fill="none" />
-                  <circle cx="200" cy="150" r="60" stroke="#C4B5A0" strokeWidth="1" fill="none" opacity="0.3" />
-                </svg>
-              </div>
+          {/* Mind & Up Cards avec image background chaleureuse */}
+          <div className="relative">
+            {/* Background image chaleureuse */}
+            <div className="absolute inset-0 rounded-3xl overflow-hidden opacity-30">
+              <img 
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200"
+                alt="Warm sunset"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/40 via-soft-taupe/30 to-cream-white/50"></div>
+            </div>
+
+            <div className="relative grid md:grid-cols-2 gap-8 p-8">
               
-              <div className="relative bg-gradient-to-br from-charcoal/5 via-warm-sage/5 to-transparent p-8 rounded-2xl border-2 border-warm-sage/20 group-hover:border-warm-sage/40 transition-all duration-500 shadow-xl">
-                <div className="flex items-center mb-4">
-                  <div className="bg-warm-sage/10 p-3 rounded-full mr-4">
-                    <Brain className="h-6 w-6 text-warm-sage" />
+              {/* MIND Card */}
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/10 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                
+                <div className="relative bg-white/90 backdrop-blur-md p-8 rounded-2xl border-2 border-warm-sage/30 group-hover:border-warm-sage/50 transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105">
+                  <div className="flex items-center mb-6">
+                    <div className="bg-gradient-to-br from-warm-sage/20 to-warm-sage/10 p-4 rounded-full mr-4 group-hover:scale-110 transition-transform duration-300">
+                      <Brain className="h-7 w-7 text-warm-sage" />
+                    </div>
+                    <div>
+                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal">
+                        Mind
+                      </h4>
+                      <p className="text-sm font-serif font-light text-warm-sage italic">
+                        Le Territoire Intérieur
+                      </p>
+                    </div>
                   </div>
-                  <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal">
-                    Mind
-                  </h4>
+                  
+                  <div className="space-y-3">
+                    <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                      Nous apprivoisons le mental. Nous identifions les croyances limitantes héritées, les conflits intérieurs et les blocages qui parasitent ta prise de décision.
+                    </p>
+                    
+                    <div className="flex items-start pt-2">
+                      <div className="bg-warm-sage/20 p-1 rounded-full mt-1 mr-2">
+                        <div className="h-1.5 w-1.5 rounded-full bg-warm-sage"></div>
+                      </div>
+                      <p className="text-xs text-warm-gray italic">
+                        Comprendre les racines de tes schémas intérieurs
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                <p className="text-base font-serif font-light text-warm-sage mb-3">
-                  Le Territoire Intérieur
-                </p>
-                <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
-                  Nous apprivoisons le mental. Nous identifions les croyances limitantes héritées, les conflits intérieurs et les blocages qui parasitent votre prise de décision et votre sentiment de valeur personnelle.
-                </p>
+              </div>
+
+              {/* UP Card */}
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-soft-taupe/10 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                
+                <div className="relative bg-white/90 backdrop-blur-md p-8 rounded-2xl border-2 border-soft-taupe/30 group-hover:border-soft-taupe/50 transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105">
+                  <div className="flex items-center mb-6">
+                    <div className="bg-gradient-to-br from-soft-taupe/20 to-soft-taupe/10 p-4 rounded-full mr-4 group-hover:scale-110 transition-transform duration-300">
+                      <Rocket className="h-7 w-7 text-soft-taupe" />
+                    </div>
+                    <div>
+                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal">
+                        Up
+                      </h4>
+                      <p className="text-sm font-serif font-light text-soft-taupe italic">
+                        L'Élévation en Action
+                      </p>
+                    </div>
+                  </div>
+                  
+                  <div className="space-y-3">
+                    <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                      Nous passons de la compréhension à la création. Nous définissons une boussole personnelle pour renforcer ta résilience, clarifier tes choix et incarner ta version la plus alignée.
+                    </p>
+                    
+                    <div className="flex items-start pt-2">
+                      <div className="bg-soft-taupe/20 p-1 rounded-full mt-1 mr-2">
+                        <div className="h-1.5 w-1.5 rounded-full bg-soft-taupe"></div>
+                      </div>
+                      <p className="text-xs text-warm-gray italic">
+                        Créer la femme que tu es destinée à devenir
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
 
-            {/* UP Card */}
-            <div className="relative group">
-              {/* Background dessin lignes */}
-              <div className="absolute inset-0 opacity-5">
-                <svg className="w-full h-full" viewBox="0 0 400 300">
-                  <path d="M200,250 L200,50 M180,70 L200,50 L220,70" stroke="#C4B5A0" strokeWidth="2" fill="none" />
-                  <path d="M100,200 L200,100 L300,200" stroke="#D4C4B0" strokeWidth="1.5" fill="none" />
-                  <circle cx="200" cy="50" r="15" fill="#C4B5A0" opacity="0.3" />
-                </svg>
-              </div>
-              
-              <div className="relative bg-gradient-to-br from-charcoal/5 via-soft-taupe/5 to-transparent p-8 rounded-2xl border-2 border-soft-taupe/20 group-hover:border-soft-taupe/40 transition-all duration-500 shadow-xl">
-                <div className="flex items-center mb-4">
-                  <div className="bg-soft-taupe/10 p-3 rounded-full mr-4">
-                    <Rocket className="h-6 w-6 text-soft-taupe" />
-                  </div>
-                  <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal">
-                    Up
-                  </h4>
-                </div>
-                <p className="text-base font-serif font-light text-soft-taupe mb-3">
-                  L'Élévation en Action
-                </p>
-                <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
-                  Nous passons de la compréhension à la création. Nous définissons une boussole personnelle pour renforcer votre résilience, clarifier vos choix et incarner la version la plus alignée et puissante de vous-même.
-                </p>
-              </div>
+            {/* Decorative element */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+              <div className="text-6xl text-warm-sage/10 font-serif">→</div>
             </div>
           </div>
         </div>
