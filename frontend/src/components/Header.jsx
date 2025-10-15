@@ -21,11 +21,13 @@ const Header = () => {
     <header className="fixed top-0 w-full bg-cream-white/95 backdrop-blur-md border-b border-soft-gray z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
-          {/* Logo */}
+          {/* Logo avec calligraphie */}
           <div className="flex items-center">
-            <div className="text-center">
-              <h1 className="text-2xl font-light text-charcoal tracking-wide">Mind'UP</h1>
-              <p className="text-xs text-warm-gray font-medium tracking-widest">BY SANAA AIT BALLA</p>
+            <div className="relative">
+              <h1 className="text-2xl font-light text-charcoal tracking-wide mb-1">Mind'UP</h1>
+              <p className="text-xs text-warm-gray font-light italic tracking-wider ml-8" style={{fontFamily: "'Dancing Script', 'Brush Script MT', cursive"}}>
+                by Sanaa Ait Balla
+              </p>
             </div>
           </div>
 
