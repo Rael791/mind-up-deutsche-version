@@ -21,9 +21,8 @@ const Footer = () => {
       { name: 'Investissement', href: '#investissement' }
     ],
     legal: [
-      { name: 'Mentions Légales', href: '#' },
-      { name: 'Politique de Confidentialité', href: '#' },
-      { name: 'Conditions Générales', href: '#' },
+      { name: 'Impressum', href: '/impressum' },
+      { name: 'Datenschutz', href: '/datenschutz' },
       { name: 'Déontologie ICF', href: '#' }
     ]
   };
