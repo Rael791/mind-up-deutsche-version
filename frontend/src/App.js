@@ -21,6 +21,8 @@ import TestimonialsSection from "./components/TestimonialsSection";
 import FirstStepSection from "./components/FirstStepSection";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
+import Impressum from "./components/Impressum";
+import Datenschutz from "./components/Datenschutz";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
