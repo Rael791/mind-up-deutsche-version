@@ -164,7 +164,7 @@ const AboutSection = () => {
                 </div>
               </div>
 
-              {/* Formation Pillar */}
+              {/* Excellence Académique Pillar */}
               <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-soft-taupe/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
                 <div className="flex items-center justify-center mb-8">
                   <div className="bg-soft-taupe/20 p-4 rounded-full">
@@ -172,32 +172,64 @@ const AboutSection = () => {
                   </div>
                 </div>
                 <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
-                  Formation
+                  Excellence Académique
                 </h4>
-                <div className="space-y-4">
-                  <div className="flex items-start">
-                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                <div className="space-y-5">
+                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Business International</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Stratégie globale & marchés transnationaux</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business International</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                  
+                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clipRule="evenodd"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Études Interculturelles</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Dialogue des cultures & intelligence relationnelle</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Études Interculturelles</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                  
+                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Business Administration</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Management stratégique & leadership</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business Administration</p>
                   </div>
-                  <div className="flex items-start">
-                    <div className="bg-soft-taupe/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-soft-taupe"></div>
+                  
+                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
+                    <div className="flex items-start">
+                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
+                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd"/>
+                          <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Économie Internationale</p>
+                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Systèmes économiques & dynamiques mondiales</p>
+                      </div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">Économie Internationale</p>
                   </div>
                 </div>
               </div>
