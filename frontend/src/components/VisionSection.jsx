@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Compass, Sparkles } from 'lucide-react';
+import { Compass, Sparkles, Brain, Rocket } from 'lucide-react';
 
 const VisionSection = () => {
   const { t } = useTranslation();
@@ -20,8 +20,9 @@ const VisionSection = () => {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Compact Title */}
-        <div className="text-center mb-10">
+        
+        {/* TITRE PRINCIPAL EN HAUT */}
+        <div className="text-center mb-12">
           <div className="flex items-center justify-center mb-6">
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
             <div className="mx-6 p-3 bg-gradient-to-br from-warm-sage/20 to-soft-taupe/20 rounded-full">
@@ -41,8 +42,127 @@ const VisionSection = () => {
           <div className="w-16 h-px bg-warm-sage mx-auto"></div>
         </div>
 
-        {/* Compact Philosophy */}
-        <div className="max-w-4xl mx-auto">
+        {/* Mind'UP Renaissance Box */}
+        <div className="max-w-5xl mx-auto mb-12">
+          <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-8 md:p-10 rounded-2xl border border-warm-sage/20 shadow-xl">
+            <p className="text-lg md:text-xl font-light text-charcoal leading-relaxed text-center mb-4">
+              <span className="font-serif font-medium text-warm-sage text-xl md:text-2xl">Mind'UP</span> représente une renaissance.
+            </p>
+            <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center mb-3">
+              Un espace sacré où tu peux enfin déposer tes masques. Un espace où ton identité est entendue, et ta complexité honorée.
+            </p>
+            <p className="text-base font-light text-warm-gray leading-relaxed text-center italic">
+              Ici, pas de formules magiques importées, pas d'affirmations creuses qui ignorent ton histoire.
+            </p>
+          </div>
+        </div>
+
+        {/* Mon Approche Systémique Interculturelle */}
+        <div className="max-w-5xl mx-auto mb-12">
+          <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal text-center mb-8">
+            Mon Approche Systémique & Interculturelle
+          </h3>
+          
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white/60 backdrop-blur-sm p-6 rounded-xl border border-warm-sage/10 shadow-lg">
+              <h4 className="text-lg font-serif font-medium text-warm-sage mb-3">Approche Systémique</h4>
+              <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                Chaque femme est un univers complexe, tissé de relations, de cultures, d'histoires. Mon approche systémique considère tous les systèmes qui t'influencent : famille d'origine, famille actuelle, environnement professionnel, contexte culturel.
+              </p>
+            </div>
+            
+            <div className="bg-white/60 backdrop-blur-sm p-6 rounded-xl border border-warm-sage/10 shadow-lg">
+              <h4 className="text-lg font-serif font-medium text-warm-sage mb-3">L'Interculturalité au Cœur</h4>
+              <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                Je comprends les codes non-dits, le langage du silence de chaque culture, les conflits intérieurs que personne ne nomme.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* LA PHILOSOPHIE Mind -> Up */}
+        <div className="max-w-6xl mx-auto mb-10">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-2">
+              La Philosophie
+            </h3>
+            <p className="text-3xl md:text-4xl font-serif font-medium text-warm-sage">
+              Mind → Up
+            </p>
+            <p className="text-sm md:text-base font-light text-warm-gray mt-3 italic">
+              Avant de monter, il faut comprendre ce qui t'ancre. Ce qui t'alourdit.<br />Ce qui te parle encore, et ce qui ne t'appartient plus.
+            </p>
+          </div>
+
+          {/* Mind & Up Cards - Design Moderne */}
+          <div className="grid md:grid-cols-2 gap-8">
+            
+            {/* MIND Card */}
+            <div className="relative group">
+              {/* Background dessin lignes */}
+              <div className="absolute inset-0 opacity-5">
+                <svg className="w-full h-full" viewBox="0 0 400 300">
+                  <path d="M0,150 Q100,50 200,150 T400,150" stroke="#C4B5A0" strokeWidth="2" fill="none" />
+                  <path d="M0,180 Q100,80 200,180 T400,180" stroke="#D4C4B0" strokeWidth="1.5" fill="none" />
+                  <circle cx="200" cy="150" r="60" stroke="#C4B5A0" strokeWidth="1" fill="none" opacity="0.3" />
+                </svg>
+              </div>
+              
+              <div className="relative bg-gradient-to-br from-charcoal/5 via-warm-sage/5 to-transparent p-8 rounded-2xl border-2 border-warm-sage/20 group-hover:border-warm-sage/40 transition-all duration-500 shadow-xl">
+                <div className="flex items-center mb-4">
+                  <div className="bg-warm-sage/10 p-3 rounded-full mr-4">
+                    <Brain className="h-6 w-6 text-warm-sage" />
+                  </div>
+                  <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal">
+                    Mind
+                  </h4>
+                </div>
+                <p className="text-base font-serif font-light text-warm-sage mb-3">
+                  Le Territoire Intérieur
+                </p>
+                <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                  Nous apprivoisons le mental. Nous identifions les croyances limitantes héritées, les conflits intérieurs et les blocages qui parasitent votre prise de décision et votre sentiment de valeur personnelle.
+                </p>
+              </div>
+            </div>
+
+            {/* UP Card */}
+            <div className="relative group">
+              {/* Background dessin lignes */}
+              <div className="absolute inset-0 opacity-5">
+                <svg className="w-full h-full" viewBox="0 0 400 300">
+                  <path d="M200,250 L200,50 M180,70 L200,50 L220,70" stroke="#C4B5A0" strokeWidth="2" fill="none" />
+                  <path d="M100,200 L200,100 L300,200" stroke="#D4C4B0" strokeWidth="1.5" fill="none" />
+                  <circle cx="200" cy="50" r="15" fill="#C4B5A0" opacity="0.3" />
+                </svg>
+              </div>
+              
+              <div className="relative bg-gradient-to-br from-charcoal/5 via-soft-taupe/5 to-transparent p-8 rounded-2xl border-2 border-soft-taupe/20 group-hover:border-soft-taupe/40 transition-all duration-500 shadow-xl">
+                <div className="flex items-center mb-4">
+                  <div className="bg-soft-taupe/10 p-3 rounded-full mr-4">
+                    <Rocket className="h-6 w-6 text-soft-taupe" />
+                  </div>
+                  <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal">
+                    Up
+                  </h4>
+                </div>
+                <p className="text-base font-serif font-light text-soft-taupe mb-3">
+                  L'Élévation en Action
+                </p>
+                <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
+                  Nous passons de la compréhension à la création. Nous définissons une boussole personnelle pour renforcer votre résilience, clarifier vos choix et incarner la version la plus alignée et puissante de vous-même.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Comment trouver le bon coach - Nouveau titre */}
+        <div className="max-w-4xl mx-auto mt-16">
+          <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal text-center mb-8">
+            Les Piliers d'un Accompagnement Transformateur
+          </h3>
+          
           <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-8 md:p-10 rounded-2xl border border-warm-sage/20 shadow-xl">
             <div className="space-y-4">
               <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center">
@@ -73,6 +193,7 @@ const VisionSection = () => {
             </div>
           </div>
         </div>
+        
       </div>
     </section>
   );
