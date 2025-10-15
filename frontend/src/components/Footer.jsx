@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { Heart, Mail, Phone, MapPin, ArrowUp } from 'lucide-react';
 import { Button } from './ui/button';
 
