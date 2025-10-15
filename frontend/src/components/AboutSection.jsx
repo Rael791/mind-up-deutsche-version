@@ -217,6 +217,18 @@ const AboutSection = () => {
                     <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
                       <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
                     </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Resilient & Systemisches Coaching</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
+                    <p className="text-[#8B7D6B] font-light leading-relaxed">Business & Career Coaching</p>
+                  </div>
+                  <div className="flex items-start">
+                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
+                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
+                    </div>
                     <p className="text-[#8B7D6B] font-light leading-relaxed">Management Interculturel</p>
                   </div>
                   <div className="flex items-start">
@@ -229,14 +241,15 @@ const AboutSection = () => {
                     <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
                       <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
                     </div>
-                    <p className="text-[#8B7D6B] font-light leading-relaxed">New Work</p>
-                  </div>
-                  <div className="flex items-start">
-                    <div className="bg-rich-chocolate/30 p-1 rounded-full mt-1.5 mr-3 flex-shrink-0">
-                      <div className="h-2 w-2 rounded-full bg-rich-chocolate"></div>
-                    </div>
                     <p className="text-[#8B7D6B] font-light leading-relaxed">Projets Complexes Europe-MENA</p>
                   </div>
+                </div>
+                
+                {/* Expérience */}
+                <div className="mt-6 pt-6 border-t border-rich-chocolate/20">
+                  <p className="text-center text-sm font-serif text-rich-chocolate italic">
+                    Plus de 10 ans d'expérience
+                  </p>
                 </div>
               </div>
             </div>
