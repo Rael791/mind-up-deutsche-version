@@ -80,7 +80,7 @@ const VisionSection = () => {
           </div>
         </div>
 
-        {/* LA PHILOSOPHIE Mind -> Up AVEC IMAGE BACKGROUND */}
+        {/* LA PHILOSOPHIE Mind -> Up AVEC DESIGN PROFESSIONNEL */}
         <div className="max-w-6xl mx-auto mb-10">
           <div className="text-center mb-8">
             <h3 className="text-2xl md:text-3xl font-serif font-light text-charcoal mb-2">
@@ -94,31 +94,37 @@ const VisionSection = () => {
             </p>
           </div>
 
-          {/* Mind & Up Cards avec image background chaleureuse */}
+          {/* Mind & Up Cards - Design Premium Professionnel */}
           <div className="relative">
-            {/* Background image chaleureuse */}
-            <div className="absolute inset-0 rounded-3xl overflow-hidden opacity-30">
-              <img 
-                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200"
-                alt="Warm sunset"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/40 via-soft-taupe/30 to-cream-white/50"></div>
+            {/* Background professionnel avec overlay sophistiqué */}
+            <div className="absolute inset-0 rounded-3xl overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/8 via-soft-taupe/5 to-cream-white"></div>
+              <div className="absolute inset-0" style={{
+                backgroundImage: 'url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200)',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                opacity: 0.12,
+                filter: 'blur(1px)'
+              }}></div>
             </div>
 
-            <div className="relative grid md:grid-cols-2 gap-8 p-8">
+            <div className="relative grid md:grid-cols-2 gap-8 p-10">
               
-              {/* MIND Card */}
+              {/* MIND Card - Design Professionnel */}
               <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/10 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                {/* Glow effect externe */}
+                <div className="absolute -inset-1 bg-gradient-to-br from-warm-sage/20 to-warm-sage/5 rounded-2xl blur-sm group-hover:blur-md transition-all duration-500"></div>
                 
-                <div className="relative bg-white/90 backdrop-blur-md p-8 rounded-2xl border-2 border-warm-sage/30 group-hover:border-warm-sage/50 transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105">
-                  <div className="flex items-center mb-6">
-                    <div className="bg-gradient-to-br from-warm-sage/20 to-warm-sage/10 p-4 rounded-full mr-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="relative bg-gradient-to-br from-cream-white via-white to-cream-white p-8 rounded-2xl border border-warm-sage/30 group-hover:border-warm-sage/50 transition-all duration-500 shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_20px_50px_rgb(0,0,0,0.15)]">
+                  {/* Corner accent */}
+                  <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-warm-sage/10 to-transparent rounded-tr-2xl rounded-bl-full"></div>
+                  
+                  <div className="flex items-start mb-6">
+                    <div className="bg-gradient-to-br from-warm-sage/15 to-warm-sage/5 p-4 rounded-xl mr-4 border border-warm-sage/20">
                       <Brain className="h-7 w-7 text-warm-sage" />
                     </div>
-                    <div>
-                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal">
+                    <div className="flex-1">
+                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal mb-1">
                         Mind
                       </h4>
                       <p className="text-sm font-serif font-light text-warm-sage italic">
@@ -127,34 +133,38 @@ const VisionSection = () => {
                     </div>
                   </div>
                   
-                  <div className="space-y-3">
+                  <div className="space-y-4">
                     <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
                       Nous apprivoisons le mental. Nous identifions les croyances limitantes héritées, les conflits intérieurs et les blocages qui parasitent ta prise de décision.
                     </p>
                     
-                    <div className="flex items-start pt-2">
-                      <div className="bg-warm-sage/20 p-1 rounded-full mt-1 mr-2">
-                        <div className="h-1.5 w-1.5 rounded-full bg-warm-sage"></div>
-                      </div>
+                    <div className="flex items-start pt-3 pl-4 border-l-2 border-warm-sage/30">
                       <p className="text-xs text-warm-gray italic">
                         Comprendre les racines de tes schémas intérieurs
                       </p>
                     </div>
                   </div>
+                  
+                  {/* Bottom accent line */}
+                  <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-warm-sage/20 to-transparent"></div>
                 </div>
               </div>
 
-              {/* UP Card */}
+              {/* UP Card - Design Professionnel */}
               <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-soft-taupe/10 to-transparent rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                {/* Glow effect externe */}
+                <div className="absolute -inset-1 bg-gradient-to-br from-soft-taupe/20 to-soft-taupe/5 rounded-2xl blur-sm group-hover:blur-md transition-all duration-500"></div>
                 
-                <div className="relative bg-white/90 backdrop-blur-md p-8 rounded-2xl border-2 border-soft-taupe/30 group-hover:border-soft-taupe/50 transition-all duration-500 shadow-xl hover:shadow-2xl hover:scale-105">
-                  <div className="flex items-center mb-6">
-                    <div className="bg-gradient-to-br from-soft-taupe/20 to-soft-taupe/10 p-4 rounded-full mr-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="relative bg-gradient-to-br from-cream-white via-white to-cream-white p-8 rounded-2xl border border-soft-taupe/30 group-hover:border-soft-taupe/50 transition-all duration-500 shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:shadow-[0_20px_50px_rgb(0,0,0,0.15)]">
+                  {/* Corner accent */}
+                  <div className="absolute top-0 left-0 w-20 h-20 bg-gradient-to-bl from-soft-taupe/10 to-transparent rounded-tl-2xl rounded-br-full"></div>
+                  
+                  <div className="flex items-start mb-6">
+                    <div className="bg-gradient-to-br from-soft-taupe/15 to-soft-taupe/5 p-4 rounded-xl mr-4 border border-soft-taupe/20">
                       <Rocket className="h-7 w-7 text-soft-taupe" />
                     </div>
-                    <div>
-                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal">
+                    <div className="flex-1">
+                      <h4 className="text-2xl md:text-3xl font-serif font-medium text-charcoal mb-1">
                         Up
                       </h4>
                       <p className="text-sm font-serif font-light text-soft-taupe italic">
@@ -163,27 +173,27 @@ const VisionSection = () => {
                     </div>
                   </div>
                   
-                  <div className="space-y-3">
+                  <div className="space-y-4">
                     <p className="text-sm md:text-base font-light text-charcoal leading-relaxed">
                       Nous passons de la compréhension à la création. Nous définissons une boussole personnelle pour renforcer ta résilience, clarifier tes choix et incarner ta version la plus alignée.
                     </p>
                     
-                    <div className="flex items-start pt-2">
-                      <div className="bg-soft-taupe/20 p-1 rounded-full mt-1 mr-2">
-                        <div className="h-1.5 w-1.5 rounded-full bg-soft-taupe"></div>
-                      </div>
+                    <div className="flex items-start pt-3 pl-4 border-l-2 border-soft-taupe/30">
                       <p className="text-xs text-warm-gray italic">
                         Créer la femme que tu es destinée à devenir
                       </p>
                     </div>
                   </div>
+                  
+                  {/* Bottom accent line */}
+                  <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-soft-taupe/20 to-transparent"></div>
                 </div>
               </div>
             </div>
 
-            {/* Decorative element */}
+            {/* Decorative arrow with better styling */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
-              <div className="text-6xl text-warm-sage/10 font-serif">→</div>
+              <div className="text-5xl font-light text-charcoal/5">→</div>
             </div>
           </div>
         </div>
