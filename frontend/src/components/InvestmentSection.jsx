@@ -1,152 +1,127 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Heart, Sparkles, DollarSign } from 'lucide-react';
+import { Heart, Sparkles, ChevronDown, ChevronUp, Globe } from 'lucide-react';
 import { Button } from './ui/button';
 
 const InvestmentSection = () => {
   const { t } = useTranslation();
+  const [showDetails, setShowDetails] = useState(false);
 
   return (
-    <section id="investissement" className="relative py-16 overflow-hidden">
-      {/* Background Image avec Overlay Dramatique (Style Immersif) */}
+    <section className="relative py-24 overflow-hidden">
+      {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1716848754354-b883bd1a066e"
-          alt="Élégance intemporelle"
+          src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2"
+          alt="Elegant background"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-charcoal/85 via-rich-chocolate/75 to-charcoal/90"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-charcoal/85 via-rich-chocolate/80 to-charcoal/90"></div>
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Compact Header */}
-        <div className="text-center mb-8">
-          <div className="flex justify-center space-x-2 mb-4">
-            <Sparkles className="h-5 w-5 text-warm-sage animate-pulse" />
-            <Sparkles className="h-4 w-4 text-soft-taupe animate-pulse" style={{animationDelay: '0.3s'}} />
-            <Sparkles className="h-5 w-5 text-warm-sage animate-pulse" style={{animationDelay: '0.6s'}} />
+        {/* Header */}
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center mb-6">
+            <Sparkles className="h-8 w-8 text-warm-sage animate-pulse" />
           </div>
-          
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-light text-cream-white mb-3 leading-tight">
-            Votre Investissement<br />Le Plus Sensé
+          <h2 className="text-5xl md:text-6xl font-light text-cream-white mb-6 tracking-wide">
+            Deine Investition
           </h2>
-          <p className="text-sm md:text-base font-light text-soft-taupe italic">
-            Là où tout commence
+          <p className="text-xl text-cream-white/80 font-light italic">
+            Die wertvollste Entscheidung deines Lebens
           </p>
         </div>
 
-        {/* Narrative Content - Direct Text on Background */}
-        <div className="max-w-4xl mx-auto space-y-8 mb-12">
+        {/* Main Content */}
+        <div className="bg-cream-white/95 backdrop-blur-sm rounded-3xl p-12 shadow-2xl mb-12">
           
-          <p className="text-base md:text-lg font-light text-cream-white leading-relaxed text-center">
-            On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.
-          </p>
-          
-          <p className="text-base md:text-lg font-light text-cream-white leading-relaxed text-center">
-            Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit.
-          </p>
-
-          <p className="text-lg md:text-xl font-serif font-medium text-cream-white leading-tight text-center">
-            Tu n'es pas une vitrine à contempler par le monde.<br />
-            <span className="text-warm-sage">Tu es le monde qui permet à la vitrine de briller.</span>
-          </p>
-
-          <p className="text-base md:text-lg font-serif font-light text-cream-white/90 leading-relaxed italic text-center">
-            Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.
-          </p>
-          
-          <p className="text-sm md:text-base font-light text-soft-taupe leading-relaxed text-center">
-            On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.
-          </p>
-        </div>
-
-        {/* Divider */}
-        <div className="flex items-center justify-center my-8">
-          <div className="h-px w-16 bg-gradient-to-r from-warm-sage to-soft-taupe"></div>
-          <div className="mx-3">
-            <DollarSign className="h-5 w-5 text-warm-sage" />
-          </div>
-          <div className="h-px w-16 bg-gradient-to-r from-soft-taupe to-warm-sage"></div>
-        </div>
-
-        {/* 3 Points - Simplified Without Title */}
-        <div className="max-w-4xl mx-auto mb-8">
-          <div className="bg-cream-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-cream-white/20 shadow-2xl space-y-4">
-            <div className="flex items-start">
-              <div className="bg-warm-sage/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
-                <div className="h-2 w-2 bg-warm-sage rounded-full"></div>
-              </div>
-              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                <strong className="font-medium">Investissement selon votre contexte.</strong> Les tarifs s'ajustent au pays de résidence, au cadre (privé / business), et à la réalité économique locale (parité de pouvoir d'achat).
-              </p>
-            </div>
-
-            <div className="flex items-start">
-              <div className="bg-soft-taupe/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
-                <div className="h-2 w-2 bg-soft-taupe rounded-full"></div>
-              </div>
-              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                <strong className="font-medium">Haut de gamme, accessible.</strong> Une exigence de fond, rendue accessible par des formats modulaires et des facilités de paiement.
-              </p>
-            </div>
-
-            <div className="flex items-start">
-              <div className="bg-warm-sage/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
-                <div className="h-2 w-2 bg-warm-sage rounded-full"></div>
-              </div>
-              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                <strong className="font-medium">Langues & cultures.</strong> FR • AR • DE, le tarif inclut la préparation interculturelle, pour que la nuance de ta langue et de ta culture soit entendue.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Pricing Card - Clean Design */}
-        <div className="text-center mb-8">
-          <div className="inline-block bg-warm-sage/15 backdrop-blur-sm px-10 py-6 rounded-2xl border border-warm-sage/30">
-            <p className="text-base md:text-lg font-serif font-light text-soft-taupe mb-3">
-              À partir de
-            </p>
-            <div className="flex items-center justify-center gap-6 mb-4">
-              <div className="text-center">
-                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">170€</p>
-                <p className="text-xs text-soft-taupe mt-1">Europe</p>
-              </div>
-              <div className="text-center">
-                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">1500 MAD</p>
-                <p className="text-xs text-soft-taupe mt-1">Maroc</p>
-              </div>
-              <div className="text-center">
-                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">600 AED</p>
-                <p className="text-xs text-soft-taupe mt-1">UAE</p>
-              </div>
-            </div>
-            <p className="text-sm md:text-base font-light text-soft-taupe">
-              par session individuelle
+          {/* Philosophy */}
+          <div className="text-center mb-12">
+            <p className="text-2xl text-charcoal leading-relaxed font-light mb-8">
+              In einer Welt, die dich zum schnellen Konsum drängt, bringe ich dich zurück zur wertvollsten Investition: die, die deine Wurzeln, deine Entscheidungen, deine Zukunft trägt – <span className="text-warm-sage font-medium">DICH</span>.
             </p>
           </div>
-          <p className="text-xs md:text-sm font-light text-cream-white/80 italic mt-4 max-w-2xl mx-auto">
-            Des programmes spécifiques ou immersifs peuvent être envisagés sur demande (accompagnement de transitions, projets professionnels, matrescence, etc.).
-          </p>
+
+          {/* Pricing Europa */}
+          <div className="max-w-3xl mx-auto">
+            <div className="bg-gradient-to-br from-warm-sage/10 to-soft-taupe/10 rounded-2xl p-10 border border-warm-sage/30">
+              <div className="flex items-center justify-center mb-6">
+                <Globe className="h-8 w-8 text-warm-sage mr-3" />
+                <h3 className="text-3xl font-light text-charcoal">Europa</h3>
+              </div>
+              
+              <p className="text-lg text-charcoal text-center mb-8 leading-relaxed">
+                Persönliche Begleitung auf Deutsch, Französisch oder Englisch
+              </p>
+
+              <div className="text-center mb-8">
+                <p className="text-sm text-warm-gray mb-2">Investition pro Sitzung</p>
+                <p className="text-5xl font-light text-warm-sage mb-2">150€</p>
+                <p className="text-sm text-warm-gray">90 Minuten</p>
+              </div>
+
+              {/* Expandable Details */}
+              <div className="border-t border-warm-sage/20 pt-6">
+                <button
+                  onClick={() => setShowDetails(!showDetails)}
+                  className="w-full flex items-center justify-center text-warm-sage hover:text-soft-taupe transition-colors duration-300"
+                >
+                  <span className="text-sm font-medium mr-2">Mehr Details</span>
+                  {showDetails ? <ChevronUp className="h-5 w-5" /> : <ChevronDown className="h-5 w-5" />}
+                </button>
+                
+                {showDetails && (
+                  <div className="mt-6 space-y-4 text-sm text-charcoal animate-fadeIn">
+                    <p className="leading-relaxed">
+                      Die endgültige Anpassung erfolgt nach einem 30-minütigen, kostenlosen und vertraulichen Erstgespräch. Zugänglichkeit und Fairness orientieren sich am Lebenskontext, nicht am Vergleich.
+                    </p>
+                    <p className="leading-relaxed">
+                      Spezifische oder intensive Programme können auf Anfrage in Betracht gezogen werden (Begleitung bei Übergängen, berufliche Projekte, Mutterschaft usw.).
+                    </p>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+
+          {/* Unique Strength - Interkulturelle Intelligenz */}
+          <div className="mt-16 text-center">
+            <div className="inline-flex items-center mb-6">
+              <div className="h-px bg-warm-sage w-24 mr-4"></div>
+              <Heart className="h-6 w-6 text-warm-sage" />
+              <div className="h-px bg-warm-sage w-24 ml-4"></div>
+            </div>
+            
+            <h3 className="text-3xl font-light text-charcoal mb-6">
+              Meine Stärke – Interkulturelle Intelligenz
+            </h3>
+            
+            <p className="text-xl text-charcoal leading-relaxed max-w-3xl mx-auto mb-8">
+              Was du hier bekommst, ist kaum zu finden: Eine Deutsch-Marokkanerin, geprägt von drei Welten, drei Kulturen, drei Arten zu denken. Ich sehe, was viele übersehen – die ungesagten Regeln, die inneren Konflikte, die kulturellen Spannungen, die dich formen.
+            </p>
+            
+            <div className="bg-warm-sage/10 p-6 rounded-xl inline-block">
+              <p className="text-lg text-charcoal font-medium">
+                Mit mir profitierst du von der Exzellenz deutscher Standards (ICF, ISO 17024), kombiniert mit der Weichheit orientalischer Empathie.
+              </p>
+            </div>
+          </div>
+
         </div>
 
         {/* CTA */}
-        <div className="text-center pt-6">
-          <Button 
+        <div className="text-center">
+          <Button
             size="lg"
             onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="group relative bg-gradient-to-r from-soft-taupe via-warm-sage to-soft-taupe hover:from-warm-sage hover:to-soft-taupe text-cream-white font-medium px-10 py-4 rounded-xl transition-all duration-500 shadow-2xl hover:shadow-3xl hover:scale-105"
+            className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-12 py-6 text-lg rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
           >
-            <span className="relative z-10 flex items-center">
-              <Heart className="mr-2 h-5 w-5 group-hover:animate-pulse" />
-              Réserve ta conversation d'exploration (30 min offerte)
-              <Sparkles className="ml-2 h-5 w-5 group-hover:rotate-180 transition-transform duration-700" />
-            </span>
+            Buche dein Erkundungsgespräch (30 Min. – kostenlos)
           </Button>
-          
-          <p className="text-xs md:text-sm text-cream-white/80 font-light italic mt-4">
-            Nous ajusterons ensuite l'investissement à ton contexte
+          <p className="text-cream-white/80 mt-4 text-sm">
+            Wir passen dann die Investition an deinen Kontext an
           </p>
         </div>
 
