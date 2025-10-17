@@ -23,6 +23,9 @@ import ContactSection from "./components/ContactSection";
 import Footer from "./components/Footer";
 import Impressum from "./components/Impressum";
 import Datenschutz from "./components/Datenschutz";
+import AGB from "./components/AGB";
+import Widerruf from "./components/Widerruf";
+import Cookies from "./components/Cookies";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
