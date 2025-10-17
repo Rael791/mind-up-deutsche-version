@@ -89,15 +89,15 @@ export const pricingOptions = [
 ];
 
 export const contactInfo = {
-  email: "contact@mindup-coaching.com",
-  phone: "+33 6 XX XX XX XX",
+  email: "kontakt@mind-up.de",
+  phone: "+49 XXX XXX XXXX",
   locations: [
-    "Consultation en ligne sécurisée (FR/DE/AR)",
-    "Strasbourg, France - Cabinet privé",
-    "Stuttgart, Allemagne - Sur rendez-vous",
-    "Casablanca, Maroc - Déplacements possibles"
+    "Sichere Online-Beratung (DE/FR/AR)",
+    "Stuttgart, Deutschland - Nach Vereinbarung",
+    "Strasbourg, Frankreich - Privates Büro",
+    "Casablanca, Marokko - Termine möglich"
   ],
-  languages: ["Français", "Deutsch", "العربية"],
+  languages: ["Deutsch", "Français", "العربية"],
   socialMedia: {
     linkedin: "https://linkedin.com/in/sanaa-ait-balla",
     instagram: "@mindup_coaching"
