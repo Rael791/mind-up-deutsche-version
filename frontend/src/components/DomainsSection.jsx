@@ -87,7 +87,7 @@ const DomainsSection = () => {
                       <img
                         src={domain.image}
                         alt={domain.title}
-                        className="w-full h-full object-cover object-center"
+                        className="w-full h-full object-cover object-top"
                       />
                       
                       <div className={`absolute top-4 left-4 z-20 bg-${domain.color}/90 p-3 rounded-xl`}>
