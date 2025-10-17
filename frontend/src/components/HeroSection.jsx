@@ -164,7 +164,7 @@ const HeroSection = () => {
                 >
                   <span className="flex items-center text-sm md:text-base">
                     <Heart className="mr-2 h-4 w-4 group-hover:text-warm-sage transition-colors" />
-                    Séance Découverte Gratuite
+                    {t('hero.cta2')}
                   </span>
                 </Button>
               </div>
