@@ -27,7 +27,7 @@ const Footer = () => {
       { name: 'Conditions Générales', href: '/agb' },
       { name: 'Droit de Rétractation', href: '/widerruf' },
       { name: 'Politique des Cookies', href: '/cookies' },
-      { name: 'Déontologie ICF', href: '#' }
+      { name: 'Déontologie ICF', href: 'https://coachingfederation.org/ethics/code-of-ethics' }
     ]
   };
 
