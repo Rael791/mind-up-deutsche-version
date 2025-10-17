@@ -36,54 +36,29 @@ const InvestmentSection = () => {
           </p>
         </div>
 
-        {/* Narrative Content - Compact & Immersive */}
-        <div className="max-w-4xl mx-auto space-y-6 mb-8">
+        {/* Narrative Content - Direct Text on Background */}
+        <div className="max-w-4xl mx-auto space-y-8 mb-12">
           
-          {/* Card 1 */}
-          <div className="bg-cream-white/10 backdrop-blur-md p-6 rounded-2xl border border-cream-white/20 hover:border-warm-sage/50 transition-all duration-500 shadow-2xl">
-            <p className="text-base md:text-lg font-light text-cream-white leading-relaxed mb-4">
-              On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.
-            </p>
-            <p className="text-base md:text-lg font-light text-cream-white/90 leading-relaxed">
-              Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit.
-            </p>
-          </div>
+          <p className="text-base md:text-lg font-light text-cream-white leading-relaxed text-center">
+            On a appris à dépenser dans ce qui brille. Des sacs. Des chaussures. Des crèmes. Des reflets qui crient mais jamais soi.
+          </p>
+          
+          <p className="text-base md:text-lg font-light text-cream-white leading-relaxed text-center">
+            Mais toi, femme racine, tu sais que le véritable luxe est silencieux. Il ne s'exhibe pas, il se vit.
+          </p>
 
-          {/* Card 2 - Highlight */}
-          <div className="relative group">
-            <div className="absolute inset-0 bg-gradient-to-br from-warm-sage/20 to-soft-taupe/10 rounded-2xl blur-xl transition-all duration-500"></div>
-            <div className="relative bg-gradient-to-br from-warm-sage/20 to-soft-taupe/10 backdrop-blur-md p-6 rounded-2xl border border-warm-sage/40 shadow-2xl">
-              <p className="text-lg md:text-xl font-serif font-medium text-cream-white leading-tight text-center">
-                Tu n'es pas une vitrine à contempler par le monde.<br />
-                <span className="text-warm-sage">Tu es le monde qui permet à la vitrine de briller.</span>
-              </p>
-            </div>
-          </div>
+          <p className="text-lg md:text-xl font-serif font-medium text-cream-white leading-tight text-center">
+            Tu n'es pas une vitrine à contempler par le monde.<br />
+            <span className="text-warm-sage">Tu es le monde qui permet à la vitrine de briller.</span>
+          </p>
 
-          {/* Card 3 */}
-          <div className="bg-cream-white/10 backdrop-blur-md p-6 rounded-2xl border border-cream-white/20 shadow-2xl">
-            <p className="text-base md:text-lg font-serif font-light text-cream-white/90 leading-relaxed italic mb-3">
-              Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.
-            </p>
-            <p className="text-sm md:text-base font-light text-soft-taupe leading-relaxed">
-              On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.
-            </p>
-          </div>
-
-          {/* Masterpiece Statement */}
-          <div className="text-center py-4">
-            <Sparkles className="h-8 w-8 text-warm-sage mx-auto mb-4 opacity-80" />
-            <p className="text-2xl md:text-3xl font-serif font-light text-cream-white mb-3">
-              Le chef-d'œuvre…
-            </p>
-            <p className="text-3xl md:text-4xl font-serif font-medium text-warm-sage mb-4">
-              c'est TOI.
-            </p>
-            <p className="text-xl md:text-2xl font-serif font-light text-cream-white/90">
-              Le chef-d'œuvre rare au centre de la pièce.<br />
-              <span className="text-soft-taupe italic">Mind'Up est ce soin-là.</span>
-            </p>
-          </div>
+          <p className="text-base md:text-lg font-serif font-light text-cream-white/90 leading-relaxed italic text-center">
+            Pendant des décennies, on nous a murmurées jolies, stylées, douces, élégantes.
+          </p>
+          
+          <p className="text-sm md:text-base font-light text-soft-taupe leading-relaxed text-center">
+            On nous a réduites à des vitrines — et sans le savoir, on a poli la surface, encore et encore.
+          </p>
         </div>
 
         {/* Divider */}
