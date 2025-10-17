@@ -94,6 +94,9 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/impressum" element={<Impressum />} />
           <Route path="/datenschutz" element={<Datenschutz />} />
+          <Route path="/agb" element={<AGB />} />
+          <Route path="/widerruf" element={<Widerruf />} />
+          <Route path="/cookies" element={<Cookies />} />
         </Routes>
       </BrowserRouter>
     </div>
