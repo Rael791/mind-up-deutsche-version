@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { MapPin, GraduationCap, Award, Users, Heart, Star, Compass, Globe, Briefcase, ChevronDown, ChevronUp } from 'lucide-react';
 
 const AboutSection = () => {
+  const [showFullText, setShowFullText] = useState(false);
+  
   const credentials = [
     "Doubles diplômes en Business International & Études Interculturelles",
     "Économie Internationale et Business Administration", 
