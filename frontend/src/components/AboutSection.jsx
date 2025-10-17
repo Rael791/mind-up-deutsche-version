@@ -1,5 +1,5 @@
-import React from 'react';
-import { MapPin, GraduationCap, Award, Users, Heart, Star, Compass, Globe, Briefcase } from 'lucide-react';
+import React, { useState } from 'react';
+import { MapPin, GraduationCap, Award, Users, Heart, Star, Compass, Globe, Briefcase, ChevronDown, ChevronUp } from 'lucide-react';
 
 const AboutSection = () => {
   const credentials = [
