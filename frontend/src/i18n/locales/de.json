@@ -117,5 +117,91 @@
     "closing_text": "Die Reise von tausend Kilometern beginnt mit einem ersten Schritt. Deiner beginnt mit diesem Gespräch.",
     "book_now": "Jetzt buchen",
     "success_message": "Vielen Dank für Ihre Nachricht! Ich werde mich sehr bald bei Ihnen melden."
+  },
+  "recognition": {
+    "title": "Ich sehe dich – Frau von heute",
+    "text1": "Du bist schnell, intelligent, organisiert. Du managst dein Leben wie ein Projekt – Beruf, Familie, Termine, Beziehungen.",
+    "text2": "Und trotzdem fühlst du manchmal diese Leere zwischen To-do-Listen und Erwartungen.",
+    "quote1": "Ich funktioniere, aber ich lebe kaum.",
+    "quote2": "Ich gebe alles – und spüre mich immer weniger.",
+    "text3": "Ich kenne das. Ich habe es gesehen, erlebt, transformiert.",
+    "text4": "Hier beginnt Mind´Up – dort, wo du aufhörst, nur zu leisten... und beginnst, zu existieren."
+  },
+  "approach": {
+    "title": "Systemisches und interkulturelles Coaching",
+    "subtitle": "Systemisch denken, ganzheitlich leben",
+    "text1": "Du bist kein isoliertes Wesen. Du bist Teil von Systemen – Familie, Arbeit, Gesellschaft.",
+    "text2": "Im systemischen Coaching analysieren wir die Dynamiken, die dich prägen, und finden die Stellschrauben, die dich wirklich bewegen.",
+    "goal": "Ziel: Du erkennst, wie dein Umfeld dich beeinflusst und lernst, dich darin frei zu bewegen.",
+    "method_title": "Womit wir arbeiten",
+    "method1": "Mentales Reframing",
+    "method2": "Entscheidungsarchitektur",
+    "method3": "Glaubenssatzarbeit",
+    "method4": "Timeline & Meta-Ebene",
+    "method5": "Interkulturelle Intelligenz",
+    "method6": "100 % Wissenschaft – 0 % Hokuspokus"
+  },
+  "domains": {
+    "title": "Arbeitsfelder – Deine Transformationsräume",
+    "subtitle": "Wo echte Veränderung geschieht",
+    "domain1_title": "Persönliches & Identitätscoaching",
+    "domain1_desc": "Wertearbeit, Selbstbild, innere Konflikte, Lebensbalance.",
+    "domain2_title": "Mutter & Frau im Wandel",
+    "domain2_desc": "Mentale Vorbereitung auf Mutterschaft, Postpartum, Vereinbarkeit, Selbstfürsorge.",
+    "domain3_title": "Business & Leadership Coaching",
+    "domain3_desc": "Kommunikation, Entscheidungsarchitektur, Resilienz, Teamführung, Change Management.",
+    "transformation": "Transformation: Du wechselst vom Reagieren zum Gestalten. Von Kontrolle zu Vertrauen. Von Leistung zu Präsenz."
+  },
+  "about": {
+    "title": "Über mich – Sanaa Ait Balla",
+    "subtitle": "Business Coach & Trainerin",
+    "credentials": "Zertifiziert nach ICF & EN ISO/IEC 17024",
+    "education": "Master in International Business & Intercultural Studies, spezialisiert auf Change & Transformation Management.",
+    "experience": "Erfahrene Trainerin in Kommunikation, Leadership und New Work.",
+    "bio1": "Ich habe in internationalen Unternehmen gearbeitet, zwischen Casablanca, Stuttgart und Paris, in Räumen voller Strukturen, Strategien und unausgesprochenen Emotionen.",
+    "bio2": "Ich bin keine Motivationsrednerin. Ich bin eine Übersetzerin der inneren Welt. Zwischen Kopf und Herz. Zwischen Sprachen und Kulturen.",
+    "values_title": "Meine Werte",
+    "value1": "Klarheit",
+    "value2": "Verantwortung",
+    "value3": "Würde",
+    "value4": "Warmherzigkeit",
+    "strength_title": "Meine Stärke – Interkulturelle Intelligenz",
+    "strength_text1": "Ich bin Deutsch-Marokkanerin, geprägt von drei Welten, drei Kulturen, drei Arten zu denken. Ich vereine die deutsche Struktur, die französische Präzision und die marokkanische Tiefe.",
+    "strength_text2": "Diese Verbindung macht meine Arbeit einzigartig. Denn ich sehe, was viele übersehen: Die ungesagten Regeln, die inneren Konflikte, die kulturellen Spannungen, die dich formen.",
+    "strength_text3": "Ich helfe dir, dich frei zu bewegen – zwischen Leistung und Emotion, Struktur und Freiheit, Pflicht und Sinn.",
+    "excellence": "Mit mir profitierst du von der Exzellenz deutscher Standards (ICF, ISO 17024), kombiniert mit der Weichheit orientalischer Empathie."
+  },
+  "journey": {
+    "title": "Der gemeinsame Weg",
+    "step1_title": "Kennenlerngespräch (30 Min. – kostenfrei)",
+    "step1_desc": "Erzähle mir deine Geschichte. Ich höre zu – ganz.",
+    "step2_title": "Zielklärung & Strategie",
+    "step2_desc": "Wir definieren, wohin du willst – und was dich bisher aufhält.",
+    "step3_title": "Mind´Up Sessions (6–10 Sitzungen)",
+    "step3_desc": "Strukturiert, tief, transformativ.",
+    "step4_title": "Integration & Selbstführung",
+    "step4_desc": "Du gehst mit Klarheit, Leichtigkeit und neuen Werkzeugen."
+  },
+  "why": {
+    "title": "Warum Mind´Up?",
+    "subtitle": "In einer Welt voller Coaches, die dir sagen, was du fühlen sollst, ist Mind´Up anders.",
+    "tagline": "Hier geht es nicht um Motivation – sondern um Bewusstsein.",
+    "feature1": "Wissenschaftlich fundierte Methoden (ICF, ISO 17024)",
+    "feature2": "Kulturelle Intelligenz & psychologische Tiefe",
+    "feature3": "Vertraulichkeit & Ethik",
+    "feature4": "Struktur & Seele",
+    "claim": "Coaching ist kein Trend. Es ist eine Kunst – die Kunst, Fragen zu stellen, die dich zu deiner eigenen Antwort führen."
+  },
+  "methodology": {
+    "title": "Die Methode – Wissenschaft trifft Seele",
+    "approach1_title": "Systemische Analyse",
+    "approach1_desc": "Dein Umfeld wird als lebendiges System verstanden.",
+    "approach2_title": "Psychologische Tiefe",
+    "approach2_desc": "Jede Handlung wurzelt in einem Bedürfnis. Wir erkennen es.",
+    "approach3_title": "Kulturelle Lesbarkeit",
+    "approach3_desc": "Ich sehe, was andere übersehen – den Kontext, den Code, den Sinn hinter dem Schweigen.",
+    "approach4_title": "Prozessstruktur",
+    "approach4_desc": "6–10 Sitzungen à 90 Minuten, online oder persönlich.",
+    "balance": "80 % du – dein Wissen, deine Erfahrung. 20 % ich – mein Rahmen, meine Struktur, mein Spiegel."
   }
 }
