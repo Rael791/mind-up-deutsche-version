@@ -81,21 +81,21 @@ const TestimonialsSection = () => {
             
             <div className="relative z-10">
               <div className="grid lg:grid-cols-4 gap-12 items-center">
-                {/* Premium Testimonial Image */}
+                {/* Premium Icon/Graphic Element (No Photo) */}
                 <div className="lg:col-span-1">
                   <div className="relative group">
-                    <div className="relative overflow-hidden rounded-2xl shadow-xl">
-                      <img
-                        src={testimonials[currentTestimonial].image}
-                        alt={testimonials[currentTestimonial].name}
-                        className="w-48 h-48 mx-auto object-cover transform group-hover:scale-110 transition-transform duration-700"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 to-transparent" />
+                    <div className="relative overflow-hidden rounded-2xl shadow-xl bg-gradient-to-br from-warm-sage/20 to-soft-taupe/20 backdrop-blur-sm p-12">
+                      <div className="flex items-center justify-center">
+                        <div className="relative">
+                          <div className="absolute inset-0 bg-warm-sage/30 rounded-full blur-xl animate-pulse"></div>
+                          <Quote className="h-24 w-24 text-warm-sage relative z-10 transform group-hover:scale-110 transition-transform duration-700" />
+                        </div>
+                      </div>
                     </div>
                     
                     {/* Floating category indicator */}
                     <div className={`absolute -bottom-4 -right-4 bg-${categoryColors[testimonials[currentTestimonial].category]}/90 backdrop-blur-sm p-3 rounded-xl shadow-lg`}>
-                      <Quote className="h-5 w-5 text-cream-white" />
+                      <Heart className="h-5 w-5 text-cream-white" />
                     </div>
                     
                     {/* Decorative elements */}
