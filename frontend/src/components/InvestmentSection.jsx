@@ -95,80 +95,58 @@ const InvestmentSection = () => {
           <div className="h-px w-16 bg-gradient-to-r from-soft-taupe to-warm-sage"></div>
         </div>
 
-        {/* Philosophie des Tarifs - Compact & Professional */}
+        {/* 3 Points - Simplified Without Title */}
         <div className="max-w-4xl mx-auto mb-8">
-          <h3 className="text-2xl md:text-3xl font-serif font-light text-cream-white text-center mb-6">
-            Philosophie des Tarifs
-          </h3>
-          
           <div className="bg-cream-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-cream-white/20 shadow-2xl space-y-4">
             <div className="flex items-start">
               <div className="bg-warm-sage/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
                 <div className="h-2 w-2 bg-warm-sage rounded-full"></div>
               </div>
-              <div>
-                <h4 className="text-base md:text-lg font-serif font-medium text-cream-white mb-2">
-                  Investissement selon votre contexte
-                </h4>
-                <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                  Les tarifs s'ajustent au pays de résidence, au cadre (privé / business), et à la réalité économique locale (parité de pouvoir d'achat).
-                </p>
-              </div>
+              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
+                <strong className="font-medium">Investissement selon votre contexte.</strong> Les tarifs s'ajustent au pays de résidence, au cadre (privé / business), et à la réalité économique locale (parité de pouvoir d'achat).
+              </p>
             </div>
 
             <div className="flex items-start">
               <div className="bg-soft-taupe/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
                 <div className="h-2 w-2 bg-soft-taupe rounded-full"></div>
               </div>
-              <div>
-                <h4 className="text-base md:text-lg font-serif font-medium text-cream-white mb-2">
-                  Haut de gamme, accessible
-                </h4>
-                <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                  Une exigence de fond, rendue accessible par des formats modulaires et des facilités de paiement.
-                </p>
-              </div>
+              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
+                <strong className="font-medium">Haut de gamme, accessible.</strong> Une exigence de fond, rendue accessible par des formats modulaires et des facilités de paiement.
+              </p>
             </div>
 
             <div className="flex items-start">
               <div className="bg-warm-sage/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
                 <div className="h-2 w-2 bg-warm-sage rounded-full"></div>
               </div>
-              <div>
-                <h4 className="text-base md:text-lg font-serif font-medium text-cream-white mb-2">
-                  Langues & cultures
-                </h4>
-                <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                  FR • AR • DE, le tarif inclut la préparation interculturelle, pour que la nuance de ta langue et de ta culture soit entendue.
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-start">
-              <div className="bg-soft-taupe/30 p-2 rounded-lg mr-3 mt-1 flex-shrink-0">
-                <div className="h-2 w-2 bg-soft-taupe rounded-full"></div>
-              </div>
-              <div>
-                <h4 className="text-base md:text-lg font-serif font-medium text-cream-white mb-2">
-                  Repère simple
-                </h4>
-                <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
-                  L'investissement est réfléchi selon la nature de votre demande, votre cadre de vie et vos priorités.
-                </p>
-              </div>
+              <p className="text-sm md:text-base font-light text-cream-white/90 leading-relaxed">
+                <strong className="font-medium">Langues & cultures.</strong> FR • AR • DE, le tarif inclut la préparation interculturelle, pour que la nuance de ta langue et de ta culture soit entendue.
+              </p>
             </div>
           </div>
         </div>
 
-        {/* Pricing Highlight */}
+        {/* Pricing Card - Clean Design */}
         <div className="text-center mb-8">
-          <div className="inline-block bg-warm-sage/20 backdrop-blur-sm px-8 py-6 rounded-2xl border border-warm-sage/40">
-            <p className="text-lg md:text-xl font-serif font-light text-soft-taupe mb-2">
+          <div className="inline-block bg-warm-sage/15 backdrop-blur-sm px-10 py-6 rounded-2xl border border-warm-sage/30">
+            <p className="text-base md:text-lg font-serif font-light text-soft-taupe mb-3">
               À partir de
             </p>
-            <p className="text-4xl md:text-5xl font-serif font-medium text-cream-white mb-2">
-              170€
-            </p>
+            <div className="flex items-center justify-center gap-6 mb-4">
+              <div className="text-center">
+                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">170€</p>
+                <p className="text-xs text-soft-taupe mt-1">Europe</p>
+              </div>
+              <div className="text-center">
+                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">1500 MAD</p>
+                <p className="text-xs text-soft-taupe mt-1">Maroc</p>
+              </div>
+              <div className="text-center">
+                <p className="text-3xl md:text-4xl font-serif font-medium text-cream-white">600 AED</p>
+                <p className="text-xs text-soft-taupe mt-1">UAE</p>
+              </div>
+            </div>
             <p className="text-sm md:text-base font-light text-soft-taupe">
               par session individuelle
             </p>
