@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Mail, Phone, MapPin, Send, Calendar, Globe } from 'lucide-react';
 import { contactInfo } from '../data/mockData';
 import { Card } from './ui/card';
@@ -8,6 +9,7 @@ import { Textarea } from './ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 
 const ContactSection = () => {
+  const { t } = useTranslation();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -29,7 +31,7 @@ const ContactSection = () => {
     e.preventDefault();
     // Mock submission - will be replaced with actual backend integration
     console.log('Form submitted:', formData);
-    alert('Merci pour votre message ! Je vous recontacterai très bientôt.');
+    alert(t('contact.success_message'));
     setFormData({
       name: '',
       email: '',
@@ -47,10 +49,10 @@ const ContactSection = () => {
         {/* Header */}
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-light text-charcoal mb-8 tracking-wide">
-            Le Premier Pas Est Ici
+            {t('contact.title')}
           </h2>
           <p className="text-xl text-warm-gray max-w-3xl mx-auto mb-6">
-            Offre-toi ce luxe accessible : celui de te retrouver, de te réinventer, de te révéler.
+            {t('contact.subtitle')}
           </p>
           <div className="w-24 h-1 bg-warm-sage mx-auto rounded-full" />
         </div>
@@ -59,35 +61,35 @@ const ContactSection = () => {
           {/* Contact Form */}
           <Card className="p-8 bg-soft-gray/30 border-0">
             <h3 className="text-2xl font-light text-charcoal mb-8 tracking-wide text-center">
-              Réservez Votre Séance Découverte Gratuite
+              {t('contact.form_title')}
             </h3>
             
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-medium text-charcoal mb-2">
-                    Nom complet *
+                    {t('contact.name_label')}
                   </label>
                   <Input
                     type="text"
                     name="name"
                     value={formData.name}
                     onChange={handleInputChange}
-                    placeholder="Votre nom"
+                    placeholder={t('contact.name_placeholder')}
                     required
                     className="w-full"
                   />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-charcoal mb-2">
-                    Email *
+                    {t('contact.email_label')}
                   </label>
                   <Input
                     type="email"
                     name="email"
                     value={formData.email}
                     onChange={handleInputChange}
-                    placeholder="votre@email.com"
+                    placeholder={t('contact.email_placeholder')}
                     required
                     className="w-full"
                   />
@@ -97,29 +99,29 @@ const ContactSection = () => {
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-medium text-charcoal mb-2">
-                    Téléphone
+                    {t('contact.phone_label')}
                   </label>
                   <Input
                     type="tel"
                     name="phone"
                     value={formData.phone}
                     onChange={handleInputChange}
-                    placeholder="+33 6 XX XX XX XX"
+                    placeholder={t('contact.phone_placeholder')}
                     className="w-full"
                   />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-charcoal mb-2">
-                    Langue préférée *
+                    {t('contact.language_label')}
                   </label>
                   <Select name="language" required>
                     <SelectTrigger>
-                      <SelectValue placeholder="Choisir une langue" />
+                      <SelectValue placeholder={t('contact.language_placeholder')} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="fr">Français</SelectItem>
-                      <SelectItem value="de">Deutsch</SelectItem>
-                      <SelectItem value="ar">العربية</SelectItem>
+                      <SelectItem value="fr">{t('contact.language_fr')}</SelectItem>
+                      <SelectItem value="de">{t('contact.language_de')}</SelectItem>
+                      <SelectItem value="ar">{t('contact.language_ar')}</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -127,44 +129,44 @@ const ContactSection = () => {
 
               <div>
                 <label className="block text-sm font-medium text-charcoal mb-2">
-                  Type d'accompagnement souhaité
+                  {t('contact.session_type_label')}
                 </label>
                 <Select name="sessionType">
                   <SelectTrigger>
-                    <SelectValue placeholder="Sélectionner un domaine" />
+                    <SelectValue placeholder={t('contact.session_type_placeholder')} />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="personal">Accompagnement Personnel</SelectItem>
-                    <SelectItem value="maternity">Maternité & Post-Partum</SelectItem>
-                    <SelectItem value="business">Business Coaching</SelectItem>
-                    <SelectItem value="unsure">Je ne suis pas sûre</SelectItem>
+                    <SelectItem value="personal">{t('contact.session_personal')}</SelectItem>
+                    <SelectItem value="maternity">{t('contact.session_maternity')}</SelectItem>
+                    <SelectItem value="business">{t('contact.session_business')}</SelectItem>
+                    <SelectItem value="unsure">{t('contact.session_unsure')}</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
 
               <div>
                 <label className="block text-sm font-medium text-charcoal mb-2">
-                  Sujet
+                  {t('contact.subject_label')}
                 </label>
                 <Input
                   type="text"
                   name="subject"
                   value={formData.subject}
                   onChange={handleInputChange}
-                  placeholder="Résumé de votre demande"
+                  placeholder={t('contact.subject_placeholder')}
                   className="w-full"
                 />
               </div>
 
               <div>
                 <label className="block text-sm font-medium text-charcoal mb-2">
-                  Message *
+                  {t('contact.message_label')}
                 </label>
                 <Textarea
                   name="message"
                   value={formData.message}
                   onChange={handleInputChange}
-                  placeholder="Partagez-moi ce qui vous amène ici aujourd'hui..."
+                  placeholder={t('contact.message_placeholder')}
                   rows={5}
                   required
                   className="w-full resize-none"
@@ -176,7 +178,7 @@ const ContactSection = () => {
                 size="lg"
                 className="w-full bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium py-4 transition-all duration-300 group"
               >
-                Envoyer ma demande
+                {t('contact.submit_button')}
                 <Send className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </form>
@@ -184,10 +186,10 @@ const ContactSection = () => {
             <div className="mt-8 p-6 bg-warm-sage/10 rounded-lg text-center">
               <Calendar className="h-8 w-8 text-warm-sage mx-auto mb-3" />
               <p className="text-charcoal font-medium mb-2">
-                Réponse sous 24h
+                {t('contact.response_time')}
               </p>
               <p className="text-sm text-warm-gray">
-                Je prends le temps de lire chaque message personnellement et vous réponds rapidement.
+                {t('contact.response_note')}
               </p>
             </div>
           </Card>
@@ -197,7 +199,7 @@ const ContactSection = () => {
             {/* Direct Contact */}
             <Card className="p-8 bg-cream-white border-soft-gray">
               <h3 className="text-xl font-medium text-charcoal mb-6 tracking-wide">
-                Contact Direct
+                {t('contact.direct_contact')}
               </h3>
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
@@ -214,7 +216,7 @@ const ContactSection = () => {
             {/* Locations */}
             <Card className="p-8 bg-cream-white border-soft-gray">
               <h3 className="text-xl font-medium text-charcoal mb-6 tracking-wide">
-                Modalités de Consultation
+                {t('contact.consultation_modes')}
               </h3>
               <div className="space-y-3">
                 {contactInfo.locations.map((location, index) => (
@@ -229,11 +231,11 @@ const ContactSection = () => {
             {/* Languages */}
             <Card className="p-8 bg-cream-white border-soft-gray">
               <h3 className="text-xl font-medium text-charcoal mb-6 tracking-wide">
-                Langues Pratiquées
+                {t('contact.languages_spoken')}
               </h3>
               <div className="flex items-center space-x-4 mb-4">
                 <Globe className="h-6 w-6 text-warm-sage" />
-                <span className="text-charcoal font-medium">Communication interculturelle</span>
+                <span className="text-charcoal font-medium">{t('contact.intercultural_communication')}</span>
               </div>
               <div className="grid grid-cols-3 gap-4">
                 {contactInfo.languages.map((language, index) => (
@@ -247,17 +249,16 @@ const ContactSection = () => {
             {/* Call to Action */}
             <div className="bg-warm-sage/10 p-8 rounded-lg text-center">
               <h4 className="text-xl font-medium text-charcoal mb-4">
-                Tu mérites d'être vue, entendue, comprise dans toute ta complexité magnifique.
+                {t('contact.closing_title')}
               </h4>
               <p className="text-warm-gray mb-6">
-                Le voyage de mille kilomètres commence par un premier pas. 
-                Le tien commence par cette conversation.
+                {t('contact.closing_text')}
               </p>
               <Button 
                 size="lg"
                 className="bg-warm-sage hover:bg-warm-sage/90 text-cream-white font-medium px-8 py-3 rounded-md transition-all duration-300"
               >
-                Réserver maintenant
+                {t('contact.book_now')}
               </Button>
             </div>
           </div>
