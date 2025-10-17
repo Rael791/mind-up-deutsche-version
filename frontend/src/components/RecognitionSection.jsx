@@ -45,7 +45,7 @@ const RecognitionSection = () => {
               <div className="absolute inset-0 bg-warm-sage/20 rounded-full blur-xl"></div>
             </div>
             <h2 className="text-5xl md:text-6xl font-serif font-light text-charcoal tracking-tight">
-              Je Te Vois, Femme d'Aujourd'hui
+              {t('recognition.title')}
             </h2>
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-24 ml-6 group-hover:w-32 transition-all duration-700"></div>
           </div>
