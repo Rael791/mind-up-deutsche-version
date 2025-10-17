@@ -24,6 +24,9 @@ const Footer = () => {
     legal: [
       { name: 'Impressum', href: '/impressum' },
       { name: 'Datenschutz', href: '/datenschutz' },
+      { name: 'Conditions Générales', href: '/agb' },
+      { name: 'Droit de Rétractation', href: '/widerruf' },
+      { name: 'Politique des Cookies', href: '/cookies' },
       { name: 'Déontologie ICF', href: '#' }
     ]
   };
