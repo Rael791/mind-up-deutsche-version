@@ -36,28 +36,13 @@ const VisionSection = () => {
             <span className="text-warm-sage">{t('vision.title2')}</span>
           </h2>
           
-          <p className="text-sm font-light text-charcoal/70 mb-2">
+          <p className="text-sm font-light text-warm-gray mt-2 italic">
             {t('vision.subtitle')}
           </p>
           <div className="w-12 h-px bg-warm-sage mx-auto"></div>
         </div>
 
-        {/* Mind'UP Renaissance Box */}
-        <div className="max-w-5xl mx-auto mb-8">
-          <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-6 md:p-8 rounded-2xl border border-warm-sage/20 shadow-xl">
-            <p className="text-base md:text-lg font-light text-charcoal leading-relaxed text-center mb-3">
-              <span className="font-serif font-medium text-warm-sage text-lg md:text-xl">Mind'UP</span> représente une renaissance.
-            </p>
-            <p className="text-sm md:text-base font-light text-charcoal leading-relaxed text-center mb-2">
-              Un espace sacré où tu peux enfin déposer tes masques. Un espace où ton identité est entendue, et ta complexité honorée.
-            </p>
-            <p className="text-sm font-light text-warm-gray leading-relaxed text-center italic">
-              Ici, pas de formules magiques importées, pas d'affirmations creuses qui ignorent ton histoire.
-            </p>
-          </div>
-        </div>
-
-        {/* Mon Approche Systémique Interculturelle */}
+        {/* Mon Approche Systémique Interculturelle */}}
         <div className="max-w-5xl mx-auto mb-8">
           <h3 className="text-xl md:text-2xl font-serif font-light text-charcoal text-center mb-6">
             Mon Approche Systémique & Interculturelle
