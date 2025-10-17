@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Brain, ArrowUp, Users, Globe, Award, Shield } from 'lucide-react';
+import { Brain, ArrowUp, Users, Globe, Award, Shield, CheckCircle } from 'lucide-react';
 import { Card } from './ui/card';
 
 const ApproachSection = () => {
