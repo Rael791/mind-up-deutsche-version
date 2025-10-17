@@ -4,8 +4,12 @@ import LanguageDetector from 'i18next-browser-languagedetector';
 
 import translationFR from './locales/fr.json';
 import translationAR from './locales/ar.json';
+import translationDE from './locales/de.json';
 
 const resources = {
+  de: {
+    translation: translationDE
+  },
   fr: {
     translation: translationFR
   },
@@ -19,8 +23,8 @@ i18n
   .use(initReactI18next)
   .init({
     resources,
-    fallbackLng: 'fr',
-    lng: 'fr',
+    fallbackLng: 'de',
+    lng: 'de',
     interpolation: {
       escapeValue: false
     },
