@@ -1,384 +1,109 @@
-import React, { useState } from 'react';
-import { MapPin, GraduationCap, Award, Users, Heart, Star, Compass, Globe, Briefcase, ChevronDown, ChevronUp } from 'lucide-react';
+import React from 'react';
+import { useTranslation } from 'react-i18next';
+import { Award, Heart, Globe, Briefcase } from 'lucide-react';
+import { Card } from './ui/card';
 
 const AboutSection = () => {
-  const [showFullText, setShowFullText] = useState(false);
-  
-  const credentials = [
-    "Doubles diplômes en Business International & Études Interculturelles",
-    "Économie Internationale et Business Administration", 
-    "Business Coach Certifiée (ICF, ISO 17024)",
-    "Spécialiste en Coaching Systémique, Interculturel et PNL",
-    "Consultante et formatrice accréditée en Change Management"
-  ];
+  const { t } = useTranslation();
 
-  const identityElements = [
-    {
-      title: "La Femme",
-      content: "Avant tout. Avant les enfants, avant les projets, avant le bruit, avant les rôles. Entière. Vivante. Assez. Pas parce que je donne, ni parce que je réussis. Mais simplement parce que je suis.",
-      icon: Heart,
-      color: "warm-sage"
-    },
-    {
-      title: "La Maman", 
-      content: "Trois naissances. Trois tempêtes douces. Et trois versions de moi-même que j'ai appris à aimer à nouveau.",
-      icon: Star,
-      color: "soft-taupe"
-    },
-    {
-      title: "L'Épouse",
-      content: "Pas parfaite. Mais vraie. Aimante, blessable, résistante. Toujours en train d'apprendre ce que ça veut dire d'aimer à deux quand on devient trois, puis quatre, puis cinq.",
-      icon: Users,
-      color: "rich-chocolate"
-    },
-    {
-      title: "La Professionnelle",
-      content: "Celle qui pense en systèmes, qui structure, qui décide. Fondatrice de ma propre structure de consulting en transformation, en New Work et en business interculturelle entre l'Europe et le monde MENA.",
-      icon: Compass,
-      color: "warm-sage"
-    }
+  const values = [
+    t('about.value1'),
+    t('about.value2'),
+    t('about.value3'),
+    t('about.value4')
   ];
 
   return (
-    <section id="apropos" className="py-12 bg-gradient-to-b from-soft-gray via-cream-white to-soft-gray relative overflow-hidden">
-      {/* Artistic Background */}
-      <div className="absolute inset-0 pointer-events-none">
-        <svg className="absolute top-0 left-0 w-full h-full opacity-5" viewBox="0 0 1920 1080">
-          <defs>
-            <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#C4B5A0" />
-              <stop offset="100%" stopColor="#D4C4B0" />
-            </radialGradient>
-          </defs>
-          <circle cx="200" cy="200" r="100" fill="url(#bgGradient)" opacity="0.3" />
-          <circle cx="1600" cy="300" r="150" fill="url(#bgGradient)" opacity="0.2" />
-          <circle cx="1000" cy="700" r="200" fill="url(#bgGradient)" opacity="0.1" />
-        </svg>
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Premium Header */}
-        <div className="text-center mb-8">
-          <div className="flex items-center justify-center mb-8">
+    <section id="apropos" className="py-20 bg-cream-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        {/* Header */}
+        <div className="text-center mb-16">
+          <div className="flex items-center justify-center mb-6">
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
-            <div className="mx-8 p-4 bg-warm-sage/10 rounded-full">
-              <Heart className="h-8 w-8 text-warm-sage animate-pulse" />
-            </div>
+            <Heart className="h-8 w-8 text-warm-sage mx-6 animate-pulse" />
             <div className="h-px bg-gradient-to-r from-transparent via-warm-sage to-transparent w-32"></div>
           </div>
           
-          <h2 className="text-5xl md:text-6xl font-serif font-light text-charcoal mb-8 tracking-tight">
-            La Femme Derrière Mind'UP
+          <h2 className="text-4xl md:text-5xl font-light text-charcoal mb-8 tracking-wide">
+            {t('about.title')}
           </h2>
-          <div class="w-32 h-1 bg-gradient-to-r from-warm-sage to-soft-taupe mx-auto rounded-full"></div>
+          <p className="text-xl text-warm-sage mb-4">{t('about.subtitle')}</p>
+          <p className="text-lg text-warm-gray mb-2">{t('about.credentials')}</p>
+          <div className="w-24 h-1 bg-warm-sage mx-auto rounded-full" />
         </div>
 
-        {/* Entre les Mondes Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-center mb-10">
-          <div>
-            <h3 className="text-4xl font-serif font-light text-charcoal mb-8 tracking-tight flex items-center">
-              <div className="bg-warm-sage/20 p-3 rounded-xl mr-4">
-                <Globe className="h-8 w-8 text-warm-sage" />
-              </div>
-              Entre les Mondes
-            </h3>
-            <div className="space-y-8">
-              <div className="group">
-                <p className="text-xl text-charcoal leading-relaxed mb-4 transform group-hover:translate-x-2 transition-transform duration-300">
-                  Marocaine de naissance et de cœur, cette terre d'âme et de sens. 
-                  Allemande de nationalité, d'éducation, de discipline et de vision. 
-                  Affinée par l'élégance du verbe français.
-                </p>
-                <div className="w-16 h-px bg-warm-sage/40 group-hover:w-24 transition-all duration-500"></div>
-              </div>
-              
-              <div className="group">
-                <p className="text-lg text-charcoal leading-relaxed mb-4 transform group-hover:translate-x-2 transition-transform duration-300 delay-100">
-                  J'ai appris à naviguer les non-dits culturels comme on apprend une langue maternelle. 
-                  Entre Casablanca et Stuttgart, entre les thés à la menthe et les réunions structurées, 
-                  entre la chaleur méditerranéenne et la rigueur germanique.
-                </p>
-                <div className="w-16 h-px bg-soft-taupe/40 group-hover:w-24 transition-all duration-500 delay-100"></div>
-              </div>
-            </div>
-          </div>
-
-          <div className="relative group">
-            <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img
-                src="https://images.unsplash.com/photo-1622104547694-574ff6207fe6"
-                alt="Paysage méditerranéen moderne"
-                className="w-full h-96 object-cover transform group-hover:scale-110 transition-transform duration-1000"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 via-transparent to-warm-sage/20" />
-            </div>
-          </div>
-        </div>
-
-        {/* Les 3 Piliers - Professionnelle */}
-        <div className="bg-gradient-to-br from-warm-sage/5 via-cream-white to-soft-taupe/5 p-16 rounded-3xl border border-warm-sage/20 relative overflow-hidden mb-10">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
-          
-          {/* Modern Compact "Et puis, il y a aussi la professionnelle..." Section */}
-          <div className="relative bg-gradient-to-br from-charcoal/5 via-warm-sage/5 to-soft-taupe/5 p-8 md:p-12 rounded-3xl border border-warm-sage/10 overflow-hidden">
-            {/* Decorative Background Element */}
-            <div className="absolute top-0 right-0 w-32 h-32 bg-warm-sage/5 rounded-full blur-2xl"></div>
-            
-            <div className="relative z-10">
-              {/* Header - More Eye-Catching */}
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center justify-center gap-3 mb-4">
-                  <div className="h-px w-12 bg-gradient-to-r from-transparent to-warm-sage"></div>
-                  <Briefcase className="h-6 w-6 text-warm-sage" />
-                  <div className="h-px w-12 bg-gradient-to-l from-transparent to-warm-sage"></div>
-                </div>
-                <p className="text-xl md:text-2xl font-serif font-light text-charcoal italic">
-                  Et puis, il y a aussi la professionnelle...
-                </p>
-              </div>
-              
-              {/* Compact Modern Grid - Horizontal Cards */}
-              <div className="grid md:grid-cols-3 gap-4 max-w-6xl mx-auto">
-                {/* Certifications Card */}
-                <div className="group bg-gradient-to-br from-warm-sage/10 to-warm-sage/5 p-6 rounded-xl border border-warm-sage/20 hover:border-warm-sage/40 hover:shadow-lg transition-all duration-300">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="bg-warm-sage/20 p-2.5 rounded-lg flex-shrink-0">
-                      <Award className="h-5 w-5 text-warm-sage" />
-                    </div>
-                    <h4 className="text-lg font-serif font-medium text-charcoal">
-                      Certifications
-                    </h4>
-                  </div>
-                  <div className="space-y-2 text-sm">
-                    <p className="text-charcoal/90 leading-snug">
-                      • Business Coach ICF<br/>
-                      • Coaching Systémique<br/>
-                      • Change Management<br/>
-                      • Formatrice Accréditée
-                    </p>
-                  </div>
-                </div>
-
-                {/* Excellence Académique Card */}
-                <div className="group bg-gradient-to-br from-soft-taupe/10 to-soft-taupe/5 p-6 rounded-xl border border-soft-taupe/20 hover:border-soft-taupe/40 hover:shadow-lg transition-all duration-300">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="bg-soft-taupe/20 p-2.5 rounded-lg flex-shrink-0">
-                      <GraduationCap className="h-5 w-5 text-soft-taupe" />
-                    </div>
-                    <h4 className="text-lg font-serif font-medium text-charcoal">
-                      Excellence Académique
-                    </h4>
-                  </div>
-                  <div className="space-y-2 text-sm">
-                    <p className="text-charcoal/90 leading-snug">
-                      • Business International<br/>
-                      • Études Interculturelles<br/>
-                      • Business Administration<br/>
-                      • Économie Internationale
-                    </p>
-                  </div>
-                </div>
-
-                {/* Expertise Card */}
-                <div className="group bg-gradient-to-br from-rich-chocolate/10 to-rich-chocolate/5 p-6 rounded-xl border border-rich-chocolate/20 hover:border-rich-chocolate/40 hover:shadow-lg transition-all duration-300">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="bg-rich-chocolate/20 p-2.5 rounded-lg flex-shrink-0">
-                      <Briefcase className="h-5 w-5 text-rich-chocolate" />
-                    </div>
-                    <h4 className="text-lg font-serif font-medium text-charcoal">
-                      Expertise
-                    </h4>
-                  </div>
-                  <div className="space-y-2 text-sm">
-                    <p className="text-charcoal/90 leading-snug">
-                      • Coaching Systémique<br/>
-                      • Business & Career<br/>
-                      • Leadership Interculturel<br/>
-                      • Accompagnement Matrescence
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Bottom Tagline */}
-              <div className="text-center mt-6">
-                <p className="text-xs text-warm-gray/80 italic">
-                  Une alliance d'excellence académique et d'expérience vécue
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* La Femme Section */}
-        <div className="grid lg:grid-cols-2 gap-20 items-start mb-10">
-          {/* Premium Portrait */}
-          <div className="relative group">
-            <div className="relative overflow-hidden rounded-3xl shadow-2xl transform group-hover:scale-105 transition-all duration-700">
-              <img
-                src="https://images.unsplash.com/photo-1605212964492-1be1855003a3"
-                alt="Sanaa Ait Balla - La Femme derrière Mind'UP"
-                className="w-full h-[600px] object-cover transform group-hover:scale-110 transition-transform duration-1000"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 via-transparent to-warm-sage/20" />
-            </div>
-            
-            {/* Floating decorative elements */}
-            <div className="absolute -top-8 -right-8 w-24 h-24 bg-warm-sage/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700"></div>
-            <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-soft-taupe/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700 delay-200"></div>
-          </div>
-
-          {/* Creative Content - La Femme */}
-          <div className="relative">
-            {/* Artistic Typography Layout */}
-            <div className="space-y-16">
-              {/* Opening Statement - Full Width Creative */}
-              <div className="text-center relative">
-                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-8 opacity-20">
-                  <Heart className="h-24 w-24 text-warm-sage animate-pulse" />
-                </div>
-                <h3 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-8 tracking-tight relative z-10">
-                  Mais avant tout, je suis une femme
-                </h3>
-                <div className="w-32 h-1 bg-gradient-to-r from-warm-sage to-soft-taupe mx-auto rounded-full mb-12"></div>
-              </div>
-
-              {/* Responsive Text Layout */}
-              <div className="space-y-16">
-                {/* Main Content - Better Responsive */}
-                <div className="max-w-4xl mx-auto text-center space-y-8">
-                  <div className="relative">
-                    <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-warm-sage via-soft-taupe to-transparent rounded-full hidden lg:block"></div>
-                    <div className="lg:pl-8">
-                      <p className="text-xl md:text-2xl lg:text-3xl font-serif font-light text-charcoal leading-relaxed mb-8">
-                        Avant les enfants, avant les projets, avant le bruit,<br />
-                        <span className="text-warm-sage">avant les rôles.</span>
-                      </p>
-                      <div className="space-y-4 mb-8">
-                        <p className="text-lg md:text-xl text-charcoal font-light">Je suis moi. La femme.</p>
-                        <p className="text-lg md:text-xl text-warm-sage font-medium">Entière. Vivante. Assez.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="bg-warm-sage/5 p-8 rounded-2xl border-l-4 border-warm-sage max-w-2xl mx-auto">
-                    <p className="text-lg text-charcoal italic font-light leading-relaxed">
-                      "Pas parce que je donne, ni parce que je réussis.<br />
-                      Mais simplement <span className="text-warm-sage font-medium">parce que je suis."</span>
-                    </p>
-                  </div>
-                </div>
-
-                {/* Two Column Layout - Maman & Épouse */}
-                <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
-                  <div className="relative">
-                    <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal mb-6 flex items-center">
-                      <div className="w-3 h-3 bg-warm-sage rounded-full mr-4 animate-pulse"></div>
-                      La Maman
-                    </h4>
-                    <p className="text-charcoal leading-relaxed font-light">
-                      <span className="text-warm-sage font-medium">Trois naissances.</span> Trois tempêtes douces. 
-                      Et trois versions de moi-même que j'ai appris à aimer à nouveau.
-                    </p>
-                  </div>
-
-                  <div className="relative">
-                    <h4 className="text-xl md:text-2xl font-serif font-medium text-charcoal mb-6 flex items-center">
-                      <div className="w-3 h-3 bg-soft-taupe rounded-full mr-4 animate-pulse" style={{animationDelay: '1s'}}></div>
-                      L'Épouse
-                    </h4>
-                    <p className="text-charcoal leading-relaxed font-light mb-4">
-                      Pas parfaite. <span className="text-soft-taupe font-medium">Mais vraie.</span> 
-                      Aimante, blessable, résistante.
-                    </p>
-                    <p className="text-warm-gray leading-relaxed font-light italic text-sm">
-                      L'intimité qui change. Les rendez-vous qu'on ne prend plus. 
-                      La tendresse silencieuse, parfois fragile, mais vivante.
-                    </p>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Full Width Unified Poetic Section with Read More */}
-      <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-12 px-6 md:px-12 lg:px-16">
-        <div className="max-w-6xl mx-auto">
-          <h4 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-16 tracking-tight text-left">
-            L'Alchimie du « Trop »
-          </h4>
-          
-          <div className="prose prose-xl max-w-none text-left space-y-8 leading-relaxed font-light">
-            <p className="text-charcoal">
-              J'ai longtemps cru qu'il fallait choisir. Être la mère ou la femme de carrière. L'une ou l'autre. 
-              <span className="text-warm-sage font-medium italic">Comme si l'âme pouvait se diviser.</span> 
-              Mais la vérité, douce et implacable, c'est qu'on ne choisit pas. 
-              <span className="text-warm-sage font-medium">On tient tout. On devient tout.</span> 
-              On s'ajuste, on glisse, on tient bon. Comme l'eau qui épouse la forme de chaque vase sans jamais perdre sa nature profonde.
+        {/* Main Content Grid */}
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
+          {/* Left: Bio */}
+          <div className="space-y-6">
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.education')}
             </p>
-            
-            {showFullText && (
-              <>
-                <p className="text-charcoal">
-                  J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction, à un cadre, à une définition. 
-                  <span className="text-rich-chocolate font-medium italic">Car comment contenir l'océan dans un verre ?</span> 
-                  J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span> — 
-                  trop sensible, comme si sentir était un défaut, trop engagée, comme si l'âme devait rester tiède, 
-                  trop complexe, comme si la richesse intérieure dérangeait — 
-                  <span className="text-warm-sage font-medium text-xl">en excellence vivante.</span>
-                </p>
-                
-                <p className="text-warm-gray italic">
-                  Car ce « trop » était en réalité ma signature. L'empreinte unique de mon passage sur cette terre.
-                </p>
-                
-                <p className="text-charcoal">
-                  Je suis devenue tisseuse en traversant moi-même les frontières invisibles. 
-                  J'ai navigué ma vie entre les mondes, mes pieds dans deux terres, 
-                  mon cœur parlant trois langues, mon âme conjuguant mille nuances. 
-                  <span className="text-warm-sage font-medium italic">Apprenant à marier la flexibilité de l'âme orientale 
-                  avec la structure du fonctionnement occidental.</span>
-                </p>
-                
-                <div className="bg-warm-sage/10 p-10 rounded-2xl border border-warm-sage/20 my-12">
-                  <blockquote className="text-xl font-serif text-charcoal italic leading-relaxed text-left">
-                    "Je ne vous apporterai pas seulement des outils froids et techniques. 
-                    Je vous offrirai la compréhension profonde de celle qui a navigué ces eaux tumultueuses, 
-                    qui s'est perdue et retrouvée, qui a pleuré et ri dans les mêmes larmes, 
-                    <span className="text-warm-sage font-medium">et qui en a ramené une carte tracée à l'encre du cœur 
-                    pour vous guider vers votre propre lumière."</span>
-                  </blockquote>
-                </div>
-                
-                <p className="text-warm-gray italic text-lg">
-                  Mon approche est unique car elle allie l'excellence académique à l'humilité de l'expérience vécue, 
-                  la rigueur méthodologique à la chaleur de l'âme qui a su transformer ses blessures en sagesse.
-                </p>
-              </>
-            )}
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.experience')}
+            </p>
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.bio1')}
+            </p>
+            <div className="bg-warm-sage/10 p-6 rounded-xl border-l-4 border-warm-sage">
+              <p className="text-lg text-charcoal italic">
+                {t('about.bio2')}
+              </p>
+            </div>
           </div>
 
-          {/* Read More Button */}
-          <div className="text-center mt-8">
-            <button
-              onClick={() => setShowFullText(!showFullText)}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-warm-sage/10 hover:bg-warm-sage/20 text-warm-sage border border-warm-sage/30 hover:border-warm-sage/50 rounded-xl transition-all duration-300 group"
-            >
-              <span className="font-medium">
-                {showFullText ? 'Lire moins' : 'Lire plus'}
-              </span>
-              {showFullText ? (
-                <ChevronUp className="h-4 w-4 group-hover:-translate-y-0.5 transition-transform" />
-              ) : (
-                <ChevronDown className="h-4 w-4 group-hover:translate-y-0.5 transition-transform" />
-              )}
-            </button>
+          {/* Right: Image */}
+          <div className="relative">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2"
+              alt="Professional coach"
+              className="w-full h-[500px] object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 to-transparent rounded-2xl" />
           </div>
         </div>
+
+        {/* Values */}
+        <div className="mb-16">
+          <h3 className="text-2xl font-light text-charcoal text-center mb-8">
+            {t('about.values_title')}
+          </h3>
+          <div className="grid md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+            {values.map((value, index) => (
+              <div key={index} className="bg-warm-sage/5 p-4 rounded-xl text-center border border-warm-sage/20">
+                <span className="text-lg font-medium text-charcoal">{value}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Intercultural Intelligence */}
+        <div className="bg-gradient-to-br from-soft-gray to-cream-white p-12 rounded-2xl">
+          <div className="flex items-center justify-center mb-8">
+            <Globe className="h-10 w-10 text-warm-sage" />
+          </div>
+          <h3 className="text-3xl font-light text-charcoal text-center mb-8">
+            {t('about.strength_title')}
+          </h3>
+          <div className="max-w-4xl mx-auto space-y-6 text-center">
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.strength_text1')}
+            </p>
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.strength_text2')}
+            </p>
+            <p className="text-lg text-charcoal leading-relaxed">
+              {t('about.strength_text3')}
+            </p>
+            <div className="bg-warm-sage/10 p-6 rounded-xl inline-block mt-6">
+              <p className="text-lg text-charcoal font-medium">
+                {t('about.excellence')}
+              </p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
   );
