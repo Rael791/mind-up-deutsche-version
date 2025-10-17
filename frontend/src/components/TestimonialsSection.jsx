@@ -178,49 +178,6 @@ const TestimonialsSection = () => {
           ))}
         </div>
 
-        {/* Premium All Testimonials Grid */}
-        <div>
-          <h3 className="text-3xl font-serif font-light text-charcoal text-center mb-16 tracking-tight">
-            Toutes les Transformations
-          </h3>
-          <div className="grid md:grid-cols-2 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <Card key={testimonial.id} className="group p-8 bg-gradient-to-br from-cream-white to-soft-gray/30 border border-warm-sage/10 hover:border-warm-sage/30 rounded-2xl transition-all duration-500 hover:shadow-xl hover:scale-105">
-                <div className="flex items-start space-x-6">
-                  <div className="relative flex-shrink-0">
-                    <img
-                      src={testimonial.image}
-                      alt={testimonial.name}
-                      className="w-20 h-20 object-cover rounded-xl shadow-md group-hover:shadow-lg transition-shadow duration-300"
-                    />
-                    <div className={`absolute -bottom-2 -right-2 bg-${categoryColors[testimonial.category]} p-1.5 rounded-lg shadow-sm`}>
-                      <Quote className="h-3 w-3 text-cream-white" />
-                    </div>
-                  </div>
-                  
-                  <div className="flex-1 min-w-0">
-                    <div className="relative mb-4">
-                      <div className="absolute -left-2 top-0 text-warm-sage/20 text-3xl font-serif leading-none">"</div>
-                      <blockquote className="text-charcoal leading-relaxed italic font-light pl-4 group-hover:translate-x-1 transition-transform duration-300">
-                        {testimonial.quote}
-                      </blockquote>
-                    </div>
-                    
-                    <div className="border-t border-warm-sage/20 pt-4">
-                      <p className="font-medium text-charcoal font-serif">
-                        {testimonial.name}
-                      </p>
-                      <p className="text-warm-gray text-sm font-light">
-                        {testimonial.role} • {testimonial.location}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-
         {/* Premium CTA */}
         <div className="mt-20 text-center">
           <div className="max-w-3xl mx-auto bg-gradient-to-br from-warm-sage/10 via-cream-white to-soft-taupe/10 p-12 rounded-3xl border border-warm-sage/20 relative overflow-hidden">
