@@ -455,7 +455,7 @@ const AboutSection = () => {
         </div>
       </div>
 
-      {/* Full Width Unified Poetic Section */}
+      {/* Full Width Unified Poetic Section with Read More */}
       <div className="w-full bg-gradient-to-r from-rich-chocolate/5 via-warm-sage/10 to-soft-taupe/5 py-12 px-6 md:px-12 lg:px-16">
         <div className="max-w-6xl mx-auto">
           <h4 className="text-4xl md:text-5xl font-serif font-light text-charcoal mb-16 tracking-tight text-left">
@@ -471,41 +471,62 @@ const AboutSection = () => {
               On s'ajuste, on glisse, on tient bon. Comme l'eau qui épouse la forme de chaque vase sans jamais perdre sa nature profonde.
             </p>
             
-            <p className="text-charcoal">
-              J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction, à un cadre, à une définition. 
-              <span className="text-rich-chocolate font-medium italic">Car comment contenir l'océan dans un verre ?</span> 
-              J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span> — 
-              trop sensible, comme si sentir était un défaut, trop engagée, comme si l'âme devait rester tiède, 
-              trop complexe, comme si la richesse intérieure dérangeait — 
-              <span className="text-warm-sage font-medium text-xl">en excellence vivante.</span>
-            </p>
-            
-            <p className="text-warm-gray italic">
-              Car ce « trop » était en réalité ma signature. L'empreinte unique de mon passage sur cette terre.
-            </p>
-            
-            <p className="text-charcoal">
-              Je suis devenue tisseuse en traversant moi-même les frontières invisibles. 
-              J'ai navigué ma vie entre les mondes, mes pieds dans deux terres, 
-              mon cœur parlant trois langues, mon âme conjuguant mille nuances. 
-              <span className="text-warm-sage font-medium italic">Apprenant à marier la flexibilité de l'âme orientale 
-              avec la structure du fonctionnement occidental.</span>
-            </p>
-            
-            <div className="bg-warm-sage/10 p-10 rounded-2xl border border-warm-sage/20 my-12">
-              <blockquote className="text-xl font-serif text-charcoal italic leading-relaxed text-left">
-                "Je ne vous apporterai pas seulement des outils froids et techniques. 
-                Je vous offrirai la compréhension profonde de celle qui a navigué ces eaux tumultueuses, 
-                qui s'est perdue et retrouvée, qui a pleuré et ri dans les mêmes larmes, 
-                <span className="text-warm-sage font-medium">et qui en a ramené une carte tracée à l'encre du cœur 
-                pour vous guider vers votre propre lumière."</span>
-              </blockquote>
-            </div>
-            
-            <p className="text-warm-gray italic text-lg">
-              Mon approche est unique car elle allie l'excellence académique à l'humilité de l'expérience vécue, 
-              la rigueur méthodologique à la chaleur de l'âme qui a su transformer ses blessures en sagesse.
-            </p>
+            {showFullText && (
+              <>
+                <p className="text-charcoal">
+                  J'ai choisi que mes chemins soient aussi multiples que mes vérités. Refusé de me réduire à une fonction, à un cadre, à une définition. 
+                  <span className="text-rich-chocolate font-medium italic">Car comment contenir l'océan dans un verre ?</span> 
+                  J'ai transformé ce que l'on appelait <span className="text-rich-chocolate font-medium">« trop »</span> — 
+                  trop sensible, comme si sentir était un défaut, trop engagée, comme si l'âme devait rester tiède, 
+                  trop complexe, comme si la richesse intérieure dérangeait — 
+                  <span className="text-warm-sage font-medium text-xl">en excellence vivante.</span>
+                </p>
+                
+                <p className="text-warm-gray italic">
+                  Car ce « trop » était en réalité ma signature. L'empreinte unique de mon passage sur cette terre.
+                </p>
+                
+                <p className="text-charcoal">
+                  Je suis devenue tisseuse en traversant moi-même les frontières invisibles. 
+                  J'ai navigué ma vie entre les mondes, mes pieds dans deux terres, 
+                  mon cœur parlant trois langues, mon âme conjuguant mille nuances. 
+                  <span className="text-warm-sage font-medium italic">Apprenant à marier la flexibilité de l'âme orientale 
+                  avec la structure du fonctionnement occidental.</span>
+                </p>
+                
+                <div className="bg-warm-sage/10 p-10 rounded-2xl border border-warm-sage/20 my-12">
+                  <blockquote className="text-xl font-serif text-charcoal italic leading-relaxed text-left">
+                    "Je ne vous apporterai pas seulement des outils froids et techniques. 
+                    Je vous offrirai la compréhension profonde de celle qui a navigué ces eaux tumultueuses, 
+                    qui s'est perdue et retrouvée, qui a pleuré et ri dans les mêmes larmes, 
+                    <span className="text-warm-sage font-medium">et qui en a ramené une carte tracée à l'encre du cœur 
+                    pour vous guider vers votre propre lumière."</span>
+                  </blockquote>
+                </div>
+                
+                <p className="text-warm-gray italic text-lg">
+                  Mon approche est unique car elle allie l'excellence académique à l'humilité de l'expérience vécue, 
+                  la rigueur méthodologique à la chaleur de l'âme qui a su transformer ses blessures en sagesse.
+                </p>
+              </>
+            )}
+          </div>
+
+          {/* Read More Button */}
+          <div className="text-center mt-8">
+            <button
+              onClick={() => setShowFullText(!showFullText)}
+              className="inline-flex items-center gap-2 px-6 py-3 bg-warm-sage/10 hover:bg-warm-sage/20 text-warm-sage border border-warm-sage/30 hover:border-warm-sage/50 rounded-xl transition-all duration-300 group"
+            >
+              <span className="font-medium">
+                {showFullText ? 'Lire moins' : 'Lire plus'}
+              </span>
+              {showFullText ? (
+                <ChevronUp className="h-4 w-4 group-hover:-translate-y-0.5 transition-transform" />
+              ) : (
+                <ChevronDown className="h-4 w-4 group-hover:translate-y-0.5 transition-transform" />
+              )}
+            </button>
           </div>
         </div>
       </div>
