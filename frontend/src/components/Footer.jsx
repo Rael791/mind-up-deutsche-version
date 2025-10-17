@@ -130,6 +130,8 @@ const Footer = () => {
                   ) : (
                     <a
                       href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-warm-gray hover:text-warm-sage transition-colors duration-300 text-xs"
                     >
                       {link.name}
