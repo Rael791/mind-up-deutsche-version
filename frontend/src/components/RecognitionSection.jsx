@@ -1,7 +1,10 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { Heart, Eye, Compass, Sparkles, Brain, Users } from 'lucide-react';
 
 const RecognitionSection = () => {
+  const { t } = useTranslation();
+  
   return (
     <section className="py-12 bg-gradient-to-b from-soft-gray to-cream-white relative overflow-hidden">
       {/* Artistic Background Elements */}
