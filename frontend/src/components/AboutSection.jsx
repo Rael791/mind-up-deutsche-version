@@ -120,164 +120,95 @@ const AboutSection = () => {
           <div className="absolute top-0 right-0 w-64 h-64 bg-warm-sage/10 rounded-full blur-3xl"></div>
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-soft-taupe/10 rounded-full blur-2xl"></div>
           
-          <div className="bg-gradient-to-br from-[#C4A896]/20 via-[#D4C4B0]/10 to-cream-white p-16 rounded-3xl">
-            <div className="text-center mb-16">
-              <p className="text-2xl md:text-3xl font-serif font-light text-charcoal/80 italic mb-8">
-                Et puis, il y a aussi la professionnelle...
-              </p>
-            </div>
+          {/* Modern Compact "Et puis, il y a aussi la professionnelle..." Section */}
+          <div className="relative bg-gradient-to-br from-charcoal/5 via-warm-sage/5 to-soft-taupe/5 p-8 md:p-12 rounded-3xl border border-warm-sage/10 overflow-hidden">
+            {/* Decorative Background Element */}
+            <div className="absolute top-0 right-0 w-32 h-32 bg-warm-sage/5 rounded-full blur-2xl"></div>
             
-            <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
-              {/* Certifications Pillar */}
-              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-warm-sage/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
-                <div className="flex items-center justify-center mb-8">
-                  <div className="bg-warm-sage/20 p-4 rounded-full">
-                    <Award className="h-8 w-8 text-warm-sage" />
+            <div className="relative z-10">
+              {/* Header - More Eye-Catching */}
+              <div className="text-center mb-8">
+                <div className="inline-flex items-center justify-center gap-3 mb-4">
+                  <div className="h-px w-12 bg-gradient-to-r from-transparent to-warm-sage"></div>
+                  <Briefcase className="h-6 w-6 text-warm-sage" />
+                  <div className="h-px w-12 bg-gradient-to-l from-transparent to-warm-sage"></div>
+                </div>
+                <p className="text-xl md:text-2xl font-serif font-light text-charcoal italic">
+                  Et puis, il y a aussi la professionnelle...
+                </p>
+              </div>
+              
+              {/* Compact Modern Grid - Horizontal Cards */}
+              <div className="grid md:grid-cols-3 gap-4 max-w-6xl mx-auto">
+                {/* Certifications Card */}
+                <div className="group bg-gradient-to-br from-warm-sage/10 to-warm-sage/5 p-6 rounded-xl border border-warm-sage/20 hover:border-warm-sage/40 hover:shadow-lg transition-all duration-300">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="bg-warm-sage/20 p-2.5 rounded-lg flex-shrink-0">
+                      <Award className="h-5 w-5 text-warm-sage" />
+                    </div>
+                    <h4 className="text-lg font-serif font-medium text-charcoal">
+                      Certifications
+                    </h4>
+                  </div>
+                  <div className="space-y-2 text-sm">
+                    <p className="text-charcoal/90 leading-snug">
+                      • Business Coach ICF<br/>
+                      • Coaching Systémique<br/>
+                      • Change Management<br/>
+                      • Formatrice Accréditée
+                    </p>
                   </div>
                 </div>
-                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
-                  Certifications
-                </h4>
-                <div className="space-y-5">
-                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Business Coach Certifiée ICF</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">International Coaching Federation</p>
-                      </div>
+
+                {/* Excellence Académique Card */}
+                <div className="group bg-gradient-to-br from-soft-taupe/10 to-soft-taupe/5 p-6 rounded-xl border border-soft-taupe/20 hover:border-soft-taupe/40 hover:shadow-lg transition-all duration-300">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="bg-soft-taupe/20 p-2.5 rounded-lg flex-shrink-0">
+                      <GraduationCap className="h-5 w-5 text-soft-taupe" />
                     </div>
+                    <h4 className="text-lg font-serif font-medium text-charcoal">
+                      Excellence Académique
+                    </h4>
                   </div>
-                  
-                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Coaching Systémique & Interculturel</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Approche holistique des systèmes culturels</p>
-                      </div>
-                    </div>
+                  <div className="space-y-2 text-sm">
+                    <p className="text-charcoal/90 leading-snug">
+                      • Business International<br/>
+                      • Études Interculturelles<br/>
+                      • Business Administration<br/>
+                      • Économie Internationale
+                    </p>
                   </div>
-                  
-                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clipRule="evenodd"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Change Management (ISO 17024)</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Gestion du changement & transformation</p>
-                      </div>
+                </div>
+
+                {/* Expertise Card */}
+                <div className="group bg-gradient-to-br from-rich-chocolate/10 to-rich-chocolate/5 p-6 rounded-xl border border-rich-chocolate/20 hover:border-rich-chocolate/40 hover:shadow-lg transition-all duration-300">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="bg-rich-chocolate/20 p-2.5 rounded-lg flex-shrink-0">
+                      <Briefcase className="h-5 w-5 text-rich-chocolate" />
                     </div>
+                    <h4 className="text-lg font-serif font-medium text-charcoal">
+                      Expertise
+                    </h4>
                   </div>
-                  
-                  <div className="group hover:bg-warm-sage/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-warm-sage/40 to-warm-sage/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-warm-sage" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-warm-sage transition-colors">Formatrice Accréditée</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Transmission & pédagogie professionnelle</p>
-                      </div>
-                    </div>
+                  <div className="space-y-2 text-sm">
+                    <p className="text-charcoal/90 leading-snug">
+                      • Coaching Systémique<br/>
+                      • Business & Career<br/>
+                      • Leadership Interculturel<br/>
+                      • Accompagnement Matrescence
+                    </p>
                   </div>
                 </div>
               </div>
 
-              {/* Excellence Académique Pillar */}
-              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-soft-taupe/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
-                <div className="flex items-center justify-center mb-8">
-                  <div className="bg-soft-taupe/20 p-4 rounded-full">
-                    <GraduationCap className="h-8 w-8 text-soft-taupe" />
-                  </div>
-                </div>
-                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
-                  Excellence Académique
-                </h4>
-                <div className="space-y-5">
-                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Business International</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Stratégie globale & marchés transnationaux</p>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clipRule="evenodd"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Études Interculturelles</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Dialogue des cultures & intelligence relationnelle</p>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Business Administration</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Management stratégique & leadership</p>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="group hover:bg-soft-taupe/5 p-3 rounded-lg transition-all duration-300">
-                    <div className="flex items-start">
-                      <div className="bg-gradient-to-br from-soft-taupe/40 to-soft-taupe/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
-                        <svg className="h-3 w-3 text-soft-taupe" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd"/>
-                          <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z"/>
-                        </svg>
-                      </div>
-                      <div>
-                        <p className="text-charcoal font-medium leading-tight group-hover:text-soft-taupe transition-colors">Économie Internationale</p>
-                        <p className="text-xs text-warm-gray mt-0.5 font-light italic">Systèmes économiques & dynamiques mondiales</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              {/* Bottom Tagline */}
+              <div className="text-center mt-6">
+                <p className="text-xs text-warm-gray/80 italic">
+                  Une alliance d'excellence académique et d'expérience vécue
+                </p>
               </div>
-
-              {/* Expertise Pillar */}
-              <div className="bg-[#C4A896]/15 backdrop-blur-sm p-8 rounded-2xl border border-rich-chocolate/20 hover:shadow-xl transition-all duration-500 hover:scale-105">
-                <div className="flex items-center justify-center mb-8">
-                  <div className="bg-rich-chocolate/20 p-4 rounded-full">
-                    <Briefcase className="h-8 w-8 text-rich-chocolate" />
-                  </div>
-                </div>
-                <h4 className="text-2xl font-serif font-light text-charcoal text-center mb-8 tracking-wide">
-                  Expertise
-                </h4>
-                <div className="space-y-5">
+            </div>
+          </div>
                   <div className="group hover:bg-rich-chocolate/5 p-3 rounded-lg transition-all duration-300">
                     <div className="flex items-start">
                       <div className="bg-gradient-to-br from-rich-chocolate/40 to-rich-chocolate/20 p-1.5 rounded-lg mt-1 mr-3 flex-shrink-0">
