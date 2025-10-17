@@ -54,7 +54,7 @@ const RecognitionSection = () => {
           <div className="relative max-w-2xl mx-auto">
             <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 w-32 h-px bg-gradient-to-r from-transparent via-soft-taupe to-transparent"></div>
             <p className="text-xl text-warm-gray italic font-light">
-              Dans la reconnaissance naît la transformation
+              {t('recognition.text1')}
             </p>
           </div>
         </div>
@@ -69,24 +69,28 @@ const RecognitionSection = () => {
               <div className="prose prose-lg max-w-none space-y-8">
                 <div className="group">
                   <p className="text-xl text-charcoal leading-relaxed mb-6 font-light transform group-hover:translate-x-2 transition-transform duration-500">
-                    Je te vois, toi qui jongle entre mille rôles sans jamais perdre ton sourire.
+                    {t('recognition.text2')}
                   </p>
                   <div className="w-16 h-px bg-warm-sage/40 group-hover:w-24 transition-all duration-500"></div>
                 </div>
                 
                 <div className="group">
                   <p className="text-xl text-charcoal leading-relaxed mb-6 font-light transform group-hover:translate-x-2 transition-transform duration-500 delay-100">
-                    Toi, directrice le jour, maman le soir, épouse la nuit. Toi qui porte en silence 
-                    le poids de deux mondes, tissant sans cesse des ponts invisibles. Toi qui cherche 
-                    ta voix entre les échos de tes ancêtres et les appels du nouveau monde.
+                    {t('recognition.quote1')}
+                  </p>
+                  <div className="w-16 h-px bg-soft-taupe/40 group-hover:w-24 transition-all duration-500 delay-100"></div>
+                </div>
+
+                <div className="group">
+                  <p className="text-xl text-charcoal leading-relaxed mb-6 font-light transform group-hover:translate-x-2 transition-transform duration-500 delay-100">
+                    {t('recognition.quote2')}
                   </p>
                   <div className="w-16 h-px bg-soft-taupe/40 group-hover:w-24 transition-all duration-500 delay-100"></div>
                 </div>
 
                 <div className="group">
                   <p className="text-xl text-charcoal leading-relaxed mb-8 font-light transform group-hover:translate-x-2 transition-transform duration-500 delay-200">
-                    Cette fatigue que tu ressens, cette confusion parfois, ce sentiment d'être 
-                    partout et nulle part à la fois... Je la connais. Je l'ai vécue. Je l'ai transformée.
+                    {t('recognition.text3')} {t('recognition.text4')}
                   </p>
                   <div className="w-16 h-px bg-warm-sage/60 group-hover:w-24 transition-all duration-500 delay-200"></div>
                 </div>
@@ -99,7 +103,7 @@ const RecognitionSection = () => {
                 </div>
                 <blockquote className="text-2xl font-serif font-light text-charcoal italic text-center relative">
                   <span className="text-warm-sage text-6xl absolute -top-4 -left-4 opacity-30">"</span>
-                  C'est ici que Mind´Up commence.
+                  Mind´Up
                   <span className="text-warm-sage text-6xl absolute -bottom-8 -right-4 opacity-30">"</span>
                 </blockquote>
                 <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-12 h-12 bg-warm-sage rounded-full flex items-center justify-center">
@@ -114,7 +118,7 @@ const RecognitionSection = () => {
             <div className="relative overflow-hidden rounded-2xl shadow-2xl transform group-hover:scale-105 transition-all duration-700">
               <img
                 src="https://images.unsplash.com/photo-1544070629-f6eb7b8c6c5b"
-                alt="Femme confiante et sereine"
+                alt="Professional woman"
                 className="w-full h-[500px] object-cover transform group-hover:scale-110 transition-transform duration-1000"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-transparent to-warm-sage/20" />
